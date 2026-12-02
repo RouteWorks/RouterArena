@@ -731,12 +731,12 @@
     "input_token_price_per_million": 0.15,
     "output_token_price_per_million": 0.5
   },
-  "deepseek-v4-flash-0731": {
-    "input_token_price_per_million": 0.21,
-    "output_token_price_per_million": 0.64
-  },
   "agnes-3.0-flash": {
     "input_token_price_per_million": 0.05,
     "output_token_price_per_million": 0.15
+  },
+  "deepseek-v4-flash-0731": {
+    "input_token_price_per_million": 0.21,
+    "output_token_price_per_million": 0.64
   }
 }

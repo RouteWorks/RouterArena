@@ -550,3 +550,15 @@ models:
     as_of: "2026-10-31"
     source: "https://openrouter.ai/z-ai/glm-5.3-flash"
     note: "Unified spellings; previous prices: glm-5.3-flash 0.15/0.5; z-ai/glm-5.3-flash 0.15/0.5."
+  "agnes-3.0-flash":
+    price: {input: 0.05, output: 0.15}
+    as_of: "2026-11-27"
+    source: null
+    note: "Not listed on OpenRouter."
+    sync: false
+  "deepseek-v4-flash-0731":
+    price: {input: 0.21, output: 0.64}
+    as_of: "2026-11-27"
+    source: null
+    note: "provided by aliyu."
+    sync: false
