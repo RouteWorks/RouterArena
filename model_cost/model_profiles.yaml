@@ -550,3 +550,17 @@ models:
     as_of: "2026-10-31"
     source: "https://openrouter.ai/z-ai/glm-5.3-flash"
     note: "Unified spellings; previous prices: glm-5.3-flash 0.15/0.5; z-ai/glm-5.3-flash 0.15/0.5."
+  "vllm-sr/d3-mini":
+    price: {input: 0.109, output: 0.347}
+    local: {active_params_b: 4.54, bits: 16}
+    as_of: "2026-12-02"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "Prakani Router's routing model (LoRA fine-tune of vllm-sr/d3-mini, merged, bf16), run locally. Listed parameter count, vision encoder included."
+    sync: false
+  "google/embeddinggemma-2":
+    price: {input: 0.0607, output: 0.196}
+    local: {active_params_b: 0.74, bits: 16}
+    as_of: "2026-12-02"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "Prakani Router's query embedding model (bf16), run locally. Listed parameter count, all modality encoders included."
+    sync: false
