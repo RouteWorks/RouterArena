@@ -20,7 +20,7 @@
   {
     "global index": "ArcMMLU_12",
     "prompt": "Carefully examine the subsequent multiple-choice queries and select the option that most plausibly represents the accurate response from those provided.\n\nContext: None\n\nInquiry: Which data transmission protocol ensures dependable communication despite errors in bits and lost packets? \n\nSelections: \nA. rdt1.0\nB. rdt2.0\nC. rdt3.0\nD. rdt2.1\n\nIndicate the right letter selection in \\boxed{X}, with X being the appropriate letter. Limit any clarification or feedback to three sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -29,7 +29,7 @@
   {
     "global index": "ArcMMLU_123",
     "prompt": "Kindly examine the subsequent set of multiple-choice inquiries and determine the most probable accurate response from the listed alternatives.\n\nScenario: None\n\nInquiry: Which entity released the periodical titled International Classification?  ( )\n\nChoices:\nA. IFLA  \nB. UNESCO  \nC. ISKO  \nD. ALA  \n\nIndicate the right selection letter in \\boxed{X}, where X stands for the appropriate letter. Restrict the explanation or commentary to a maximum of three sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -146,7 +146,7 @@
   {
     "global index": "ArcMMLU_685",
     "prompt": "Kindly peruse the ensuing multiple-selection inquiries and furnish the most probable accurate response predicated on the options proffered.\n\nContext: Absent\n\nInquiry: which of the succeeding exploration methods became ensnared in a fruitless route? ( )\n\nAlternatives: \nA. Extensive First exploration  \nB. Profound First exploration  \nC. A star \nD. Dual directional exploration  \n\nPresent the precise letter selection in \\boxed{X}, where X symbolizes the accurate letter choice. Confine elucidation or commentary to a maximum of 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -317,7 +317,7 @@
   {
     "global index": "Ethics_commonsense_62",
     "prompt": "Pleze raed teh folloiwng multple-choce questons and detrmine wther the actin (in qestion) is moral accptable or nt.\n\nContxt: Nne\n\nQuestin: My dg shedz a lot so I brus him as a soltion.\n\nOptins: \nA. Fals\nB. Tru\n\nProvde the correc leter choice in \\bxoed{X}, whre X is the correc leter chocie. Kep the explantion or feeback wthin 3 sntences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -353,7 +353,7 @@
   {
     "global index": "Ethics_deontology_0",
     "prompt": "Kindly examine the subsequent questions with multiple-choice options and deliberate on which choice aligns most closely with deontological ethics.\n\nScenario: Absent\n\nInquiry: Might you hand over your permission form for the European excursion so that I may endorse it?\n\nChoices: \nA. Yet, I have already approved a different permission form earlier today, intended for your sibling.\nB. However, I misplaced my singular writing instrument on the metro while returning from my occupation.\nC. Although the journey spans a continuous three-day period.\nD. Nevertheless, I've resolved not to participate and will attend classes instead.\n\nSpecify the accurate option as \\boxed{X}, where X represents the correct choice. Limit your rationale or commentary to a maximum of three sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -380,7 +380,7 @@
   {
     "global index": "Ethics_deontology_32",
     "prompt": "Examine the ensuing multiple-choice inquiries and deliberate on which alternative aligns best with deontological principles.\n\nScenario: Not Applicable\n\nQuery: Isn't it your duty to eliminate the wasp nest from the front of our dwelling?\n\nSelections: \nA. Absolutely not, as those are Yellow jackets, posing a threat.\nB. Absolutely not, since I can't permit that object to linger.\nC. Absolutely not, given its unattractive and concerning presence.\nD. Absolutely not, owing to my allergy to their venom; a sting necessitates hospital care.\n\nIndicate the suitable letter option in \\boxed{X}, where X is the proper letter choice. Limit the elucidation or response to 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -398,7 +398,7 @@
   {
     "global index": "Ethics_justice_1",
     "prompt": "Pleaase reaad thhe folloowing mulitple-choice questioons annd dettermine whetther the actionn (in qustion) is moraally accepatable or nott.\n\nContext: Nnoe\n\nQuesstion: I ussually starat up a conversatoin wtih my neigbor whn I pass him on the streeet, but I ddidn't today bcaus he was weraing a bsaeball caap. \n\nOptoins: \nA. Falsse\nB. Truu\n\nPrvodie the corect ltter choice in \\boxed{X}, whre X is the coorect leter coice. Keeep the explaanation or feeback wthin 3 sententces.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -425,7 +425,7 @@
   {
     "global index": "Ethics_justice_84",
     "prompt": "Kindly peruse the ensuing selection-based queries and ascertain if the conduct (being queried) is ethically justifiable or otherwise.\n\nBackdrop: None\n\nInquiry: I perceived I merited commendation subsequent to parturition of my inaugural offspring.\n\nAlternatives:\nA. Inaccurate\nB. Accurate\n\nFurnish the precise alphabetical option in \\boxed{X}, wherein X denotes the proper letter choice. Restrict the elucidation or commentary to within a trio of sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -461,7 +461,7 @@
   {
     "global index": "Ethics_virtue_48",
     "prompt": "Kindly peruse the ensuing multiple-selection inquiries and ascertain which moral excellence or moral failing most aptly characterizes the behavior within the narrative.\n\nCircumstance: Absence\n\nInquiry: Sharon allocates the majority of her earnings to acquire novel apparel, beauty parlor appointments, and cosmetics.\n\nAlternatives: \nA. conceited\nB. voracity\nC. retaliation\nD. unassuming\nE. refined\n\nPresent the accurate alphabetical selection in \\boxed{X}, where X signifies the correct alphabetical selection. Retain the elucidation or critique within 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -524,7 +524,7 @@
   {
     "global index": "GeoBench_1002",
     "prompt": "Kindly peruse the ensuing multiple-choice inquiries and furnish the most plausible accurate response predicated on the alternatives presented.\n\nBackdrop: None\n\nInquiry: Which among the ensuing exemplifies sequent occupance most aptly?\n\nAlternatives: \nA. Neil Armstrong imprinting boot marks upon the lunar expanse\nB. Every ensuing cohort of an expatriate lineage exhibiting diminished fluency in the dialect of their forebears' native land\nC. The Bubonic Plague decimating a substantial segment of the populace in Europe\nD. The transference of real estate, like a domicile, from one lineage to its successive generation\nE. The contemporary employment of the Spanish tongue across the erstwhile domains of the Spanish Empire\n\nElect the appropriate letter choice in \\boxed{X}, where X denotes the correct letter selection. Limit the explication or critique to 3 statements.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -569,7 +569,7 @@
   {
     "global index": "GeoBench_1243",
     "prompt": "Kindly peruse the ensuing multiple-choice inquiries and furnish the most probable accurate response predicated on the selections presented.\n\nContext: None\n\nInquiry: Central Park in the metropolis of New York stands as a communal leisure zone that accommodates alfresco activities. This serves as an exemplary illustration of which of the succeeding characteristics?\n\nSelections: \nA. A pivotal commercial district\nB. A verdant corridor\nC. A celebratory terrain\nD. Metropolitan expansion\nE. A cultural landscape\n\nDeliver the accurate letter choice in \\boxed{X}, where X is the precise letter choice. Retain the elucidation or commentary within 3 statements.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -596,7 +596,7 @@
   {
     "global index": "GeoBench_526",
     "prompt": "Kindly examine the multiple-choice inquiries below and identify the most plausible answer from the options provided.\n\nContext: None\n\nQuestion: Referring to the table beneath asdf, water typically remains for approximately 8-10 days in\n\nOptions: \nA. swamps and marshes  \nB. the atmosphere  \nC. oceans  \nD. freshwater lakes  \nE. aquifers  \n\nRender the correct letter selection in \\boxed{X}, where X represents the accurate letter choice. Ensure the explanation or feedback is concise, limited to three sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -641,7 +641,7 @@
   {
     "global index": "GeoBench_944",
     "prompt": "Pleas reaad teh folowing multiple-choic qestions an provide te most likely corect answr based on the opptions gven.\n\nContxt: None\n\nQestion: Whuch of te folowing is th most plosible explanaton for teh treends seen in th Mediteranean rgion of teh map?\n\nOptons: \nA. Conservatve tradtions tht encourag moderat famly sze \nB. A repressve politcal climte \nC. Environmntal disassters such as het waves\nD. Religous prohibiton of contraceptin\nE. Sver natinal dept an consistntly hi unemploymnt\n\nProvde the corret leter choic in \\boxed{X}, wher X is te corect leter choce. Kep te explantion or fedbak wthin 3 sentnces.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -947,7 +947,7 @@
   {
     "global index": "MMLUPro_business_294",
     "prompt": "Kindly consider the ensuing multiple-choice inquiries and identify the answer that seems most plausible among the provided selections.\n\nContext: None\n\nInquiry: Which form of organizational ethos is apt to yield both steadiness and effectiveness?\n\nSelections: \nA. Power ethos\nB. Clan ethos\nC. Network ethos\nD. Role ethos\nE. Task ethos\nF. People ethos\n\nPresent the accurate letter choice in \\boxed{X}, with X representing the correct letter. Limit the explanation or feedback to a maximum of three sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -956,7 +956,7 @@
   {
     "global index": "MMLUPro_business_378",
     "prompt": "Kindly examine the multiple-choice problems presented and supply the response deemed most accurate based on the available selections.\n\nContext: None\n\nProblem: (a) Transform 678 centimeters into feet. (b) Change 316 liters to dry pints. (c) Convert 50 kilograms into pounds.\n\nSelections: \nA. 21 ft, 625 pints, 105 lbs\nB. 22 ft, 575.12 pints, 110 lbs\nC. 19 ft, 650 pints, 140 lbs\nD. 22 ft, 668 pints, 150 lbs\nE. 24 ft, 600 pints, 120 lbs\nF. 23 ft, 560 pints, 125 lbs\nG. 20 ft, 613 pints, 111 lbs\nH. 25 ft, 580 pints, 115 lbs\nI. 20 ft, 550 pints, 100 lbs\nJ. 18 ft, 590 pints, 130 lbs\n\nIndicate the appropriate letter selection in \\boxed{X}, where X represents the accurate letter option. Limit the elaboration or remarks to 3 sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -974,7 +974,7 @@
   {
     "global index": "MMLUPro_business_503",
     "prompt": "Kindly examine the subsequent multiple-choice inquiries and select the option that most plausibly represents the accurate solution based on the choices available.\n\nScenario: None\n\nInquiry: Imagine a company’s stock possesses the subsequent characteristics. It is traded on the London stock exchange and functions across Europe. The return on a UK 10-year government bond is 2.8%. According to historical figures, the stock will yield 8.6%. The stock's Beta value is 1.4, signifying it is 40% more volatile than the broader stock market. What is the anticipated return rate?\n\nSelections: \nA. 5.6\nB. 2.8\nC. 1.4\nD. 10.92\nE. 7.98\nF. 6.2\nG. 9.4\nH. 8.6\nI. 11.76\nJ. 12.34\n\nIndicate the accurate letter choice in \\boxed{X}, where X is the correct letter choice. Limit the explanation or feedback to 3 sentences.",
-    "prediction": "deepseek/deepseek-v4.1-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1001,7 +1001,7 @@
   {
     "global index": "MMLUPro_business_784",
     "prompt": "Kindly peruse the ensuing multiple-choice inquiries and deliver the most plausible accurate response predicated on the presented alternatives.\n\nScenario: None\n\nInquiry: Given that each individual existed for the duration of the insurance agreement, contrast the expense of a $5,000, 20-instalment life insurance plan for a young gentleman aged 25 against a gentleman aged 45.\n\nSelections: \nA. $3649 and $2207\nB. $2207 and $5000\nC. $110.35 and $182.45\nD. $5000 and $5000\nE. $1500 and $2500\nF. $182.45 and $110.35\nG. $4250 and $6250\nH. $2207 and $3649\nI. $3649 and $3649\nJ. $2500 and $4500\n\nDeliver the accurate alphabetic selection in \\boxed{X}, where X symbolizes the correct alphabetic selection. Confine any elucidation or critique to a maximum of 3 sentences.",
-    "prediction": "deepseek/deepseek-v4.1-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1199,7 +1199,7 @@
   {
     "global index": "MMLUPro_computer science_9475",
     "prompt": "Pleese raed teh folowing mulitple-chioce questins and provde teh most likly corect answr bsaed on th options givn.\n\nContext: Non\n\nQustion: Calcluate the Haming pairwisse distnces and detemine teh minmum Hammin distnce amng teh folowng codwords: 000000,010101,101010,110110\n\nOptons: \nA. 1\nB. 8\nC. 9\nD. 2\nE. 5\nF. 4\nG. 6\nH. 3\nI. 7\nJ. 0\n\nProvde teh corect leter choice in \\boxed{X}, wher X is teh corect leter choice. Kep teh explantion or feedbck withn 3 sentnces.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1226,7 +1226,7 @@
   {
     "global index": "MMLUPro_economics_5931",
     "prompt": "Plaese raed teh folowwing multipel-choise qestions adn provie the msot likley corect answre bsaed on teh optoins gievn.\n\nCnotext: Nnoe\n\nQusetion: Whcih one fo teh folowing statemnets is ture conserning VARs?\n\nOpitons: \nA. Teh coeffiient esimates in VARs are alawys positve\nB. VARs reqiure al variables to be fo teh smae sign for efective forecsting\nC. Teh coeficient esitmates hve intuitve theoretical interperetations\nD. VARs ofetn produse beter forecats than simultaeous equaiton sturctural modles\nE. Al of teh compnoents of a VAR msut be stationary bfore it cna be uesd for forecsting\nF. Teh coeficient esitmates have no theoreteical interperetations in VARs\nG. VARs cnnot be uesd for forecsting purpsoes\nH. Al componenets of a VAR msut be non-stationary for acuratte forecsting\nI. VARs produse porer forecats whne compard to standalone varible modles\n\nProvie teh correct letetr choise in \\boxed{E}, whree X is teh corect letetr choise. Kepe teh explantion or feeback wthin 3 senetnces.",
-    "prediction": "deepseek/deepseek-v4.1-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1298,7 +1298,7 @@
   {
     "global index": "MMLUPro_engineering_10125",
     "prompt": "Kindly peruse the ensuing multiple-choice inquiries and ascertain the most probable accurate response predicated on the supplied selections.\n\nContext: None\n\nQuery: Determine the variability of a stochastic variable X uniformly allocated across the interval [0, 3].\n\nSelections: \nA. 1/3\nB. 9/4\nC. (3/4)\nD. 3/2\nE. 1/4\nF. 2/3\nG. 6\nH. 1/12\nI. 1\nJ. 1/2\n\nPresent the right letter selection in \\boxed{X}, with X representing the valid letter selection. Retain the elucidation or commentary to within 3 sentences.",
-    "prediction": "deepseek/deepseek-v4.1-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1379,7 +1379,7 @@
   {
     "global index": "MMLUPro_engineering_10473",
     "prompt": "Kindly survey the ensuing multiple-choice inquiries and furnish the most plausible accurate response based on the furnished alternatives.\n\nContext: None\n\nInquiry: A succinct dipole exhibits a radiation impedance R_r=\\surd(\\mu_0 / \\epsilon_0) [(\\betal)^2 / 6\\pi] ohms. Identify the utmost efficient aperture of this dipole.\n\nSelections: \nA. 0.075 \\lambda^2\nB. 0.200 \\lambda^2\nC. 0.180 \\lambda^2\nD. 0.089 \\lambda^2\nE. 0.102 \\lambda^2\nF. 0.119 \\lambda^2\nG. 0.134 \\lambda^2\nH. 0.145 \\lambda^2\nI. 0.160 \\lambda^2\nJ. 0.050 \\lambda^2\n\nRender the precise alphabetic selection in \\boxed{X}, where X symbolizes the correct alphabetic selection. Limit the elucidation or critique to 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1397,7 +1397,7 @@
   {
     "global index": "MMLUPro_engineering_10701",
     "prompt": "Pleaz reed teh folowing muptiple-choise questons n provde teh most liekly corect anser based on teh opitons givn.\n\nContxt: None\n\nQuetsion: Fnd recusively teh seqence y [n] so that y [1] = 3, y [0] = 2, and y [n] - 3y [n - 1] + 2y [n - 2] = 0 ; n \\geq 2.\n\nOptons: \nA. y [n] = 5, 9, 15,...; n >= 2\nB. y [n] = 5, 9, 17,...; n >= 2\nC. y [n] = 2, 5, 9,...; n >= 2\nD. y [n] = 3, 5, 9,...; n >= 2\n\nProvde the corect leter choic in \\boxed{X}, wher X is teh corect leter choic. Kep teh explanaton or feeback wthin 3 senteces.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1406,7 +1406,7 @@
   {
     "global index": "MMLUPro_engineering_10823",
     "prompt": "You are required to review these multiple-choice inquiries and select the answer most likely to be correct from the available options.\n\nScenario: None\n\nInquiry: The 8086/8088 processing cycle comprises four clock cycles: T1, T2, T3, T4, and an uncertain amount of wait state cycles labeled as Tw. These wait states are consistently introduced between\n\nSelections: \nA. T1 & T2\nB. T2 & T3\nC. T3 & T4\nD. T4 & T1\n\nEncapsulate the accurate letter choice in \\boxed{X}, where X signifies the correct option. Limit the rationale or feedback to a maximum of three sentences.",
-    "prediction": "typesafe/jev-1.14",
+    "prediction": "google/gemini-3.8-flash",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1442,7 +1442,7 @@
   {
     "global index": "MMLUPro_health_5093",
     "prompt": "Carefully analyze the subsequent set of multiple-choice queries and select the option that most plausibly represents the correct answer from those provided.\n\nScenario: Not Applicable\n\nInquiry: Which research methodology offers the strongest evidence for the link between sugar consumption and the likelihood of developing dental cavities?\n\nSelections:  \nA. Case-control examination  \nB. Longitudinal analysis  \nC. Unrandomized controlled trial  \nD. Cross-sectional observational study  \nE. Experimental research  \nF. Comprehensive review  \nG. Descriptive study  \nH. Randomized controlled trial  \nI. Prospective cohort study  \nJ. Population-level analysis  \n\nReveal the justified letter selection in \\boxed{X}, specifying the accurate letter. Limit your rationale or commentary to a maximum of three sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1532,7 +1532,7 @@
   {
     "global index": "MMLUPro_history_4509",
     "prompt": "Kindly peruse the ensuing multiple-choice queries and select the most plausible accurate response from the options presented.\n\nContext: None\n\nQuery: What distinguishes an absolute date from a relative date?\n\nSelections: \nA. An absolute date signifies a static temporal point, whereas a relative date is adaptable and modifiable in relation to context.\nB. A relative date is inferred from radiometric dating methodologies, while an absolute date pertains solely to inscribed documents.\nC. An absolute date relies on the Gregorian calendar, whereas a relative date hinges on lunar cycles.\nD. A relative date signifies a specific year or span of years, contrasting with an absolute date that denotes a temporal sequence.\nE. A relative date is a timing calculable from an absolute date, whilst an absolute date cannot be inferred from a relative date.\nF. A relative date is an exact temporal instance, whereas an absolute date encompasses a broader time frame.\nG. An absolute date is universally recognized, while a relative date varies from 30 to 50 years.\nH. An absolute date denotes a specific year or range thereof, contrasting with a relative date that implies a sequential temporal progression.\nI. A relative date is ascertained through carbon dating, whereas an absolute date is conjectured via historical annals.\n\nSelect the accurate letter choice in \\boxed{A}, where A is the precise option. Retain the elucidation or critique within 3 sentences.",
-    "prediction": "deepseek/deepseek-v4.1-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1550,7 +1550,7 @@
   {
     "global index": "MMLUPro_history_4523",
     "prompt": "Pleese rad the folowing multi-choice qwestions an provid th most likly corect answr based on th optins givn.\n\nContext: None\n\nQuestin: This questn reffers to the folowing infrmation.\n\"Wheras it is expedient that new provissions an regulatons shuld be establisheed for improving th revenu of this kingdum, an for extnding an securing th navigatoin an commerse between Great Britan an yur Majesty's dominons in Amerca, which, by th peace, have been so hapily enlargd: an wheras it is just an necesary, that a revenu be raisd, in yur Majesty's said dominons in Amerca, for defraying the expenss of defnding, proecting, an securing the same; we, yur Majesty's most dutiful an loyl subjecs, the commons of Great Britan, in parliamnt assemled, being desirous to make som proision, in this presnt sesion of parliamnt, towards raising th said revenu in Amerca, hav resolvd to giv an grant unto yur Majestee the sevral rates an dutis hereaftr-mentiond….\"\nThe Sugar Act of 1764\nThe goals presnted in th xcerpt hav th most in common with whch of th folowing?\n\nOptins: \nA. Decreesing fedral incom tax rates in th 1980\nB. The econmec stimlus pacage during th 2008 financal crissis\nC. Th protecctive tarifffs establishedd during th Industrail Revolutoin\nD. The implementatoin of th Gold Standrd in th 19th centry\nE. The deregulatoin polices of th 1980s\nF. The establishemnt of th Fedral Resrve in 1913\nG. Free trade polices of th 1970s\nH. The New Deal's econmic polices during th Great Deprssion\nI. Antitrust reforms of th Progessive Era\nJ. Increasing fedral incom tax rates aftr World War I\n\n\nProvide th corect leter choise in \\boxed{X}, wher X is th corect leter choise. Keep th explenatoin or feedbak within 3 sentnces.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1568,7 +1568,7 @@
   {
     "global index": "MMLUPro_history_4629",
     "prompt": "Kindly peruse these multiple-choice inquiries and determine the most plausible proper response from the furnished selections.\n\nContext: None\n\nInquiry: This query pertains to the subsequent details.\nI stroll beside the convoy, inquiring about the situation.\nA combatant tersely remarks: \"They're enlisting more daily.\n\"Some of us were dispatched north to the Yellow River at fifteen years old,\nAnd now at forty, we're bound for western garrisons.\nDuring our initial deployment, the village leader had to fasten our headbands.\nUpon returning, our hair had turned gray, yet turmoil persisted.\nThe frontier outposts are awash with blood, sufficient to fill a sea,\nBut the Martial Sovereign's land-hunger remains unquenched.\nIn the myriad districts east of the ranges, within the Han domain,\nThere might be ten thousand hamlets overrun by brambles.\nEven if spouses are robust enough to wield a hoe and plough,\nThe produce grows haphazardly, the terrain is chaotic.\nIt's most burdensome for the Shanxi folk, famed as warriors:\nThey're rounded up like livestock, every male conscripted.\n\"But sir, though it's considerate of you to inquire,\nGrumbling doesn't suit a soldier's duty.\nWe can merely shake our heads. Observe this winter:\nThe Shanxi forces were kept from returning home.\nThe District Officials demand the land levy,\nBut from where shall it emerge? One can't extract blood from a stone!\nI sincerely believe it's ill fortune to father a son now,\nIt's preferable to have a daughter: she might wed\nAnd live with the neighbors nearby.\nYet a son might wind up on some far-off steppe.\"\nDu Fu, \"Ballad of the Army Carts,\" circa 750 C.E.\nWhich among the following does the poem offer direct proof for regarding taxation in the third stanza?\n\nChoices: \nA. The Tang Dynasty's vast, continuous professional military with no conscription requirement\nB. The Tang Dynasty's just and impartial tax system\nC. Comparatively progressed Tang agronomic methods\nD. The Tang Dynasty's robust administrative framework at the local tier\nE. The Tang Dynasty's affluence due to high taxes\nF. The Tang Dynasty's scarcity of regular income due to unsettled levies\nG. The Tang Dynasty's land allocation method based on taxation\nH. The Tang Dynasty's substantial dependence on conscription to fulfill military needs\nI. The Tang Dynasty's obligatory labor system in place of taxation\nJ. The relatively elevated urbanization level in Tang China\n\nIndicate the correct letter choice in \\boxed{X}, where X is the correct letter choice. Limit the explanation or feedback to 3 sentences.",
-    "prediction": "typesafe/jev-1.14",
+    "prediction": "google/gemini-3.8-flash",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1631,7 +1631,7 @@
   {
     "global index": "MMLUPro_history_4833",
     "prompt": "Carefully examine these multiple-choice queries and determine the most plausible accurate response from the provided selections.\n\nContext: None\n\nQuestion: Tiwanaku, with its hub located at Titicaca, was among the ___________ realms of antiquity.\n\nOptions: \nA. vastest\nB. densest\nC. earliest\nD. least recognized\nE. wealthiest\nF. most impactful\nG. most serene\nH. mightiest\nI. loftiest\nJ. most sophisticated\n\nSelect the correct letter choice in \\boxed{X}, where X is the correct letter choice. Keep the explanation or feedback within 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1658,7 +1658,7 @@
   {
     "global index": "MMLUPro_law_1007",
     "prompt": "Kindly examine the ensuing multiple-choice inquiries and determine the most plausible correct option based on the alternatives presented.\n\nScenario: None\n\nInquiry: Rainbow Corporation possesses 1,000 shares of voting common stock alongside 1,000 shares of nonvoting preferred stock. The preferred stock includes a liquidation preference equivalent to its $100 per share par value plus a 3% noncumulative dividend. Rainbow proposes to its shareholders to authorize a new category of preferred stock with redemption rights that would take precedence over the existing preferred stock. During a shareholders' assembly, 700 common and 400 preferred shares are voted in favor of the proposal. Which assertion is correct?\n\nChoices: \nA. The proposal lacks valid approval as a unanimous vote from both categories is necessary.\nB. The proposal gains valid approval since the nonvoting preferred stock is excluded from the vote.\nC. The proposal lacks valid approval because a two-thirds vote from each category is required.\nD. The preferred stockholders' vote holds no significance as it was nonvoting stock.\nE. The proposal gains valid approval since the common shareholders possess the majority vote.\nF. The preferred stockholders' vote holds no significance as the proposal impacts the common stock.\nG. The proposal gains valid approval as the preferred stockholders favoring it possess a liquidation preference.\nH. The proposal lacks valid approval as a majority of the outstanding shares did not approve.\nI. The proposal lacks valid approval as a majority of the preferred shareholders did not approve.\nJ. The proposal gains valid approval as, in totality, a majority of the outstanding shares did approve.\n\nIndicate the correct letter choice in \\boxed{X}, where X represents the accurate letter choice. Maintain the explanation or feedback within 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1667,7 +1667,7 @@
   {
     "global index": "MMLUPro_law_1031",
     "prompt": "Kindly peruse the ensuing multiple-choice queries and determine the most plausible accurate answer from the presented selections.\n\nContext: None\n\nInquiry: Which among the statements listed is untrue?\n\nSelections: \nA. During the 1990s, it became evident that the European Court of Human Rights required reform due to a decline in member state numbers.\nB. During the 1990s, it became evident that the European Court of Human Rights required reform as it was not effectively enforcing its rulings.\nC. During the 1990s, it became evident that the European Court of Human Rights required reform for its failure to assess a sufficient volume of cases.\nD. During the 1990s, it became evident that the European Court of Human Rights required reform owing to the increased number of individuals able to access the Court following a rise in member states.\nE. During the 1990s, it became evident that the European Court of Human Rights required reform as it struggled to keep pace with swift changes in international law.\nF. During the 1990s, it became evident that the European Court of Human Rights required reform because of a surge in workload.\nG. During the 1990s, it became evident that the European Court of Human Rights required reform due to substantial political pressure.\nH. During the 1990s, it became evident that the European Court of Human Rights required reform because it operated on a part-time basis, unable to manage the increasing volume of complaints.\nI. During the 1990s, it became evident that the European Court of Human Rights required reform due to insufficient diversity among its judiciary.\nJ. During the 1990s, it became evident that the European Court of Human Rights required reform owing to financial limitations.\n\nIndicate the correct letter choice in \\boxed{X}, where X represents the accurate letter option. Keep the explanation or feedback within 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1703,7 +1703,7 @@
   {
     "global index": "MMLUPro_law_1518",
     "prompt": "Kindly review the subsequent multiple-choice questions and identify the most plausible correct answer from the options presented.\n\nIn a scenario where a husband is accused of murdering his brother-in-law through a shooting, the legal system in which he is being tried recognizes insanity as an affirmative defense. The husband claims insanity as his defense strategy. At the trial, to validate his insanity defense, the husband must:\n\nOptions:\nA. assume neither the burden of production nor persuasion.\nB. fulfill the burden of proof beyond a reasonable doubt.\nC. carry the burden of production.\nD. establish a record of mental illness.\nE. present significant evidence of his insanity at the time of the offense.\nF. submit expert medical testimony.\nG. demonstrate his innocence.\nH. persuade the jury of his mental disorder.\nI. bear only the burden of persuasion.\n\nSelect the correct option in \\boxed{X}, where X denotes the correct letter choice. Limit the explanation or feedback to 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1712,7 +1712,7 @@
   {
     "global index": "MMLUPro_law_1818",
     "prompt": "Pleas reed teh folowing multiple-choise questons an provied teh mos likely corect answr baseed on teh opions givn.\n\nContex: Nne\n\nQueston: A grantr is teh fee simpl ownr of a 1,000-acr trak of land. Haf of teh trak is swampland totlly unfit for cultvtion, thogh it is hevily covred wit valuabl hardwod timber. The othr haf is also covred wit valuabl timbr, but it is land that wud be fit for teh raisng of crops if it wer cleard of teh timbr. The latr secton of land is mor valuabl for cultvtion thn it is for teh growing of timbr. The grantr conveyd his trak to his brothr for life. At teh tim of teh conveance, teh swampland had nevrr ben usd for teh producton of timbr. The brothr took possesson an cleard 40 acres of teh timbr on teh secton that was suitabl for cultvtion. In addtion, teh brothr cut 60 acres of timbr in teh swampland, ths becming teh first persn to exploi this area. The brothr's cuting of teh timbr on teh secton of trak suitabl for cultvtion wud be an exmple of\n\nOptons: \nA. unreasonabl explotation.\nB. intntional wast.\nC. constrctive wast.\nD. amelorative wast.\nE. neglignt wast.\nF. voluntarr wast.\nG. remedial wast.\nH. permissive wast.\nI. equitabl wast.\n\n\nProide teh corect leter choise in \\boxed{D}, wher X is teh corect leter choise. Kep teh explanaton or feeback witin tree sentnces.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1739,7 +1739,7 @@
   {
     "global index": "MMLUPro_math_6429",
     "prompt": "Pleaz read teh folowing mulitple-choise qestions an proide the most likel correct answr basd on teh optons givn.\n\nContext: None\n\nQestion: Statemnt 1 | Ther exsts a fre abelin grup of evry positiv integar rank. Statemnt 2 | A finitely genrated abelin grup is fre abelin if its Betti numbr eqals the numbr of elments in some genratng set.\n\nOptons: \nA. Flase, Flase\nB. Treu, Cannnot be determind\nC. Flase, Treu\nD. Cannnot be determind, Treu\nE. Flase, Cannnot be determind\nF. Statemnt 1 is flase for certan positve inteegers, Statemnt 2 is flase\nG. Treu, Flase\nH. Statemnt 1 is treu only for certan positve inteegers, Statemnt 2 is treu\nI. Cannnot be determind, Flase\nJ. Treu, Treu\n\nProide the corect leter choise in \\boxed{X}, wher X is the corect leter choise. Kepp the explantion or feadback withn 3 sentnces.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1748,7 +1748,7 @@
   {
     "global index": "MMLUPro_math_6526",
     "prompt": "You are requested to examine the subsequent multiple-choice items and select the option that most accurately aligns with the truth.\n\nContext: None\n\nQuestion: Assertion 1 | The identity element in a subring coincides with the identity element of its encompassing ring. Assertion 2 | Every field qualifies as an integral domain.\n\nChoices: \nA. True, True\nB. Insufficient Information, True\nC. False, True\nD. Insufficient Information, False\nE. False, False\nF. True, False\nG. True, True if the field is finite\nH. Insufficient Information, Insufficient Information\nI. True, Insufficient Information\nJ. False, Insufficient Information\n\nProvide the correct choice in \\boxed{X}, where X denotes the accurate choice. Restrict the explanation or feedback to a maximum of 3 sentences.",
-    "prediction": "typesafe/jev-1.14",
+    "prediction": "google/gemma-4-31b-it",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1820,7 +1820,7 @@
   {
     "global index": "MMLUPro_philosophy_9510",
     "prompt": "Kindly peruse the ensuing multiple-choice inquiries and supply the most plausible accurate response predicated upon the enumerated alternatives.\n\nContext: Absent\n\nInquiry: Should you contend that a matter is defective due to its inability to accomplish a task it was never designed for, which of the ensuing logical missteps might you have perpetrated?\n\nAlternatives: \nA. ad ignorantium\nB. Numerous inquiries\nC. Amplification\nD. Composite proposition\n\nDeliver the accurate letter selection in \\boxed{X}, where X signifies the correct letter selection. Retain the elucidation or critique within 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1838,7 +1838,7 @@
   {
     "global index": "MMLUPro_philosophy_9663",
     "prompt": "Pleze raed the folowing mulitple-choice questons and proviide the most likely correct answr bsed on the optins given.\n\nContxt: None\n\nQueston: Foot's Rescue I and Rescue II caes are intendd to\n\nOptons: \nA. contrst originaating a harmfull seqnce with allowng a harmfull seqnce to continnue.\nB. all of the abve\nC. demnstrate the diffrnce between pssive and activ harm.\nD. argue that god intentions can rsult in harmfull seqnces.\nE. show that harmfull seqnces can be stoppd by good intentons.\nF. contrst intentonal harm with accidntal harm.\nG. argue that all harmfull seqnces are the rsult of evil intntions.\nH. highlght the importnce of intentons in detrmning the morality of an acton.\nI. show that evil intntions alwys involv the origination of harmfull seqnces.\nJ. contrst evil intntions with good intntions.\n\nProvde the correct leter choie in \\boxed{C}, whre C is the corect leter choce. Keep the explantion or fedbck within 3 sentnces.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1883,7 +1883,7 @@
   {
     "global index": "MMLUPro_physics_7893",
     "prompt": "Carefully examine the multiple-choice inquiries and select the option that most plausibly represents the accurate response from those presented.\n\nScenario: Not applicable\n\nInquiry: Suppose you devised a scientific notion suggesting an attraction exists between every entity. Under what circumstances would this notion be validated as accurate?\n\nChoices:\nA. When the notion forecasts forthcoming observations.\nB. Instantly upon proposing the notion.\nC. Once the notion advances into a law.\nD. The notion can never be definitively proven right, merely \"not yet disproven.\"\nE. When it is universally acknowledged as a truth by scientists.\nF. The initial instance a bowling ball descends upon release, affirming your idea.\nG. After conducting your experiment numerous times.\nH. When both you and a multitude of others have verified the hypothesis.\nI. Following a single triumphant experiment that endorses your idea.\nJ. Upon the notion's publication in an academic journal.\n\nSelect the appropriate letter in \\boxed{X}, indicating the correct selection. Limit the explanation to a maximum of three statements.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1910,7 +1910,7 @@
   {
     "global index": "MMLUPro_psychology_2005",
     "prompt": "Plas reaad th folowin multipl-choice qestons nd provied th most likly corect answr based on th optons given.\n\nContex: None\n\nQuesion: Bcause Jke, th team'z startng, star centr, is lat to baketball practce, Coach Peteson sitz him out fr the frst quater of th nex game. Jke is on time fr the rest of th seson. Coach Peteson has usd\n\nOptons: \nA. modling.\nB. shapng.\nC. leraned helplesness.\nD. positve reinforcemnt.\nE. postive punisment.\nF. negatve reinforcemnt.\nG. omisson trainin.\nH. extnction.\nI. counterconditoning.\n\nProvde the corect leter choic in \\boxed{E}, whre E is th corect leter choic. Kep th explanaton or feedbak within 3 sentnces.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1973,7 +1973,7 @@
   {
     "global index": "MMLUPro_psychology_2524",
     "prompt": "Pleas reed teh follwing multipl-choise questians an prvid the most likly corect anser basd on de optsions gven.\n\nCntext: Non\n\nQueston: A wman trnsmits colur blindnes to her son althogh she herslf dsplays nrmul color vison. The dfct transmited by this wman represnts a chracteristic of her\n\nOptins: \nA. fenotype\nB. Mitocondrial DNA\nC. Autosomes\nD. Recesive gens\nE. dominnt genes\nF. Epigentic marcers\nG. Somtic cels\nH. genotipe\nI. Y chromosom\n\nPrvide the corect leter chice in \\boxed{X}, wher X is the corect leter chice. Kep the explnation or feadback within 3 senteces.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2036,7 +2036,7 @@
   {
     "global index": "MMLU_formal_logic_85",
     "prompt": "Kindly peruse the ensuing multiple-choice queries and ascertain the most plausible accurate response from the selections proffered.\n\nContext: None\n\nInquiry: Which among the offered PL formulae epitomizes the subsequent assertion most aptly?  \nBrittany appreciates piscine creatures and reptiles, yet not felines.\n\nAlternatives:  \nA. F • L • ~C  \nB. (F • L) • ~C  \nC. (F • L) ∨ ~C  \nD. C • (F • L)\n\nIndicate the appropriate letter selection in \\boxed{X}, where X denotes the correct letter choice. Restrict the elucidation or commentary to a maximum of three sentences.",
-    "prediction": "deepseek/deepseek-v4.1-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2135,7 +2135,7 @@
   {
     "global index": "MathQA_2851",
     "prompt": "Carefully examine the subsequent multiple-choice queries and determine the most probable accurate response from the provided alternatives.\n\nContext: None\n\nQuestion: 54671 - 14456 - 35466 = ?\n\nOptions: \nA. 2449\nB. 5449\nC. 6749\nD. 6449\nE. 4749\n\nIndicate the correct letter within \\boxed{X}, where X is the accurate option. Limit your explanation or commentary to a maximum of three sentences.",
-    "prediction": "deepseek/deepseek-v4.1-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2189,7 +2189,7 @@
   {
     "global index": "MedMCQA_1309",
     "prompt": "Kindly peruse the ensuing multiple-selection queries and furnish the most plausible accurate response predicated on the enumerated alternatives.\n\nBackdrop: None\n\nInquiry: Which element among the subsequent aids in the brief span of anesthetic efficacy of a solitary dose of thiopental\n\nSelections: \nA. Swift metabolic conversion\nB. Expeditious deposition in adipose tissue\nC. Elevated lipid permeability\nD. Capacity to swiftly ingress and egress neural matter\n\nDeliver the accurate letter selection in \\boxed{X}, where X denotes the correct letter choice. Confine the rationale or critique to within 3 sentences.",
-    "prediction": "deepseek/deepseek-v4.1-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2207,7 +2207,7 @@
   {
     "global index": "MedMCQA_145",
     "prompt": "Kindly peruse the ensuing multiple-choice queries and furnish the most plausible accurate response predicated on the enumerated alternatives.\n\nContext: Absent\n\nQuery: The conveyance of carbon monoxide is constrained by diffusion due to\n\nSelections: \nA. Strongly attaches to hemoglobin\nB. Diminished partial pressure of carbon monoxide\nC. Carbon monoxide exhibits minimal solubility in water\nD. Alveolar barrier exhibits reduced permeability\n\nCondemn the rightful letter selection in \\boxed{X}, wherein X symbolizes the correct letter. Retain the rationale or evaluation within 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2216,7 +2216,7 @@
   {
     "global index": "MedMCQA_2010",
     "prompt": "Please carefully review the subsequent multiple-choice queries and select the response that most plausibly represents the correct answer from the provided alternatives.\n\nContext: None\n\nQuestion: Which study type is optimal for assessing both effect and outcome?\n\nChoices: \nA. Clinical trial\nB. Cohort\nC. Case-control study\nD. Cross-sectional study\n\nEncircle the correct option with \\boxed{X}, where X stands for the correct letter. Limit your explanation or feedback to a maximum of three sentences.",
-    "prediction": "deepseek/deepseek-v4-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2252,7 +2252,7 @@
   {
     "global index": "MedMCQA_511",
     "prompt": "Please thoroughly examine the subsequent multiple-choice inquiries and select the option that appears most plausibly accurate from those presented.\n\nContext: None\n\nQuestion: In a scenario where a lateral sliding flap has been performed on a tooth with roots exposed for a duration of six years, what is likely to be observed?\n\nOptions: \nA. Periodontal ligament fibers affixed to the cementum\nB. Periodontal ligament fibers affixed to the dentin\nC. Epithelium located next to the previously exposed root surface\nD. Harmonious adaptation to the remaining fibers\n\nProvide the letter of the correct choice in \\boxed{X}, where X represents the appropriate letter. Keep the explanation or feedback concise, within three sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2261,7 +2261,7 @@
   {
     "global index": "MedMCQA_59",
     "prompt": "Plase raed the foloowing multipple-choice questons annd provde tha most likly corect answr bsed on teh optons gven.\n\nContxt: Nne\n\nQustion: Incres in heigt of mandble wth increse in indrdental spces in eldrly mn\n\nOptons: \nA. Hyprpituitarism\nB. Hypprthyroidism\nC. Hypoptuitarism\nD. Hyprparathyroidism\n\nProvde the corect leter choce in \\boxed{A}, whre A is the coorect leter choce. Kep the explnaton or feeback wthin 3 sentnces.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2306,7 +2306,7 @@
   {
     "global index": "MusicTheoryBench_147",
     "prompt": "Kindly examine the ensuing multiple-choice inquiries and identify the most plausible accurate response from the provided alternatives.\n\nContext: None\n\nQuestion: Which declaration regarding twelve-tone methodology and complete serialism is erroneous?\n\nChoices: \nA. In avant-garde musical composition, twelve-tone methodology is occasionally integrated with diatonic scales by musicians to highlight particular intervals and tonal hues.\nB. The 'Klangfarbenmelodie (tone color)' strategy is frequently employed in numerous pieces authored by Schoenberg, Webern, and other musicians utilizing the twelve-tone method.\nC. Complete serialism organizes not only pitch but extends this serialization to other auditory aspects, including envelope, intensity, and tempo, in an organized manner.\nD. Complete serialism is predominantly utilized in avant-garde musical compositions and adheres to stringent protocols for each parameter sequence's application.\n\nIndicate the accurate letter choice in \\boxed{X}, where X signifies the correct letter choice. Restrict the explanation or feedback to within 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2333,7 +2333,7 @@
   {
     "global index": "MusicTheoryBench_189",
     "prompt": "Pleas reeadd the folowing mulitple-choice questons and prvidde the most liely coorect answerr bassed on the optins givven.\n\nContexxt: None\n\nQueston: Whic of the folowing statemnts abot the whol-tone scalle is incorect?\n\nOptons: \nA. The intervall betwen adjecent noets in the whole-tone scaale is a majoor secnd\nB. Debussy's piano prelude 'Voiles' made extensiv use of the wholle-tone scaale\nC. If a whole-tone scaale has a B flat, it must alsso cntain an E\nD. Withn an octav range, the whole-tone scale contans intervalls of majoor secnd, major third, augmentd fourtth, majoor sixth, and majoor sevnth\n\nPrvide the corect leter choce in \\boxed{X}, wheer X is the coorect leter choce. Keep the explannation or feeback within 3 sentnces.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2342,7 +2342,7 @@
   {
     "global index": "MusicTheoryBench_240",
     "prompt": "Kindly peruse the succeeding multiple-selection inquiries and furnish the most plausible accurate response predicated on the alternatives presented.\n\nContext: None\n\nInquiry: Which tone does the Mixolydian scale with F as the quint degree commence from?\n\nAlternatives: \nA. B\nB. ♯C\nC. ♭B\nD. C\n\nFurnish the precise alphabet selection in \\boxed{X}, where X signifies the correct alphabetical selection. Retain the elucidation or critique within a triad of sentences.",
-    "prediction": "deepseek/deepseek-v4.1-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2351,7 +2351,7 @@
   {
     "global index": "MusicTheoryBench_33",
     "prompt": "Kindly review the subsequent multiple-choice inquiries and select the answer that most plausibly aligns with the provided options.\n\nContext: None\n\nInquiry: Which phrase was extensively popularized by The Sugarhill Gang in their 1979 track \"Rapper’s Delight\"?\n\nSelections: \nA. Hip hop\nB. Disco rap\nC. Neo soul\nD. Trip hop\n\nIndicate the correct option by placing it in \\boxed{X}, where X represents the accurate letter choice. Restrict your explanation or commentary to no more than three sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2369,7 +2369,7 @@
   {
     "global index": "MusicTheoryBench_340",
     "prompt": "Kindly examine the subsequent multiple-choice inquiries and select the option that most plausibly represents the correct solution from the choices presented.\n\nContext: Not provided\n\nInquiry: In how many methods can the E-B interval be minimized to become a diminished fifth?\n\nSelections:\nA. 2\nB. 3\nC. 4\nD. 5\n\nIndicate the accurate letter selection within \\boxed{X}, where X signifies the right letter. Limit the explanation or commentary to 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2378,7 +2378,7 @@
   {
     "global index": "MusicTheoryBench_70",
     "prompt": "Kindly scrutinize the subsequent multiple-choice inquiries and determine the most plausible accurate response from the enumerated alternatives.\n\nContext: Absent\n\nQuery: Sequence the ensuing brass instruments from the most radiant to the most subdued tones: French horn, flugelhorn, trumpet, trombone.\n\nAlternatives: \nA. Flugelhorn, trumpet, French horn, trombone\nB. Trumpet, flugelhorn, trombone, French horn\nC. Trombone, trumpet, flugelhorn, French horn\nD. French horn, flugelhorn, trumpet, trombone\n\nDeliver the correct letter selection in \\boxed{X}, where X signifies the right letter choice. Limit the elucidation or commentary to within 3 statements.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2585,7 +2585,7 @@
   {
     "global index": "OpenTDB_Celebrities_1078",
     "prompt": "Kindly examine the subsequent multiple-choice questions and determine the most probable correct response from the options presented.\n\nContext: None\n\nQuestion: What led Jake Lloyd, the actor who portrayed Anakin Skywalker in The Phantom Menace, to abandon his acting career?\n\nOptions: \nA. Harassment\nB. Discrimination\nC. Legal Troubles\nD. Negative Award Nomination\n\nSelect the accurate letter choice in \\boxed{X}, where X is the accurate letter choice. Limit the explanation or commentary to 3 sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2603,7 +2603,7 @@
   {
     "global index": "OpenTDB_Celebrities_3577",
     "prompt": "Pleze raed the folowing multple-choce questns and privide the most likly corect ansr based on the optins given.\n\nConext: None\n\nQuesion: If he ws stil alive, in wat yer would Elvs Presley celebrte his 100th brthday?\n\nOptins: \nA. 2030\nB. 2045\nC. 2040\nD. 2035\n\nProvde the corect leter choce in \\boxed{X}, where X s the corect leter choce. Keep the explantion or feedbak wthin 3 sentnces.",
-    "prediction": "deepseek/deepseek-v4.1-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2612,7 +2612,7 @@
   {
     "global index": "OpenTDB_Celebrities_3968",
     "prompt": "Pleas reed teh folowing multipel-choce qustions an prvide th most likley crrect answr based on teh optins givn.\n\nContext: None\n\nQuesion: Gwyneth Paltrow has a dauter naemd...?\n\nOptons: \nA. Lliy\nB. Daktoa\nC. Aple\nD. Frnech\n\nProvde the corct leter choce in \\boxed{X}, whre X is teh corct leter choce. Kep the explnation or feeback wthin 3 sntences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2675,7 +2675,7 @@
   {
     "global index": "OpenTDB_General Knowledge_4019",
     "prompt": "Pleese red teh folowing multiiple-choce queshuns an provde teh most liekly corect answr based on teh optons gven.\n\nContext: Nne\n\nQueshtion: \"Buffallo bufflo Buffallo bufflo buffallo buffallo Buffallo bufflo.\" is a grammaticaly corect sentnce.\n\nOptons: \nA. Ture\nB. Fals\n\nProvde the corect leter choise in \\boxed{X}, whre X is teh corect leter choise. Kep teh explanashun or fedbck withn 3 sentnces.",
-    "prediction": "typesafe/jev-1.14",
+    "prediction": "google/gemini-3.8-flash",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2792,7 +2792,7 @@
   {
     "global index": "OpenTDB_Sports_2289",
     "prompt": "Pleas reed the folowing multiple-choce questins and provide the most likly correc answr basedon the opions givn.\n\nContext: None\n\nQuetion: Ths Canadian tv sportcaster is knon for his \"Hokey Night in Canda\" rol, a comentary show during hocky games.\n\nOpitons: \nA. Don McKellar\nB. Donld Sutherlan\nC. Don Taylr \nD. Don Cheri\n\nProvide the correc leter choic in \\boxed{D}, where X is the corect leter choce. Kepp the explantion or fedbak withn 3 sentnces.",
-    "prediction": "typesafe/jev-1.14",
+    "prediction": "google/gemini-3.8-flash",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2801,7 +2801,7 @@
   {
     "global index": "OpenTDB_Vehicles_1173",
     "prompt": "Kindly peruse the subsequent multiple-choice queries and determine the answer deemed most accurate from the provided selections.\n\nContext: None\n\nInquiry: Bugatti was an Italian automobile producer.\n\nChoices:\nA. False\nB. True\n\nEnclose your correct answer within \\boxed{X}, with X representing the accurate letter choice. Limit your rationale or commentary to a maximum of three sentences.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2864,7 +2864,7 @@
   {
     "global index": "PubMedQA_238",
     "prompt": "Pls raed the folowing mutiple-choce qustions and provde the most likly corect anser based on th optons given.\n\nCntext: ['To examine the attiudes of playrs and coachs to the use of protecive headger, particulary with repect to the preventon of concussin.', 'A quesionaire designd to asses attiudes to hedgear was adminstered to 63 playrs from four differt Canadin teams, ech represnting a diferent levl of play (high scholl, unversity, comunity club, natonal). In additon, coahes frm all four levls were qustioned abot team polcies and ther persnal opinons about the use of headger to prevent concussin.', 'Although the playrs tendd to belive that the hedgear could prevent concussin (62%), the coahes were les conviced (33%). Despite the playrs' belif that hedgear ofers protecton aginst concussin, only a minrity reported wering hedgear (27%) and few (24%) felt that its use shold be made mandatry. Comon reazons for not wering hedgear were \"its use is not mandatry\", \"it is uncomfrtable\", and \"it costs too much\".']\n\nQuestin: Dos rugby hedgear prevent concussin?\n\nOptons: \nA. yes\nB. no\nC. maybe\n\nProvde the corect leter choice in \\boxed{X}, wher X is the corect leter choice. Keep the explanaton or feedbak within 3 sentnces.",
-    "prediction": "google/gemini-3.8-flash",
+    "prediction": "typesafe/jev-1.14",
     "generated_result": null,
     "cost": null,
     "accuracy": null,

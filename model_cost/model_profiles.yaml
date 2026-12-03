@@ -480,6 +480,12 @@ models:
     source: "https://openrouter.ai/typesafe/jev-1.14"
     note: "TypeSafe's decision model, served by TypeSafe through OpenRouter's Decisions API (https://openrouter.ai/api/v1/models/typesafe/jev-1.14/endpoints); output is free. Missing from OpenRouter's /api/v1/models list, so the sync can't read it."
     sync: false
+  "liquid/d1.3-ultra":
+    price: {input: 0.042, output: 0}
+    as_of: "2026-12-03"
+    source: "https://openrouter.ai/liquid/d1.3-ultra"
+    note: "Liquid AI's decision model, served through OpenRouter's Decisions API (https://openrouter.ai/api/v1/models/liquid/d1.3-ultra/endpoints); output is free. Listed only with output_modalities=decisions, so the sync can't read it."
+    sync: false
   "upstage/solar-mini":
     price: {input: 0.15, output: 0.15}
     as_of: null
