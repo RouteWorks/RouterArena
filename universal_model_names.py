@@ -164,6 +164,11 @@ universal_names = [
     "anthropic/claude-sonnet-5.5",
     "google/gemini-3.5-flash-lite",
     "google/gemini-3.7-flash",
+    # argrouter pool additions (all served via OpenRouter)
+    "google/gemini-3.7-flash@low",
+    "google/gemini-3.7-flash@minimal",
+    "deepseek/deepseek-v4.1-flash-1017",
+    "tencent/hy4-flash",
     "google/gemini-3.8-flash",
     "moonshotai/kimi-k3",
     "openai/gpt-5.6-luna",
