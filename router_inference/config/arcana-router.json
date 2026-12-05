@@ -3,10 +3,11 @@
     "router_name": "arcana-router",
     "router_cls_name": "ArcanaRouter",
     "models": [
-      "z-ai/glm-5.3-flash",
+      "openai/gpt-6-luna",
       "deepseek/deepseek-v4.1-flash",
+      "google/gemini-3.8-flash",
       "openai/gpt-6.1-sol"
     ],
-    "description": "ArcanaRouter (Smooth Tri-Encoder Soft-Avengers++ + Macro-Balanced Ridge with Linear-USD Convex Kernel Cost Estimation & Similarity-Gated Empirical Bayes Shrinkage). Calibrated strictly on 695 external queries across 17 non-RouterArena benchmarks (zero RouterArena data, templates, or configs)."
+    "description": "ArcanaRouter v2 (Smooth Tri-Encoder Soft-Avengers++ + Macro-Balanced Ridge with Linear-USD Convex Kernel Cost Estimation & Similarity-Gated Empirical Bayes Shrinkage). Calibrated strictly on 700 external queries across 17 non-RouterArena benchmarks (zero RouterArena data, templates, or configs)."
   }
 }
