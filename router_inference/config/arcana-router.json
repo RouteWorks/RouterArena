@@ -3,9 +3,9 @@
     "router_name": "arcana-router",
     "router_cls_name": "ArcanaRouter",
     "models": [
+      "openai/gpt-6-luna",
       "deepseek/deepseek-v4.1-flash",
-      "openai/gpt-6.1-sol",
-      "anthropic/claude-sonnet-5.5"
+      "openai/gpt-6.1-sol"
     ],
     "description": "ArcanaRouter v3 (KKT-Optimal Smooth Tri-Encoder Multi-Head Ensemble: Dual-Scale Soft-Avengers++ + Variance-Reduced Pairwise-Advantage Ridge + Calibrated L2 Logistic + Duan-Smeared Log-Output-Token Cost Estimator). Calibrated strictly on 988 external queries across 22 non-RouterArena benchmarks (zero RouterArena data, templates, or configs)."
   }
