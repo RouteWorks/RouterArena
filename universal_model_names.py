@@ -9,6 +9,11 @@ files in ./router_evaluation/llm_inference/outputs/
 """
 
 universal_names = [
+    # subin0-router: router-side judge (router_usage only) + pool models
+    "typesafe/jev-1.14",
+    "inclusionai/ling-3.0-flash",
+    "deepseek/deepseek-v4-flash@high",
+    "google/gemini-3.7-flash@low",
     "z-ai/glm-5.3@low",
     "z-ai/glm-5.3@high",
     "z-ai/glm-5.3-flash@default",
