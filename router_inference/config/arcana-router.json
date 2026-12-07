@@ -3,9 +3,10 @@
     "router_name": "arcana-router",
     "router_cls_name": "ArcanaRouter",
     "models": [
-      "anthropic/claude-sonnet-5.5",
-      "gemini-3-flash-preview"
+      "deepseek/deepseek-v4.1-flash",
+      "gemini-3-flash-preview",
+      "google/gemini-3.1-flash-lite"
     ],
-    "description": "ArcanaRouter v9 (H100 Dual-Backbone End-to-End 13-Model Neural Multi-Task Ensemble: 5-fold DeBERTa-v3-large + 5-fold Qwen3-8B Rank-16 LoRA routing via zero-bias KKT utility between gemini-3-flash-preview and anthropic/claude-sonnet-5.5). Trained strictly on 1,138 external prompts (13,669 supervised prompt-model outcomes) across 23 non-RouterArena benchmarks (zero RouterArena data, labels, or templates)."
+    "description": "ArcanaRouter v10 (H100 Dual-Backbone Per-Query Cost-Aware KKT Multi-Family Neural Router: 0.85 * 5-fold DeBERTa-v3-large + 0.15 * 5-fold Qwen3-8B Rank-16 LoRA routing across google/gemini-3.1-flash-lite, deepseek/deepseek-v4.1-flash, and gemini-3-flash-preview using neural per-query output-token cost prediction, lambda=0.054). Trained strictly on 1,138 external prompts (13,669 supervised prompt-model outcomes) across 23 non-RouterArena benchmarks (zero RouterArena data, labels, or templates)."
   }
 }
