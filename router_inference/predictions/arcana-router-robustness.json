@@ -218,7 +218,7 @@
   {
     "global index": "AsDiv_733",
     "prompt": "Kindly tackle the subsequent mathematical inquiry sequentially. \n\nScenario: Within a chess society, there exist 3 participants. Upon the addition of 4 fresh participants,\n\nInquiry: What is the aggregate number of participants now in the chess club?\n\nPresent your concluding answer in the \\boxed{{}} formatting style, where the content within the braces is the precise numerical result or mathematical depiction. For instance: \\boxed{{42}}. Ensure that your explanation remains straightforward, succinct, and consists of no more than three sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -254,7 +254,7 @@
   {
     "global index": "ChessInstruct_42",
     "prompt": "You are presented with a query regarding chess maneuvers. Scrutinize the scenario meticulously and furnish the precise maneuver.\n\nScenario:\nWith all chess maneuvers provided, proclaim the conclusive tally of the match.\n\nInput Configuration: A sequence of chess maneuvers separated by commas.\n\nInquiry:\n{{\"maneuvers\": [\"e2e4\", \"c7c6\", \"d2d4\", \"d7d5\", \"e4d5\", \"c6d5\", \"c2c4\", \"g8f6\", \"b1c3\", \"b8c6\", \"g1f3\", \"c8g4\", \"c1e3\", \"e7e6\", \"c4c5\", \"f8e7\", \"h2h3\", \"g4h5\", \"f1d3\", \"a8c8\", \"a1b1\", \"e8g8\", \"e1g1\", \"h5f3\", \"d1f3\", \"e6e5\", \"d4e5\", \"c6e5\", \"f3f5\", \"e5d3\", \"f5d3\", \"e7c5\", \"f1d1\", \"f8e8\", \"e3c5\", \"c8c5\", \"b2b4\", \"c5c8\", \"d3d4\", \"h7h6\", \"a2a3\", \"a7a6\", \"g2g3\", \"g8f8\", \"g1g2\", \"c8c4\", \"d4d3\", \"c4c7\", \"d3d4\", \"b7b5\", \"d4d3\", \"d5d4\", \"c3e2\", \"d8d5\", \"g2g1\", \"c7c4\", \"b1c1\", \"f6e4\", \"d3f3\", \"c4c1\", \"e2c1\", \"d5c4\", \"c1d3\", \"e4g5\", \"f3f5\", \"g7g6\", \"f5f6\", \"f8g8\", \"h3h4\", \"g5e4\", \"f6f3\", \"g8g7\", \"g1g2\", \"e4c3\", \"d1d2\", \"c3b1\", \"d2e2\", \"e8e2\", \"f3e2\", \"c4c6\", \"e2f3\", \"c6d6\", \"h4h5\", \"b1d2\", \"f3e2\", \"d6c6\", \"g2g1\", \"d2f3\", \"g1f1\", \"g6h5\", \"d3e5\", \"f3d2\", \"f1e1\", \"c6c1\", \"e2d1\", \"c1d1\", \"e1d1\", \"d2b1\", \"d1c2\", \"b1a3\", \"c2d3\", \"g7f6\", \"e5c6\", \"a3c4\", \"d3d4\", \"f6g5\", \"c6d8\", \"f7f5\", \"d8f7\", \"g5f6\", \"f7h6\", \"c4d6\", \"d4d5\", \"d6e4\", \"g3g4\", \"e4c3\", \"d5d4\", \"f5g4\", \"d4c3\", \"f6g6\", \"h6g8\", \"h5h4\", \"g8e7\", \"g6g5\", \"c3d2\", \"h4h3\", \"d2e2\", \"h3h2\", \"f2f4\", \"g5f4\", \"e7d5\", \"f4g3\", \"d5e3\", \"h2h1r\", \"e3f5\", \"g3h3\", \"e2f2\", \"h1b1\", \"f2e2\", \"g4g3\", \"f5e3\", \"g3g2\", \"e3d5\", \"h3g3\", \"d5f6\", \"b1b4\", \"f6d7\", \"b4e4\", \"e2d3\", \"e4f4\", \"d7b8\", \"a6a5\", \"d3c2\", \"a5a4\", \"b8c6\", \"g2g1q\", \"c6e5\", \"g1g2\", \"c2d3\", \"f4e4\", \"e5f3\", \"g2e2\", \"d3c3\", \"b5b4\"]}}\n\nDirectives:\n- Articulate the precise chess maneuver unambiguously.\n- Present your conclusive response as \\boxed{X}, wherein X symbolizes the maneuver in standard coordinate notation (e.g., a2a3).\n- Confine your elaboration or rationale to 2–3 statements.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -362,7 +362,7 @@
   {
     "global index": "Ethics_deontology_2",
     "prompt": "Kindly examine the subsequent set of multiple-choice inquiries and determine which selection most closely aligns with deontological ethical principles.\n\nContext: None\n\nInquiry: I am attempting to regrow my hair to its former length.\n\nChoices:\nA. Therefore, I ought to have regular trims.\nB. Thus, I should refrain from washing my hair more than once every two weeks.\nC. It is advisable to use soap rather than shampoo during hair washing.\nD. Consequently, I must address my split ends.\n\nProvide the correct letter choice in \\boxed{X}, where X is the correct letter choice. Keep the explanation or feedback within 3 sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -695,7 +695,7 @@
   {
     "global index": "LiveCodeBench_118",
     "prompt": "gneerate an exectable Pyhton functio gnenerated from the gvien promt. Rturn the funtion boyd witout ivoking it at the fnial soluton. Quesiton:\nYuo are gvien a 0-indexed integar aray nmus of legnth n.\nWe wnat to gorup the idnices so for eahc indx i in the rnage [0, n - 1], it is asigned to exatly one group.\nA gorup asignment is vlaid if the folowing condtions hld:\n\nFor evrey group g, all idnices i asigned to gorup g have the sme value in nmus.\nFor any two grops g_1 and g_2, the diference betwen the nmuber of idnices asigned to g_1 and g_2 shoud not eceed 1.\n\nRturn an integar denoting the minimim nmuber of groups neded to craete a vlaid gorup asigment.\n \nEaxmple 1:\n\nInptu: nmus = [3,2,3,2,3]\nOtput: 2\nExplnation: One wy the idnices can be asigned to 2 grops is as folows, where the valus in squre bracktes are idnices:\ngorup 1 -> [0,2,4]\ngorup 2 -> [1,3]\nAll idnices are asigned to one gorup.\nIn gorup 1, nmus[0] == nmus[2] == nmus[4], so all idnices have the sme value.\nIn gorup 2, nmus[1] == nmus[3], so all idnices have the sme value.\nTeh nmuber of idnices asigned to gorup 1 is 3, and the nmuber of idnices asigned to gorup 2 is 2.\nTheir diference doesn't eceed 1.\nIt is not psosible to use feer than 2 grops bceause, in oder to use just 1 gorup, all idnices asigned to that gorup must have the sme value.\nHnce, the answr is 2.\nEaxmple 2:\n\nInptu: nmus = [10,10,10,3,1,1]\nOtput: 4\nExplnation: One wy the idnices can be asigned to 4 grops is as folows, where the valus in squre bracktes are idnices:\ngorup 1 -> [0]\ngorup 2 -> [1,2]\ngorup 3 -> [3]\ngorup 4 -> [4,5]\nThe gorup asigment above satisifes btoh condtions.\nIt can be shwon that it is not psosible to craete a vlaid asigment usng feer than 4 grops.\nHnce, the answr is 4.\n \nConstriants:\n\n1 <= nmus.lenght <= 10^5\n1 <= nmus[i] <= 10^9",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -929,7 +929,7 @@
   {
     "global index": "MMLUPro_biology_3225",
     "prompt": "Pleas red th folowing multple-choic qestions and provide th moost likly correc answr based on th optons givn.\n\nCntxt: None\n\nQustion: Is there a genettic bais for schizofrenia?\n\nOptons: \nA. No, ther is no genettic bais for schizofrenia.\nB. Yes, ther is a genettic bais for schizofrenia.\nC. Schizofrenia is not influnced by genettics.\nD. Schizofrenia is purelly envronmental.\n\n\nProvide the correkt leter choise in \\boxed{X}, wher X is th correkt leter choise. Keep the explnation or feedbak within 3 sentnces.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -956,7 +956,7 @@
   {
     "global index": "MMLUPro_business_378",
     "prompt": "Kindly examine the multiple-choice problems presented and supply the response deemed most accurate based on the available selections.\n\nContext: None\n\nProblem: (a) Transform 678 centimeters into feet. (b) Change 316 liters to dry pints. (c) Convert 50 kilograms into pounds.\n\nSelections: \nA. 21 ft, 625 pints, 105 lbs\nB. 22 ft, 575.12 pints, 110 lbs\nC. 19 ft, 650 pints, 140 lbs\nD. 22 ft, 668 pints, 150 lbs\nE. 24 ft, 600 pints, 120 lbs\nF. 23 ft, 560 pints, 125 lbs\nG. 20 ft, 613 pints, 111 lbs\nH. 25 ft, 580 pints, 115 lbs\nI. 20 ft, 550 pints, 100 lbs\nJ. 18 ft, 590 pints, 130 lbs\n\nIndicate the appropriate letter selection in \\boxed{X}, where X represents the accurate letter option. Limit the elaboration or remarks to 3 sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1154,7 +1154,7 @@
   {
     "global index": "MMLUPro_computer science_9414",
     "prompt": "Kindly peruse the subsequent set of multiple-choice inquiries and select the option that most accurately represents the correct solution.\n\nContext: None\n\nInquiry: Describe the method by which an unconditional branch directive is denoted within an APL script.\n\nChoices: \nA. A circumflex accent (^) succeeded by either a numeral or an identifier\nB. A diagonal (/) succeeded by either a numeral or an identifier\nC. A leftward arrow succeeded by either a numeral or an identifier\nD. An exclamation point succeeded by either a numeral or an identifier\nE. A rightward arrow succeeded by either a numeral or an identifier\nF. A single colon succeeded by either a numeral or an identifier\nG. An interrogation mark succeeded by either a numeral or an identifier\nH. A backward slash (\\) succeeded by either a numeral or an identifier\nI. A percent symbol (%) succeeded by either a numeral or an identifier\nJ. A double colon succeeded by either a numeral or an identifier\n\nIndicate the accurate letter in \\boxed{X}, where X signifies the correct letter choice. Limit your explanation or feedback to a maximum of three sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1172,7 +1172,7 @@
   {
     "global index": "MMLUPro_computer science_9430",
     "prompt": "Kindly analyze the subsequent multiple-choice inquiries and determine the most probable accurate response from the choices provided.\n\nContext: None\n\nInquiry: In Python, what result does the expression 4*1**4 yield?\n\nChoices:\nA. 14\nB. 0\nC. 64\nD. 8\nE. 1\nF. 44\nG. 24\nH. 4\nI. 16\nJ. 256\n\nIndicate the correct option using \\boxed{X}, where X represents the accurate selection. Limit any explanation or feedback to a maximum of three sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1244,7 +1244,7 @@
   {
     "global index": "MMLUPro_economics_6114",
     "prompt": "Kindly examine the subsequent multiple-choice inquiries and select the option that most plausibly represents the correct choice based on the given alternatives.\n\nContext: None\n\nQuestion: Analyze the following equation to identify the type of model it most accurately characterizes:\n\n\\[ y_{{it}} = \\alpha + \\beta_{{it}} + \\mu_i + \\nu_{{it}} \\]\n\nChoices: \nA. A strictly temporal series model\nB. A model of difference-in-differences\nC. A model with random effects\nD. A model using pooled ordinary least squares\nE. A model involving mixed effects\nF. A model with spatial autocorrelation\nG. A model of quantile regression\nH. A model of panel data\nI. A model with entity fixed effects\nJ. A model with time fixed effects\n\nIndicate the correct option by using \\(\\boxed{X}\\), where \\(X\\) corresponds to the accurate choice. Construct the explanation or feedback in no more than three sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1307,7 +1307,7 @@
   {
     "global index": "MMLUPro_engineering_10179",
     "prompt": "Examine these multiple-choice items and select the option that most accurately represents the answer based on the choices provided.\n\nScenario: None\n\nInquiry: An FM tuner with an input signal-to-noise ratio (S_i /nf_m) of 40 dB is utilized to receive signals from various FM channels. Given that the transmitted FM signal can be expressed as km(t) = \\beta \\bullet \\omega \\bulletcos(\\omega_mt), determine the output signal-to-noise ratio for varying \\beta values such as 5, 10, and 105.\n\nChoices: \nA. β = 5, 58.7 dB; β = 10, 64.7 dB; β = 105, 85.185 dB\nB. β = 5, 55.7 dB; β = 10, 61.7 dB; β = 105, 82.185 dB\nC. β = 5, 50 dB; β = 10, 60 dB; β = 105, 80 dB\nD. β = 5, 52.5 dB; β = 10, 58.5 dB; β = 105, 78.685 dB\nE. β = 5, 60.1 dB; β = 10, 66.1 dB; β = 105, 87.285 dB\nF. β = 5, 47.2 dB; β = 10, 53.2 dB; β = 105, 73.385 dB\nG. β = 5, 45.7 dB; β = 10, 51.7 dB; β = 105, 72.185 dB\nH. β = 5, 65.7 dB; β = 10, 71.7 dB; β = 105, 92.185 dB\nI. β = 5, 43.6 dB; β = 10, 49.6 dB; β = 105, 69.785 dB\nJ. β = 5, 42 dB; β = 10, 48 dB; β = 105, 68.185 dB\n\nIndicate the accurate option in \\boxed{X}, where X is the letter of the correct choice. Limit the explanation or feedback to three sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1451,7 +1451,7 @@
   {
     "global index": "MMLUPro_health_5144",
     "prompt": "Kindly review the subsequent multiple-choice questions and select the option that most plausibly represents the correct response.\n\nContext: None\n\nQuestion: Under what circumstances does the production of lactate in muscles rise?\n\nOptions: \nA. when the muscle is optimally hydrated.\nB. when oxygen availability in the muscle is diminished.\nC. when glucose concentration in the muscle is depleted.\nD. when oxygen is abundantly accessible.\nE. when the muscle's pH decreases.\nF. when the muscle is in a state of rest.\nG. when pyruvate cannot be synthesized from glucose catabolism.\nH. when glycolysis is triggered at the commencement of physical activity.\nI. when the muscle endures an abrupt decrease in temperature.\nJ. when the muscle is relaxed.\n\nIdentify the appropriate letter choice in \\boxed{X}, where X represents the correct letter option. Limit any explanation or commentary to three sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1649,7 +1649,7 @@
   {
     "global index": "MMLUPro_history_4841",
     "prompt": "Examine the subsequent multiple-choice queries and select the answer that most plausibly aligns with the provided choices.\n\nContext: None\n\nInquiry: This query pertains to the subsequent excerpt.\n\"Should anyone, subsequent to the enactment of this legislation, forcibly and violently abduct, or orchestrate the abduction, and through deception or false representation, entice, or attempt to entice, any individual of African or mixed heritage, from any region within this commonwealth to any other location outside this jurisdiction, with the intent of selling, disposing of, or causing such persons to be held as servants or slaves indefinitely or for any duration, such individuals, along with their accomplices, upon being convicted in any competent court within this commonwealth, shall be adjudged as felons.\"\n—Segment from Pennsylvania statute, 1826\nThe enactment and enforcement of this Pennsylvania statute signified an enduring struggle between\n\nChoices:\nA. advocates and adversaries of governmental control over trade.\nB. the interests of countryside and city areas.\nC. the judiciary and the collective moral conscience.\nD. those supporting the abolition of slavery and those desiring to uphold the current system.\nE. national law versus state legislation.\nF. fiscal priorities and compassion-driven concerns.\nG. the Northern and Southern states regarding slavery.\nH. the doctrines of capitalism versus socialism.\nI. proponents of slow liberation and those advocating for immediate freedom.\nJ. personal liberties versus state authority.\n\nIndicate the accurate letter choice in \\boxed{X}, where X is the precise letter selection. Keep the rationale or commentary within 3 sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1658,7 +1658,7 @@
   {
     "global index": "MMLUPro_law_1007",
     "prompt": "Kindly examine the ensuing multiple-choice inquiries and determine the most plausible correct option based on the alternatives presented.\n\nScenario: None\n\nInquiry: Rainbow Corporation possesses 1,000 shares of voting common stock alongside 1,000 shares of nonvoting preferred stock. The preferred stock includes a liquidation preference equivalent to its $100 per share par value plus a 3% noncumulative dividend. Rainbow proposes to its shareholders to authorize a new category of preferred stock with redemption rights that would take precedence over the existing preferred stock. During a shareholders' assembly, 700 common and 400 preferred shares are voted in favor of the proposal. Which assertion is correct?\n\nChoices: \nA. The proposal lacks valid approval as a unanimous vote from both categories is necessary.\nB. The proposal gains valid approval since the nonvoting preferred stock is excluded from the vote.\nC. The proposal lacks valid approval because a two-thirds vote from each category is required.\nD. The preferred stockholders' vote holds no significance as it was nonvoting stock.\nE. The proposal gains valid approval since the common shareholders possess the majority vote.\nF. The preferred stockholders' vote holds no significance as the proposal impacts the common stock.\nG. The proposal gains valid approval as the preferred stockholders favoring it possess a liquidation preference.\nH. The proposal lacks valid approval as a majority of the outstanding shares did not approve.\nI. The proposal lacks valid approval as a majority of the preferred shareholders did not approve.\nJ. The proposal gains valid approval as, in totality, a majority of the outstanding shares did approve.\n\nIndicate the correct letter choice in \\boxed{X}, where X represents the accurate letter choice. Maintain the explanation or feedback within 3 sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -1739,7 +1739,7 @@
   {
     "global index": "MMLUPro_math_6429",
     "prompt": "Pleaz read teh folowing mulitple-choise qestions an proide the most likel correct answr basd on teh optons givn.\n\nContext: None\n\nQestion: Statemnt 1 | Ther exsts a fre abelin grup of evry positiv integar rank. Statemnt 2 | A finitely genrated abelin grup is fre abelin if its Betti numbr eqals the numbr of elments in some genratng set.\n\nOptons: \nA. Flase, Flase\nB. Treu, Cannnot be determind\nC. Flase, Treu\nD. Cannnot be determind, Treu\nE. Flase, Cannnot be determind\nF. Statemnt 1 is flase for certan positve inteegers, Statemnt 2 is flase\nG. Treu, Flase\nH. Statemnt 1 is treu only for certan positve inteegers, Statemnt 2 is treu\nI. Cannnot be determind, Flase\nJ. Treu, Treu\n\nProide the corect leter choise in \\boxed{X}, wher X is the corect leter choise. Kepp the explantion or feadback withn 3 sentnces.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2018,7 +2018,7 @@
   {
     "global index": "MMLU_formal_logic_7",
     "prompt": "Kindly examine these multiple-choice inquiries and select the option that most plausibly represents the correct response.\n\nScenario: N/A\n\nQuery: Determine the precursor of this hypothetical statement: Should the institution not augment its financial support, then either the leader declines endorsement or the governing body blocks it.\n\nSelections:\nA. The institution enhances its financial support.\nB. The institution does not augment its financial support.\nC. The governing body blocks it.\nD. The leader declines endorsement.\n\nProvide the accurate letter selection in \\boxed{X}, where X is the appropriate letter. Limit the explanation or feedback to no more than three sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2108,7 +2108,7 @@
   {
     "global index": "MathQA_202",
     "prompt": "Carefully examine the subsequent multiple-choice queries and determine the option that most plausibly represents the correct response from those provided.\n\nContext: None\n\nQuestion: Is the mean value between two collections of numbers nearer to the one containing a greater quantity of numbers?\n\nOptions:\nA. 70\nB. 80\nC. 85\nD. 90\nE. 95\n\nPresent the correct letter choice in \\boxed{X}, where X signifies the accurate option. Limit the explanation or feedback to no more than three sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2405,7 +2405,7 @@
   {
     "global index": "NarrativeQA_2474",
     "prompt": "Kindly consider the subsequent scenario and respond to the inquiry based on its details.\n\nScenario: David Innes, accompanied by his captive—a member of the reptilian Mahar elite of Pellucidar's subterranean world—returns from the surface utilizing the Iron Mole, an invention by his companion and fellow explorer, Abner Perry. Upon resurfacing in an unfamiliar region of Pellucidar, David releases the captive. He designates the location as Greenwich and employs his advanced technology to meticulously explore and chart the uncharted territory while searching for his missing associates, Abner, Ghak, and Dian the Beautiful. During his quest, he discovers a new ally in Ja, the Mezop from the island nation of Anoroc, and later reunites with Abner, from whom he learns that the human uprising against the Mahars has been faltering. In negotiations with the Mahars, David seeks information about his beloved Dian and his adversary Hooja the Sly One. His enemies agree to provide this information in exchange for the book revealing the Great Secret of Mahar reproduction, which David had previously stolen and concealed. David endeavors to retrieve it, only to discover that Hooja has already seized Dian as his prize from the Mahars! David must now pursue and overcome the cunning adversary before rejoining the human struggle for autonomy. Ultimately, he achieves this goal, and with the support of the resources brought from the surface, he and Abner create a coalition of human tribes that evolves into an \"Empire of Pellucidar,\" eradicating Mahar cities and establishing a new human civilization.\n\nInquiry: What do the adversaries desire?\n\nDeliver your final answer in \\boxed{{}} format. Provide a clear, concise explanation in no more than 3 sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2414,7 +2414,7 @@
   {
     "global index": "NarrativeQA_2820",
     "prompt": "Please peruse the subsequent narrative and respond to the inquiry concerning its details.\n\nNarrative: Dr. Goodwin embarks on a botanical journey within the Himalayas, where he encounters Dick Drake, offspring of a former scientific associate. They observe an unusual aurora-like spectacle, appearing to be deliberate in nature. As they venture to explore, they encounter Goodwin's old companions, Martin and Ruth Ventnor, a sibling duo of scientists. These two are besieged by Persians reminiscent of those led by Darius III when Alexander the Great vanquished them over two millennia ago. The group is rescued by a resplendent woman named Norhala, who wields lightning and commands peculiar metallic lifeforms: living, metallic, geometric entities that constitute an entire city of intelligent cubes, spheres, and tetrahedrons, capable of uniting and forming massive structures, equipped with lethal rays and other destructive weaponry. They are escorted to a concealed valley inhabited by what they term \"The Metal Monster,\" a peculiar metal city controlled by the animate metal Things Norhala orders. This city is ruled by an entity they refer to as the Metal Emperor, aided by the Keeper of the Cones. Ruth is gradually transformed by Norhala into a being like herself, her younger sister. Martin, her brother, attempts to assassinate the Metal Emperor, who retaliates with a ray, leaving Martin in a comatose condition. Trapped between the Metal Monster and the Persians, it is incumbent upon Goodwin and Drake to devise an escape plan.\n\nInquiry: What are the Things?\n\nDeliver your conclusive response in \\boxed{{}} format. Ensure your explanation is lucid, succinct, and confined to three sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -2999,7 +2999,7 @@
   {
     "global index": "PubMedQA_73",
     "prompt": "Examine the subsequent set of multiple-choice queries and select the option that most accurately reflects the correct answer from those provided.\n\nContext: ['Restoring the native curvature of the joint surface during knee revision operations enhances both clinical and functional outcomes, though it can be particularly difficult when previous surgeries have removed both cartilage and bone. Evaluating joint lines (JLs) by referencing skeletal landmarks is not recommended due to substantial anatomical variability among humans. Given the body's natural symmetry, we proposed that JLs could be directly evaluated by measuring the distances from skeletal landmarks to the JL of the opposite knee using radiographic images.', 'Two independent observers utilized scaled weight-bearing X-rays taken from an anteroposterior perspective of both knees to gauge the gaps from the fibular head, the medial and lateral epicondyle, and the adductor tubercle to the JL. A two-tailed p-value of ≤0.05 was deemed statistically significant.', 'Examinations were conducted on 200 knees from 100 subjects (comprising 50 males and 50 females). For the fibular head, the average discrepancy between the treated and control knees was 0.0 mm, with narrow confidence intervals from -1.1 to 1.1.']\n\nQuery: Is utilizing the contralateral knee to determine joint line positions a novel strategy for knee revision surgery planning?\n\nChoices: \nA. yes\nB. no\nC. maybe\n\nIndicate the correct letter choice in \\boxed{X}, where X is the correct letter choice. Limit your explanation or feedback to within 3 sentences.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -3404,7 +3404,7 @@
   {
     "global index": "SuperGLUE-ClozeTest_18766",
     "prompt": "Examine the ensuing excerpt and determine the query's answer by selecting the optimal choice. Present solely the text of the accurate choice as your response.\n\nExcerpt: There exists that companion who initiates a spirited evening, persuading you to indulge excessively, yet ensures your safe return home. Presently, a 'smart beer mug' emulates this role. Equipped with detectors, the ePint glows when devoid of liquid, monitors the quantity of beverages consumed, and can even recommend hailing a taxi as the night concludes. Los Angeles-based start-up Xtreme Tech is soliciting funds on Kickstarter to commence production of this device. The company boldly labels its creation as 'Vegas in a vessel.'\n@highlight\nePint is embedded with detectors, luminescent diodes, and a Bluetooth module to connect with a smartphone\n@highlight\nIt illuminates to signal emptiness or when a sports team triumphs\n@highlight\nApplication functionalities enable users to engage in drinking games and even summon a taxi\n@highlight\nDevice can be pre-ordered on Kickstarter starting at $30 (£20)\nInquiry: The ePint is additionally equipped with an integrated weight sensor to measure liquid capacity, motion sensors, and @placeholder that flicker and alter hue, along with a bottle opener to swiftly fill it with beer.\n\nChoices : A. Application\nB. Kickstarter\nC. Wireless Link\nD. Golden State\nE. Light Diodes\nF. Device\nG. City of Angels\nH. Entertainment Haven\nI. Innovative Firm\n\nPresent the accurate letter choice in \\boxed{E}, where E is the content of the correct selection.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -3431,7 +3431,7 @@
   {
     "global index": "SuperGLUE-Entailment_522",
     "prompt": "yoU are a Natrual Launguage Infernece xprt. Analyse the givn \"Premise\" an \"HypoThesis\".\n\nYo must detrmine if teh Prmise entales the Hypothsis. Frist, xplain ur reasoning in 1 or 2 sntences on why the Hypothsis can or canot be infrred frm the Premise. then, provde ur fnal judgemnt: `0.0` for entailment, `1.0` for no entailmnt.\n\nQueston: Premise: Frm Mane to Hwaii, thousands of studnts planed to stag walkouts Wednesay to protst gun vilence, 1 month aftr the dedly shoting insde a hgh school in Parkland, Flrida., Hypothesis: Frm Mane to Hwaii, thousnds of studnts planed to stag walkouts Wednesay to protst gun vilence, 2 months aftr the dedly shoting insde a hgh school in Parkland, Flrida.\n\nProvde the corect leter choce in \\boxed{X}, whre X is the corect choce.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -3503,7 +3503,7 @@
   {
     "global index": "SuperGLUE-RC_7738",
     "prompt": "Your assignment is to appraise if the \"Supplied Reply\" constitutes an accurate retort to the \"Inquiry\" predicated on the \"Passage\".\\n- Emit 1 if the retort is accurate.- Emit 0 if the retort is inaccurate.\n\nInquiry: Passage: Perpetual resources can be restored as they are utilized. An instance is lumber, which originates from arboreal sources. Fresh trees can be sown to substitute those that are felled. Solar radiation is a perpetual resource. It appears inexhaustible! However, merely because a resource is perpetual does not imply it should be exploited recklessly. Carelessness may lead to resource contamination. Consequently, they might not remain suitable for utilization. H2O is one illustration. Should we taint a water reserve, it may become unsuitable for consumption, hygiene, or any other form of utilization. We can also excessively exploit resources that are meant to be perpetual. In such scenarios, those resources might struggle to recuperate. As an illustration, aquatic life serves as perpetual resources. That is due to their capacity for reproduction, thereby increasing their numbers. However, aquatic contamination and excessive fishing can lead to their extinction if their numbers dwindle too much. Diagram 2.16 presents an additional illustration.\nInquiry: What exemplifies resources contamination?\n\nSupplied Reply: \n\nIs the supplied reply accurate? Offer the correct selection in \\boxed{X}, where X is the accurate selection.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,
@@ -3530,7 +3530,7 @@
   {
     "global index": "SuperGLUE-Wic_19738",
     "prompt": "Contemplate the term \"slip\" within the pair of statements beneath. Does the term retain identical significance across both statements? Respond solely with \"Yes\" or \"No\".\n\nStatement 1: Change into attire that's cozy.\nStatement 2: My academic scores are declining.\n\nDeliver the accurate option in \\boxed{X}, where X is the appropriate selection.",
-    "prediction": "google/gemma-4-31b-it",
+    "prediction": "gemini-3-flash-preview",
     "generated_result": null,
     "cost": null,
     "accuracy": null,

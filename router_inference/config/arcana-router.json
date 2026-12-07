@@ -6,6 +6,6 @@
       "gemini-3-flash-preview",
       "google/gemma-4-31b-it"
     ],
-    "description": "ArcanaRouter v13 (20-Model H200 Dual-Backbone Per-Query Cost-Aware KKT Super-Ensemble: 10-fold DeBERTa-v3-large + 10-fold Qwen3-8B Rank-16 LoRA routing via per-query neural output-token cost KKT utility, lambda=0.115, across google/gemma-4-31b-it and gemini-3-flash-preview). Trained strictly on 1,238 external prompts (16,695 supervised prompt-model outcomes across 26 non-RouterArena benchmarks including BigCodeBench; zero RouterArena data, labels, or templates)."
+    "description": "ArcanaRouter v14 (20-Model H200 Dual-Backbone Per-Query Cost-Aware KKT Super-Ensemble: 10-fold DeBERTa-v3-large + 10-fold Qwen3-8B Rank-16 LoRA routing via per-query neural output-token cost KKT utility, lambda=0.098, across google/gemma-4-31b-it and gemini-3-flash-preview). Trained strictly on 1,238 external prompts (16,695 supervised prompt-model outcomes across 26 non-RouterArena benchmarks including BigCodeBench; zero RouterArena data, labels, or templates)."
   }
 }
