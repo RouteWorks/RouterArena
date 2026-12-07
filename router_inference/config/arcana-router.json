@@ -3,9 +3,9 @@
     "router_name": "arcana-router",
     "router_cls_name": "ArcanaRouter",
     "models": [
-      "deepseek/deepseek-v4.1-flash",
-      "google/gemini-3.8-flash"
+      "z-ai/glm-5.3-flash",
+      "deepseek/deepseek-v4.1-flash"
     ],
-    "description": "ArcanaRouter v3 (KKT-Optimal Smooth Tri-Encoder Multi-Head Ensemble: Dual-Scale Soft-Avengers++ + Variance-Reduced Pairwise-Advantage Ridge + Calibrated L2 Logistic + Duan-Smeared Log-Output-Token Cost Estimator). Calibrated strictly on 988 external queries across 22 non-RouterArena benchmarks (zero RouterArena data, templates, or configs)."
+    "description": "ArcanaRouter v7 (H100 Dual-Backbone End-to-End Neural Multi-Task Ensemble: 5-fold DeBERTa-v3-large + 5-fold Qwen3-8B Rank-16 LoRA with Masked BCE + Pairwise Advantage + Huber Verbosity Loss + Duan-Smeared KKT Linear Utility). Trained strictly on 1,111 external prompts (10,255 supervised prompt-model outcomes) across 23 non-RouterArena benchmarks (zero RouterArena data, labels, or templates)."
   }
 }
