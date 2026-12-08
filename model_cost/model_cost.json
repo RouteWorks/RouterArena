@@ -798,5 +798,9 @@
   "google/embeddinggemma-2": {
     "input_token_price_per_million": 0.0607,
     "output_token_price_per_million": 0.196
+  },
+  "perplexity/pplx-decider-v1.3": {
+    "input_token_price_per_million": 0.02,
+    "output_token_price_per_million": 0
   }
 }

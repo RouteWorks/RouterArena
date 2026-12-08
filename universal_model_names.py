@@ -197,6 +197,9 @@ universal_names = [
     "deepseek/deepseek-v4-flash@high",
     "google/gemini-3-flash-preview@minimal",
     "google/gemini-3.8-flash@low",
+    # DT-Router
+    "inclusionai/ling-3.0-flash",
+    "perplexity/pplx-decider-v1.3",
 ]
 
 
