@@ -9,11 +9,19 @@ files in ./router_evaluation/llm_inference/outputs/
 """
 
 universal_names = [
+    # subin0-router: router-side judge (router_usage only) + pool models
+    "typesafe/jev-1.14",
+    "inclusionai/ling-3.0-flash",
+    "deepseek/deepseek-v4-flash@high",
+    "google/gemini-3.7-flash@low",
     "z-ai/glm-5.3@low",
     "z-ai/glm-5.3@high",
     "z-ai/glm-5.3-flash@default",
     "deepseek/deepseek-v4.1-flash@low",
     "deepseek/deepseek-v4.1-flash@high",
+    "tencent/hy4-flash",
+    "google/gemini-3.8-flash@low",
+    "google/gemini-3-flash-preview@none",
     "deepseek-ai/DeepSeek-V4-Flash-0731",
     "gpt-5.6-luna",
     "gpt-5.6-terra",
@@ -149,6 +157,10 @@ universal_names = [
     "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
     # KT-ModelRouter pool additions
     "google/gemma-4-31b-it",
+    # R2-Router (resubmission) self-hosted pool additions
+    "google/gemma-4-26b-a4b-it",
+    "nvidia/nemotron-3.5-lightning",
+    "ibm-granite/granite-4.2-30b",
     # DT-Router candidate models
     "lingdt-3.0-flash",
     "anthropic/claude-haiku-5.5",
@@ -157,8 +169,12 @@ universal_names = [
     "deepseek/deepseek-v4.1-flash",
     # Divyam router pool additions
     "gemini-3.8-flash",
+    # OpenGateway og/auto: router-side decision model (router_usage only)
+    "sionic-ai/jev-omni",
     # liner-router: router-side judge model (router_usage only)
     "typesafe/jev-1.13",
+    # prakani-router: decision model answering multiple-choice queries (priced in model_profiles.yaml)
+    "typesafe/jev-1.14",
     # BizRouter submission pool additions (2026-10-13)
     "anthropic/claude-opus-5.5",
     "anthropic/claude-sonnet-5.5",

@@ -1,4 +1,8 @@
 {
+  "sionic-ai/jev-omni": {
+    "input_token_price_per_million": 0.0063,
+    "output_token_price_per_million": 0
+  },
   "typesafe/jev-1.13": {
     "input_token_price_per_million": 0.042,
     "output_token_price_per_million": 0
@@ -207,6 +211,10 @@
     "input_token_price_per_million": 0.5,
     "output_token_price_per_million": 3
   },
+  "google/gemini-3-flash-preview@none": {
+    "input_token_price_per_million": 0.5,
+    "output_token_price_per_million": 3
+  },
   "google/gemini-3.1-flash-lite": {
     "input_token_price_per_million": 0.25,
     "output_token_price_per_million": 1.5
@@ -235,6 +243,10 @@
     "input_token_price_per_million": 0.75,
     "output_token_price_per_million": 3.75
   },
+  "google/gemini-3.7-flash@low": {
+    "input_token_price_per_million": 0.75,
+    "output_token_price_per_million": 3.75
+  },
   "google/gemini-3.8-flash": {
     "input_token_price_per_million": 0.75,
     "output_token_price_per_million": 3.75
@@ -255,6 +267,14 @@
     "input_token_price_per_million": 0.145,
     "output_token_price_per_million": 0.4
   },
+  "google/gemma-4-26b-a4b-it": {
+    "input_token_price_per_million": 0.09,
+    "output_token_price_per_million": 0.3
+  },
+  "google/gemma-4-26B-A4B-it": {
+    "input_token_price_per_million": 0.09,
+    "output_token_price_per_million": 0.3
+  },
   "gpt-5-chat": {
     "input_token_price_per_million": 1.25,
     "output_token_price_per_million": 10
@@ -274,6 +294,10 @@
   "lingdt-3.0-flash": {
     "input_token_price_per_million": 0.021,
     "output_token_price_per_million": 0.063
+  },
+  "ibm-granite/granite-4.2-30b": {
+    "input_token_price_per_million": 0.202,
+    "output_token_price_per_million": 0.631
   },
   "llama-4-maverick-17b-128e-instruct-fp8": {
     "input_token_price_per_million": 0.25,
@@ -354,6 +378,14 @@
   "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B": {
     "input_token_price_per_million": 0.06,
     "output_token_price_per_million": 0.24
+  },
+  "nvidia/nemotron-3.5-lightning": {
+    "input_token_price_per_million": 0.07,
+    "output_token_price_per_million": 0.2
+  },
+  "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
+    "input_token_price_per_million": 0.07,
+    "output_token_price_per_million": 0.2
   },
   "o4-mini": {
     "input_token_price_per_million": 1.1,
@@ -607,9 +639,17 @@
     "input_token_price_per_million": 0.21,
     "output_token_price_per_million": 1.9
   },
+  "kt/mmbert-joint3in1": {
+    "input_token_price_per_million": 0.0452,
+    "output_token_price_per_million": 0.147
+  },
   "qwen/qwen3-4b-instruct-2507": {
     "input_token_price_per_million": 0.084,
     "output_token_price_per_million": 0.267
+  },
+  "qwen/qwen3-1.7b": {
+    "input_token_price_per_million": 0.0795,
+    "output_token_price_per_million": 0.255
   },
   "qwen/qwen3.5-9b": {
     "input_token_price_per_million": 0.1,
@@ -627,6 +667,10 @@
     "input_token_price_per_million": 0.5,
     "output_token_price_per_million": 1.5
   },
+  "tencent/hy4-flash": {
+    "input_token_price_per_million": 0.035,
+    "output_token_price_per_million": 0.1405
+  },
   "test": {
     "input_token_price_per_million": 1,
     "output_token_price_per_million": 2
@@ -640,6 +684,10 @@
     "output_token_price_per_million": 0
   },
   "jev-1.14.0": {
+    "input_token_price_per_million": 0.042,
+    "output_token_price_per_million": 0
+  },
+  "liquid/d1.3-ultra": {
     "input_token_price_per_million": 0.042,
     "output_token_price_per_million": 0
   },
@@ -742,5 +790,13 @@
   "z-ai/glm-5.3-flash@default": {
     "input_token_price_per_million": 0.15,
     "output_token_price_per_million": 0.5
+  },
+  "vllm-sr/d3-mini": {
+    "input_token_price_per_million": 0.109,
+    "output_token_price_per_million": 0.347
+  },
+  "google/embeddinggemma-2": {
+    "input_token_price_per_million": 0.0607,
+    "output_token_price_per_million": 0.196
   }
 }
