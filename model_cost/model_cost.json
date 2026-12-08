@@ -207,6 +207,10 @@
     "input_token_price_per_million": 0.5,
     "output_token_price_per_million": 3
   },
+  "google/gemini-3-flash-preview@minimal": {
+    "input_token_price_per_million": 0.5,
+    "output_token_price_per_million": 3
+  },
   "google/gemini-3-flash-preview@none": {
     "input_token_price_per_million": 0.5,
     "output_token_price_per_million": 3

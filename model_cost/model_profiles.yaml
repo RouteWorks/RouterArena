@@ -178,7 +178,7 @@ models:
     source: null
   "google/gemini-3-flash-preview":
     price: {input: 0.5, output: 3}
-    aliases: ["gemini-3-flash-preview", "google/gemini-3-flash-preview@none"]
+    aliases: ["gemini-3-flash-preview", "google/gemini-3-flash-preview@minimal", "google/gemini-3-flash-preview@none"]
     as_of: "2026-09-27"
     source: null
   "google/gemini-3.1-flash-lite":
