@@ -6,6 +6,6 @@
       "gemini-3-flash-preview",
       "google/gemma-4-31b-it"
     ],
-    "description": "ArcanaRouter v12 (20-Model H200 Dual-Backbone Per-Query Cost-Aware KKT Super-Ensemble: 10-fold DeBERTa-v3-large + 10-fold Qwen3-8B Rank-16 LoRA routing via per-query neural output-token cost KKT utility, lambda=0.085, across google/gemma-4-31b-it and gemini-3-flash-preview). Trained strictly on 1,238 external prompts (16,695 supervised prompt-model outcomes across 26 non-RouterArena benchmarks including BigCodeBench; zero RouterArena data, labels, or templates)."
+    "description": "ArcanaRouter v15 (Single-Pass Distilled DeBERTa-v3-large Per-Query Cost-Aware KKT Router, lambda=0.045: 1x microsoft/deberta-v3-large 0.435B bf16 encoder distilled strictly from external out-of-fold teacher targets of the v11+v12 DeBERTa+Qwen3-8B ensemble, routing between google/gemma-4-31b-it and gemini-3-flash-preview with zero router-side LLM calls and every local DeBERTa forward pass billed in router_usage via local_pricing.yaml). Trained strictly on 1,238 external prompts (16,695 supervised outcomes across 26 non-RouterArena benchmarks; zero RouterArena data, labels, or templates)."
   }
 }
