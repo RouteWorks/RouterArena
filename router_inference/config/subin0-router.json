@@ -1,0 +1,14 @@
+{
+  "pipeline_params": {
+    "router_name": "subin0-router",
+    "router_cls_name": "Subin0Router",
+    "models": [
+      "inclusionai/ling-3.0-flash",
+      "google/gemma-4-31b-it",
+      "anthropic/claude-haiku-5.5",
+      "deepseek/deepseek-v4-flash@high",
+      "google/gemini-3.7-flash",
+      "google/gemini-3.7-flash@low"
+    ]
+  }
+}
