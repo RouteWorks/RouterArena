@@ -159,6 +159,8 @@ universal_names = [
     "gemini-3.8-flash",
     # liner-router: router-side judge model (router_usage only)
     "typesafe/jev-1.13",
+    # prakani-router: decision model answering multiple-choice queries (priced in model_profiles.yaml)
+    "typesafe/jev-1.14",
     # BizRouter submission pool additions (2026-10-13)
     "anthropic/claude-opus-5.5",
     "anthropic/claude-sonnet-5.5",
