@@ -1,0 +1,618 @@
+# SPDX-FileCopyrightText: Copyright contributors to the RouterArena project
+# SPDX-License-Identifier: Apache-2.0
+#
+# Model price profiles: the source of truth for model_cost/model_cost.json.
+# One entry per model, keyed by its OpenRouter id when OpenRouter lists the model.
+# Every other spelling a submission uses (provider prefix, date, effort suffix such as
+# @high) is an alias. After editing, regenerate the JSON with:
+#   python scripts/pricing/build_model_cost.py
+#
+# Fields
+#   price.input / price.output  USD per 1M tokens (required)
+#   aliases                     other spellings of the same model; they share its price
+#   as_of                       date the price was recorded
+#   source                      URL of the published price (required for new models)
+#   note                        free text, e.g. known conflicts to resolve
+#   openrouter_id               OpenRouter id to sync from, when the key isn't one
+#   sync                        false keeps the price fixed (retired or never-listed models)
+#   local                       a model the router runs itself: {base: <profile>, bits: N}
+#                               or {active_params_b: N, bits: N}; priced by the rule in
+#                               local_pricing.yaml (python scripts/pricing/local_price.py --write)
+#
+# Profiles keyed by an OpenRouter id (or with openrouter_id) take their price on
+# OpenRouter (the lab's own price, else the median over hosts; discounts included)
+# when a maintainer runs:
+#   python scripts/pricing/sync_openrouter.py
+# which also records the prices used in model_cost/price_snapshots/<date>.json. A model
+# name that matches no id or alias is charged the highest price in this file.
+
+models:
+  "sionic-ai/jev-omni":
+    price: {input: 0.0063, output: 0}
+    as_of: "2026-11-11"
+    source: "https://opengateway.ai/models/sionic-ai/jev-omni"
+    note: "Not listed on OpenRouter. Public OpenGateway price: list $0.126/MTok input with a standing (no end date) 95% discount, so $0.0063/MTok input, output $0; also served in https://apis.opengateway.ai/v1/models. Router-side decision model (OpenGateway og/auto judge), priced via router_usage."
+    sync: false
+  "typesafe/jev-1.13":
+    price: {input: 0.042, output: 0}
+    as_of: "2026-11-05"
+    source: "https://openrouter.ai/typesafe/jev-1.13"
+    note: "Router-side judge (router_usage only). Listed on its OpenRouter model page and endpoints API; absent from the /models list, so the price is fixed."
+    sync: false
+  "agnes-2.0-flash":
+    price: {input: 0.03, output: 0.15}
+    as_of: "2026-09-27"
+    source: null
+    note: "Not listed on OpenRouter."
+    sync: false
+  "anthropic/claude-3-haiku":
+    price: {input: 0.25, output: 1.25}
+    aliases: ["claude-3-haiku-20240307"]
+    as_of: "2026-09-27"
+    source: null
+    note: "claude-3-haiku-20240307: retired from OpenRouter; kept at its last listed price."
+    sync: false
+  "anthropic/claude-haiku-4.5":
+    price: {input: 1, output: 5}
+    aliases: ["anthropic/claude-haiku-4-5-20251001", "claude-haiku-4-5", "claude-haiku-4-5-20251001", "claude-haiku-4.5"]
+    as_of: "2026-09-27"
+    source: null
+    note: "Unified spellings; previous prices: claude-haiku-4-5 0.8/4."
+  "anthropic/claude-haiku-5.5":
+    price: {input: 0.1, output: 0.5}
+    as_of: null
+    source: null
+  "anthropic/claude-opus-4.1":
+    price: {input: 15, output: 75}
+    aliases: ["claude-opus-4-1"]
+    as_of: "2026-09-27"
+    source: null
+  "anthropic/claude-opus-4.6":
+    price: {input: 5, output: 25}
+    aliases: ["claude-opus-4-6"]
+    as_of: "2026-09-27"
+    source: null
+  "anthropic/claude-opus-4.7":
+    price: {input: 5, output: 25}
+    aliases: ["claude-opus-4-7"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/anthropic/claude-opus-4.7"
+  "anthropic/claude-opus-5.5":
+    price: {input: 4, output: 20}
+    as_of: null
+    source: null
+  "anthropic/claude-sonnet-4":
+    price: {input: 3, output: 15}
+    aliases: ["claude-sonnet-4"]
+    as_of: "2026-09-27"
+    source: null
+    note: "anthropic/claude-sonnet-4: retired from OpenRouter; kept at its last listed price."
+    sync: false
+  "anthropic/claude-sonnet-4.5":
+    price: {input: 3, output: 15}
+    aliases: ["anthropic/claude-sonnet-4-5", "claude-sonnet-4-5"]
+    as_of: "2026-09-27"
+    source: null
+  "anthropic/claude-sonnet-5.5":
+    price: {input: 2, output: 10}
+    as_of: null
+    source: null
+  "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B":
+    price: {input: 0.18, output: 0.85}
+    as_of: "2026-09-27"
+    source: null
+    note: "Not listed on OpenRouter."
+    sync: false
+  "deepseek-v3.1":
+    price: {input: 1.23, output: 4.94}
+    as_of: "2026-09-27"
+    source: null
+  "deepseek/deepseek-chat":
+    price: {input: 0.2574, output: 1.0287}
+    aliases: ["deepseek-chat"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/deepseek/deepseek-chat"
+  "deepseek/deepseek-reasoner":
+    price: {input: 0.28, output: 0.42}
+    aliases: ["deepseek-reasoner"]
+    as_of: "2026-09-27"
+    source: null
+    note: "DeepSeek's API name; the model behind it changed over time, so it is not synced."
+    sync: false
+  "deepseek/deepseek-v3.2":
+    price: {input: 0.2595, output: 0.4}
+    aliases: ["deepseek-v3.2"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/deepseek/deepseek-v3.2"
+  "deepseek/deepseek-v4-flash":
+    price: {input: 0.0966, output: 0.1925}
+    aliases: ["deepseek/deepseek-v4-flash@high"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/deepseek/deepseek-v4-flash"
+  "deepseek/deepseek-v4-flash-0731":
+    price: {input: 0.14, output: 0.42}
+    aliases: ["deepseek-ai/DeepSeek-V4-Flash-0731"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/deepseek/deepseek-v4-flash-0731"
+  "deepseek/deepseek-v4-pro":
+    price: {input: 1.3, output: 2.6}
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/deepseek/deepseek-v4-pro"
+  "deepseek/deepseek-v4.1-flash":
+    price: {input: 0.21, output: 0.84}
+    aliases: ["deepseek/deepseek-v4.1-flash@high", "deepseek/deepseek-v4.1-flash@low"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+  "gemini-2.0-flash-001":
+    price: {input: 0.1, output: 0.4}
+    as_of: "2026-09-27"
+    source: null
+  "gemini-3-pro-preview":
+    price: {input: 2, output: 12}
+    as_of: "2026-09-27"
+    source: null
+  "gemini-3.0-pro":
+    price: {input: 2, output: 12}
+    as_of: "2026-09-27"
+    source: null
+  "glm-4-air":
+    price: {input: 0.07, output: 0.07}
+    aliases: ["glm-4-air-250414"]
+    as_of: "2026-09-27"
+    source: null
+    note: "Alias glm-4-air was previously matched by substring; kept at this price."
+    sync: false
+  "google/gemini-2.5-flash":
+    price: {input: 0.3, output: 2.5}
+    aliases: ["gemini-2.5-flash"]
+    as_of: "2026-09-27"
+    source: null
+  "google/gemini-2.5-flash-lite":
+    price: {input: 0.1, output: 0.4}
+    aliases: ["gemini-2.5-flash-lite"]
+    as_of: "2026-09-27"
+    source: null
+  "google/gemini-2.5-pro":
+    price: {input: 1.25, output: 10}
+    as_of: "2026-09-27"
+    source: null
+  "google/gemini-3-flash-preview":
+    price: {input: 0.5, output: 3}
+    aliases: ["gemini-3-flash-preview", "google/gemini-3-flash-preview@none"]
+    as_of: "2026-09-27"
+    source: null
+  "google/gemini-3.1-flash-lite":
+    price: {input: 0.25, output: 1.5}
+    as_of: "2026-09-27"
+    source: null
+  "google/gemini-3.1-flash-lite-preview":
+    price: {input: 0.25, output: 1.5}
+    aliases: ["gemini-3.1-flash-lite-preview"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/google/gemini-3.1-flash-lite-preview"
+  "google/gemini-3.1-pro-preview":
+    price: {input: 2, output: 12}
+    aliases: ["gemini-3.1-pro-preview"]
+    as_of: "2026-09-27"
+    source: null
+  "google/gemini-3.5-flash-lite":
+    price: {input: 0.3, output: 2.5}
+    as_of: null
+    source: null
+  "google/gemini-3.7-flash":
+    price: {input: 0.75, output: 3.75}
+    aliases: ["google/gemini-3.7-flash@low"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/google/gemini-3.7-flash"
+  "google/gemini-3.8-flash":
+    price: {input: 0.75, output: 3.75}
+    aliases: ["gemini-3.8-flash", "google/gemini-3.8-flash@low"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/google/gemini-3.8-flash"
+  "google/gemma-3n-e4b-it":
+    price: {input: 0.02, output: 0.04}
+    as_of: "2026-09-27"
+    source: null
+  "google/gemma-4-31b-it":
+    price: {input: 0.145, output: 0.4}
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/google/gemma-4-31b-it"
+  "google/gemma-4-26b-a4b-it":
+    price: {input: 0.09, output: 0.3}
+    aliases: ["google/gemma-4-26B-A4B-it"]
+    as_of: "2026-11-17"
+    source: "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+    note: "R2-Router serves the same weights locally with vLLM (bf16); priced at the OpenRouter list price."
+  "gpt-5-chat":
+    price: {input: 1.25, output: 10}
+    as_of: "2026-09-27"
+    source: null
+  "gpt-5.3-chat":
+    price: {input: 1.75, output: 14}
+    as_of: "2026-09-27"
+    source: null
+  "grok-4":
+    price: {input: 5.5, output: 27.5}
+    as_of: "2026-09-27"
+    source: null
+  "inclusionai/ling-3.0-flash":
+    price: {input: 0.021, output: 0.063}
+    aliases: ["lingdt-3.0-flash"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/inclusionai/ling-3.0-flash"
+    note: "lingdt-3.0-flash: priced as its public base model, per its submitter (#241)."
+  "ibm-granite/granite-4.2-30b":
+    price: {input: 0.202, output: 0.631}
+    local: {active_params_b: 30, bits: 16}
+    as_of: "2026-11-17"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "R2-Router serves it locally with vLLM (bf16). Not listed on OpenRouter, so priced from the size curve (#266)."
+    sync: false
+  "llama-4-maverick-17b-128e-instruct-fp8":
+    price: {input: 0.25, output: 1}
+    as_of: "2026-09-27"
+    source: null
+  "meta-llama/llama-3.3-70b-instruct":
+    price: {input: 0.59, output: 0.72}
+    aliases: ["meta-llama_llama-3.3-70b-instruct"]
+    as_of: "2026-11-10"
+    source: "https://openrouter.ai/meta-llama/llama-3.3-70b-instruct"
+  "meta-llama_llama-3.1-405b-instruct":
+    price: {input: 3.5, output: 3.5}
+    as_of: "2026-09-27"
+    source: null
+  "minimax/minimax-m3":
+    price: {input: 0.3, output: 1.2}
+    aliases: ["MiniMax-M3", "MiniMaxAI/MiniMax-M3"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/minimax/minimax-m3"
+  "mistralai/ministral-3-14b-2512":
+    price: {input: 0.2, output: 0.2}
+    as_of: "2026-09-27"
+    source: null
+  "mistralai/ministral-3-3b-2512":
+    price: {input: 0.1, output: 0.1}
+    as_of: "2026-09-27"
+    source: null
+  "mistralai/ministral-3-8b-2512":
+    price: {input: 0.15, output: 0.15}
+    as_of: "2026-09-27"
+    source: null
+  "mistralai/ministral-3b-2512":
+    price: {input: 0.1, output: 0.1}
+    as_of: "2026-09-27"
+    source: null
+  "mistralai/ministral-8b-2512":
+    price: {input: 0.15, output: 0.15}
+    aliases: ["ministral-8b-latest"]
+    as_of: null
+    source: null
+  "mistralai_devstral-2512:free":
+    price: {input: 0.05, output: 0.22}
+    as_of: "2026-09-27"
+    source: null
+  "moonshotai/kimi-k2.5":
+    price: {input: 0.57, output: 3}
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/moonshotai/kimi-k2.5"
+  "moonshotai/kimi-k2.6":
+    price: {input: 0.95, output: 4}
+    aliases: ["moonshotai/Kimi-K2.6"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/moonshotai/kimi-k2.6"
+  "moonshotai/kimi-k3":
+    price: {input: 3, output: 15}
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/moonshotai/kimi-k3"
+  "nvidia/nemotron-3-nano-30b-a3b":
+    price: {input: 0.06, output: 0.24}
+    aliases: ["nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B"]
+    as_of: null
+    source: null
+    note: "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B: same model, Hugging Face spelling."
+  "nvidia/nemotron-3.5-lightning":
+    price: {input: 0.07, output: 0.2}
+    aliases: ["nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"]
+    as_of: "2026-11-17"
+    source: "https://openrouter.ai/nvidia/nemotron-3.5-lightning"
+    note: "R2-Router serves the same weights locally with vLLM (bf16); priced at the OpenRouter list price."
+  "o4-mini":
+    price: {input: 1.1, output: 4.4}
+    aliases: ["o4-mini-2025-04-16"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-4.1":
+    price: {input: 2, output: 8}
+    aliases: ["gpt-4.1"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-4.1-mini":
+    price: {input: 0.4, output: 1.6}
+    aliases: ["gpt-4.1-mini"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-4.1-nano":
+    price: {input: 0.105, output: 0.42}
+    aliases: ["gpt-4.1-nano"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/openai/gpt-4.1-nano"
+  "openai/gpt-4o":
+    price: {input: 2.5, output: 10}
+    aliases: ["gpt-4o"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-4o-mini":
+    price: {input: 0.15, output: 0.6}
+    aliases: ["gpt-4o-mini"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-5":
+    price: {input: 1.25, output: 10}
+    aliases: ["gpt-5"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-5-mini":
+    price: {input: 0.25, output: 2}
+    aliases: ["gpt-5-mini"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-5-nano":
+    price: {input: 0.05, output: 0.4}
+    aliases: ["gpt-5-nano", "gpt-5-nano-2025-08-07"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-5.1":
+    price: {input: 1.25, output: 10}
+    aliases: ["gpt-5.1", "gpt-5.1-None"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-5.2":
+    price: {input: 1.75, output: 14}
+    aliases: ["gpt-5.2"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-5.2-chat":
+    price: {input: 1.75, output: 14}
+    aliases: ["gpt-5.2-chat"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-5.4":
+    price: {input: 2.5, output: 15}
+    aliases: ["gpt-5.4"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-5.4-mini":
+    price: {input: 0.75, output: 4.5}
+    aliases: ["gpt-5.4-mini"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/openai/gpt-5.4-mini"
+  "openai/gpt-5.4-nano":
+    price: {input: 0.2, output: 1.25}
+    aliases: ["gpt-5.4-nano"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-5.5":
+    price: {input: 5, output: 30}
+    aliases: ["gpt-5.5", "gpt-5.5-2026-04-23"]
+    as_of: "2026-09-27"
+    source: null
+  "openai/gpt-5.6-luna":
+    price: {input: 0.2, output: 1.2}
+    aliases: ["gpt-5.6-luna"]
+    as_of: null
+    source: null
+  "openai/gpt-5.6-sol":
+    price: {input: 4, output: 20}
+    as_of: null
+    source: null
+  "openai/gpt-5.6-terra":
+    price: {input: 2, output: 12}
+    aliases: ["gpt-5.6-terra"]
+    as_of: null
+    source: null
+  "openai/gpt-6-luna":
+    price: {input: 0.1, output: 0.5}
+    as_of: null
+    source: null
+  "openai/gpt-6-sol":
+    price: {input: 2, output: 10}
+    as_of: null
+    source: null
+  "openai/gpt-6.1-sol":
+    price: {input: 2, output: 10}
+    as_of: null
+    source: null
+  "openai/gpt-oss-120b":
+    price: {input: 0.115, output: 0.51}
+    aliases: ["gpt-oss-120b", "openai_gpt-oss-120b"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/openai/gpt-oss-120b"
+  "openai/gpt-oss-20b":
+    price: {input: 0.04, output: 0.15}
+    aliases: ["gpt-oss-20b"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/openai/gpt-oss-20b"
+  "qwen/qwen3-235b-a22b-2507":
+    price: {input: 0.15, output: 0.75}
+    aliases: ["alibaba/qwen3-235b-a22b-instruct-2507", "qwen3-235b-a22b-instruct-2507", "qwen_qwen3-235b-a22b-2507"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/qwen/qwen3-235b-a22b-2507"
+    note: "Unified spellings; previous prices: qwen3-235b-a22b-instruct-2507 0.5/2. alibaba/qwen3-235b-a22b-instruct-2507: same model, Alibaba's spelling."
+  "qwen/qwen3-30b-a3b-instruct-2507":
+    price: {input: 0.09, output: 0.3}
+    aliases: ["alibaba/qwen3-30b-a3b-instruct-2507", "qwen3-30b-a3b-instruct-2507"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507"
+    note: "Unified spellings; previous prices: qwen/qwen3-30b-a3b-instruct-2507 0.08/0.33."
+  "qwen/qwen3-coder":
+    price: {input: 0.3, output: 1}
+    aliases: ["qwen_qwen3-coder"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/qwen/qwen3-coder"
+  "qwen/qwen3-coder-30b-a3b-instruct":
+    price: {input: 0.15, output: 0.6}
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct"
+  "qwen/qwen3-coder-next":
+    price: {input: 0.12, output: 0.8}
+    aliases: ["Qwen/Qwen3-Coder-Next"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/qwen/qwen3-coder-next"
+  "qwen/qwen3-next-80b-a3b-instruct":
+    price: {input: 0.095, output: 1.1}
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct"
+  "qwen/qwen3-vl-235b-a22b-instruct":
+    price: {input: 0.21, output: 1.9}
+    aliases: ["qwen_qwen3-vl-235b-a22b-instruct"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct"
+  "kt/mmbert-joint3in1":
+    price: {input: 0.0452, output: 0.147}
+    local: {active_params_b: 0.3, bits: 16}
+    as_of: "2026-11-17"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "KT-ModelRouter's TLD labeler (mmBERT-based encoder, 0.3B), run by the router itself. Not listed on OpenRouter, so priced from the size curve. Encoder only: output_tokens is 0."
+    sync: false
+  "qwen/qwen3-4b-instruct-2507":
+    price: {input: 0.084, output: 0.267}
+    local: {active_params_b: 4, bits: 4}
+    as_of: "2026-11-10"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "f-router's routing classifier, run locally (4-bit MLX). Not listed on OpenRouter, so priced from the size curve (#266)."
+    sync: false
+  "qwen/qwen3-1.7b":
+    price: {input: 0.0795, output: 0.255}
+    local: {active_params_b: 1.7, bits: 16}
+    as_of: "2026-11-22"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "f-router-v2 routing classifier (Qwen3-1.7B hidden-state probe, bf16, run locally). Priced from the size curve."
+    sync: false
+  "qwen/qwen3.5-9b":
+    price: {input: 0.1, output: 0.15}
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/qwen/qwen3.5-9b"
+  "qwen/qwen3.5-flash-02-23":
+    price: {input: 0.065, output: 0.26}
+    as_of: "2026-09-27"
+    source: null
+  "qwen_qwen3-vl-235b-a22b-thinking":
+    price: {input: 0.3, output: 1.2}
+    as_of: "2026-09-27"
+    source: null
+  "qwen_qwen3-vl-32b-instruct":
+    price: {input: 0.5, output: 1.5}
+    as_of: "2026-09-27"
+    source: null
+  "tencent/hy4-flash":
+    price: {input: 0.035, output: 0.1405}
+    as_of: "2026-11-22"
+    source: "https://openrouter.ai/tencent/hy4-flash"
+    note: "Tencent's own endpoint on OpenRouter (the only host); price as charged, with Tencent's current 50% discount (list $0.07/$0.281)."
+  "test":
+    price: {input: 1, output: 2}
+    as_of: "2026-09-27"
+    source: null
+  "THUDM/GLM-4-9B-0414":
+    price: {input: 0.05, output: 0.61}
+    as_of: "2026-09-27"
+    source: null
+    note: "Not listed on OpenRouter."
+    sync: false
+  "typesafe/jev-1.14":
+    price: {input: 0.042, output: 0}
+    aliases: ["jev-1.14.0"]
+    as_of: "2026-11-02"
+    source: "https://openrouter.ai/typesafe/jev-1.14"
+    note: "TypeSafe's decision model, served by TypeSafe through OpenRouter's Decisions API (https://openrouter.ai/api/v1/models/typesafe/jev-1.14/endpoints); output is free. Missing from OpenRouter's /api/v1/models list, so the sync can't read it."
+    sync: false
+  "liquid/d1.3-ultra":
+    price: {input: 0.042, output: 0}
+    as_of: "2026-12-03"
+    source: "https://openrouter.ai/liquid/d1.3-ultra"
+    note: "Liquid AI's decision model, served through OpenRouter's Decisions API (https://openrouter.ai/api/v1/models/liquid/d1.3-ultra/endpoints); output is free. Listed only with output_modalities=decisions, so the sync can't read it."
+    sync: false
+  "upstage/solar-mini":
+    price: {input: 0.15, output: 0.15}
+    as_of: null
+    source: null
+  "upstage/solar-pro-2":
+    price: {input: 0.15, output: 0.6}
+    as_of: null
+    source: null
+  "upstage/solar-pro3":
+    price: {input: 0.15, output: 0.6}
+    as_of: null
+    source: null
+  "upstage/solar-pro4":
+    price: {input: 0.15, output: 0.6}
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/upstage/solar-pro4"
+  "x-ai/grok-4.1-fast":
+    price: {input: 0.2, output: 0.5}
+    aliases: ["grok-4-1-fast-reasoning", "x-ai_grok-4.1-fast"]
+    as_of: "2026-09-27"
+    source: null
+    note: "grok-4-1-fast-reasoning: retired from OpenRouter; kept at its last listed price."
+    sync: false
+  "x-ai/grok-4.3":
+    price: {input: 1.25, output: 2.5}
+    aliases: ["grok-4.3"]
+    as_of: "2026-09-27"
+    source: null
+  "x-ai_grok-code-fast-1":
+    price: {input: 0.2, output: 1.5}
+    as_of: "2026-09-27"
+    source: null
+  "xiaomi/mimo-v2.5":
+    price: {input: 0.4, output: 2}
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/xiaomi/mimo-v2.5"
+  "xiaomi_mimo-v2-flash:free":
+    price: {input: 0.1, output: 0.3}
+    as_of: "2026-09-27"
+    source: null
+  "z-ai/glm-4.5-air":
+    price: {input: 0.135, output: 0.855}
+    aliases: ["glm-4.5-air"]
+    as_of: "2026-11-16"
+    source: "https://openrouter.ai/z-ai/glm-4.5-air"
+  "z-ai/glm-4.6":
+    price: {input: 0.6, output: 2.2}
+    aliases: ["glm-4.6"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/z-ai/glm-4.6"
+  "z-ai/glm-4.7":
+    price: {input: 0.6, output: 2.2}
+    aliases: ["z-ai_glm-4.7"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/z-ai/glm-4.7"
+  "z-ai/glm-5":
+    price: {input: 1, output: 3.2}
+    as_of: "2026-09-27"
+    source: null
+  "z-ai/glm-5.3":
+    price: {input: 1.4, output: 4.4}
+    aliases: ["z-ai/glm-5.3@high", "z-ai/glm-5.3@low"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/z-ai/glm-5.3"
+  "z-ai/glm-5.3-flash":
+    price: {input: 0.15, output: 0.5}
+    aliases: ["glm-5.3-flash", "z-ai/glm-5.3-flash@default"]
+    as_of: "2026-10-31"
+    source: "https://openrouter.ai/z-ai/glm-5.3-flash"
+    note: "Unified spellings; previous prices: glm-5.3-flash 0.15/0.5; z-ai/glm-5.3-flash 0.15/0.5."
+  "vllm-sr/d3-mini":
+    price: {input: 0.109, output: 0.347}
+    local: {active_params_b: 4.54, bits: 16}
+    as_of: "2026-12-02"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "Prakani Router's routing model (LoRA fine-tune of vllm-sr/d3-mini, merged, bf16), run locally. Listed parameter count, vision encoder included."
+    sync: false
+  "google/embeddinggemma-2":
+    price: {input: 0.0607, output: 0.196}
+    local: {active_params_b: 0.74, bits: 16}
+    as_of: "2026-12-02"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "Prakani Router's query embedding model (bf16), run locally. Listed parameter count, all modality encoders included."
+    sync: false
