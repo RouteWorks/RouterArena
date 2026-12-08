@@ -40,39 +40,56 @@ For more details, please see our [website](https://routeworks.github.io/leaderbo
 
 | Rank | Router | Affiliation | Acc-Cost Arena | Accuracy | Cost/1K Queries | Optimal Selection | Optimal Cost | Optimal Accuracy | Latency | Robustness |
 |------|--------------------|-----------------------------|--------|----------|---------|-----------------|--------------|----------------|---------|------------|
-| 🥇 | [Divyam](https://divyam.ai) | 👤&nbsp;[@samikd](https://github.com/samikd) | 77.19 | 80.83 | $0.66 | 17.06 | 19.96 | 93.29 | — | 75.71 |
-| 🥈 | [BizRouter](https://bizrouter.ai) | 💼&nbsp;BizRouter | 77.08 | 81.66 | $1.00 | — | — | — | — | 97.38 |
-| 🥉 | [Sqwish Router](https://www.sqwish.ai/) | 👤&nbsp;[@namitha-sqwish](https://github.com/namitha-sqwish) | 76.34 | 79.88 | $0.69 | 11.46 | 24.13 | 94.36 | — | 51.67 |
-| 4 | [R\*\*2: Reasonometry Router]() | 👤&nbsp;[@sashakolpakov](https://github.com/sashakolpakov) | 76.16 | 78.97 | $0.48 | — | — | — | — | 99.76 |
-| 5 | [KT-ModelRouter](https://github.com/KT-A-Autonomous-Tech-Team/ModelRouter) | 👤&nbsp;[@DusanBaek](https://github.com/DusanBaek) | 76.08 | 78.24 | $0.34 | — | — | — | — | 80.48 |
-| 6 | [LLM Router](https://github.com/ypollak2/llm-router)&nbsp;[[PyPI]](https://pypi.org/project/llm-routing/) | 👤&nbsp;[@ypollak2](https://github.com/ypollak2) | 75.77 | 78.54 | $0.49 | — | — | — | — | 100.00 |
-| 7 | [SapientAI Auto Router]() | 💼&nbsp;Publicis Sapient | 75.58 | 78.23 | $0.47 | 5.78 | 19.04 | 92.15 | — | 73.33 |
-| 8 | [Cross-Router]() | 👤&nbsp;[@JiaHg](https://github.com/JiaHg) | 75.25 | 78.27 | $0.59 | 45.73 | 35.46 | 90.46 | — | 67.14 |
-| 9 | [nadir-caliper]() | 👤&nbsp;[@doramirdor](https://github.com/doramirdor) | 74.63 | 76.14 | $0.25 | — | — | — | — | 79.76 |
-| 10 | [vLLM‑SR](https://vllm-semantic-router.com/)&nbsp;[[Code]](https://github.com/vllm-project/semantic-router)&nbsp;[[HF]](https://huggingface.co/llm-semantic-router) | 🎓&nbsp;vLLM SR Team | 74.24 | 77.30 | $0.67 | 20.40 | 29.18 | 89.37 | — | 67.62 |
-| 11 | [BARouter]() | 👤&nbsp;[@zulk2002](https://github.com/zulk2002) | 73.67 | 76.22 | $0.54 | 66.16 | 46.55 | 93.87 | — | 68.81 |
-| 12 | [NuRoute Artemis](https://nuroute.ai) | 💼&nbsp;NuRoute | 73.63 | 76.19 | $0.54 | — | — | — | — | 80.00 |
-| 13 | [OrcaRouter‑Adaptive](https://www.orcarouter.ai/)&nbsp;[[Code]](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite)&nbsp;[[Paper]](https://arxiv.org/abs/2605.30736)&nbsp;[[X]](https://x.com/orcarouter) | 🎓&nbsp;[Continuum&nbsp;AI](https://www.continuum01.ai/) | 72.48 | 75.63 | $0.83 | — | — | — | — | 22.62 |
-| 14 | [Nadir Router](https://github.com/NadirRouter/NadirClaw) | 🎓&nbsp;NadirRouter | 72.25 | 74.96 | $0.67 | 100.00 | 100.00 | 100.00 | — | 25.48 |
-| 15 | [Hybrid Router]() | 👤&nbsp;[@mikemao27](https://github.com/mikemao27) | 71.20 | 71.46 | $0.13 | 16.67 | 63.09 | 92.81 | — | 96.67 |
-| 16 | [chuzom-solo-v32]() | 👤&nbsp;[@ypollak2](https://github.com/ypollak2) | 70.64 | 70.62 | $0.10 | — | — | — | — | 100.00 |
-| 17 | [Azure-Model-Router](https://ai.azure.com/catalog/models/model-router)&nbsp;[[Web]](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-router) | 💼&nbsp;Microsoft | 70.37 | 72.93 | $0.75 | — | — | — | — | 71.43 |
-| 18 | [Weave Router](https://workweave.ai) | 🎓&nbsp;Weave | 70.00 | 76.22 | $3.21 | — | — | — | — | 100.00 |
-| 19 | [AsiaInfo-Router]() | 👤&nbsp;[@Uncle-LL](https://github.com/Uncle-LL) | 70.00 | 75.82 | $2.86 | — | — | — | — | 69.52 |
-| 20 | [cruq-router]() | 👤&nbsp;[@nabaruns](https://github.com/nabaruns) | 69.89 | 71.41 | $0.41 | — | — | — | — | 81.67 |
-| 21 | [Auto Router]() | 👤&nbsp;[@cxf2015](https://github.com/cxf2015) | 69.80 | 70.42 | $0.21 | 47.71 | 60.25 | 86.09 | — | 49.52 |
-| 22 | [Lynkr]() | 👤&nbsp;[@vishalveerareddy123](https://github.com/vishalveerareddy123) | 67.97 | 68.83 | $0.31 | 13.48 | 19.93 | 84.95 | — | 92.38 |
-| 23 | [MIRT‑BERT](https://arxiv.org/pdf/2506.01048)&nbsp;[[Code]](https://github.com/Mercidaiha/IRT-Router) | 🎓&nbsp;USTC | 66.89 | 66.88 | $0.15 | 3.44 | 19.62 | 78.18 | 27.03 | 61.19 |
-| 24 | [NIRT‑BERT](https://arxiv.org/pdf/2506.01048)&nbsp;[[Code]](https://github.com/Mercidaiha/IRT-Router) | 🎓&nbsp;USTC | 66.12 | 66.34 | $0.21 | 3.83 | 14.04 | 77.88 | 10.42 | 49.29 |
-| 25 | [GPT‑5](https://openai.com/index/introducing-gpt-5/) | 💼&nbsp;OpenAI | 64.32 | 73.96 | $10.02 | — | — | — | — | — |
-| 26 | [CARROT](https://arxiv.org/abs/2502.03261)&nbsp;[[Code]](https://github.com/somerstep/CARROT)&nbsp;[[HF]](https://huggingface.co/CARROT-LLM-Routing) | 🎓&nbsp;UMich | 63.87 | 67.21 | $2.06 | 2.68 | 6.77 | 78.63 | 1.50 | 89.05 |
-| 27 | [Chayan](https://huggingface.co/adaptive-classifier/chayan)&nbsp;[[HF]](https://huggingface.co/adaptive-classifier/chayan) | 🎓&nbsp;Adaptive&nbsp;Classifier | 63.70 | 64.87 | $0.61 | 43.03 | 43.75 | 88.74 | — | — |
-| 28 | [RouterBench‑MLP](https://arxiv.org/pdf/2403.12031)&nbsp;[[Code]](https://github.com/withmartian/routerbench)&nbsp;[[HF]](https://huggingface.co/datasets/withmartian/routerbench) | 🎓&nbsp;Martian | 57.56 | 61.62 | $4.83 | 13.39 | 24.45 | 83.32 | 90.91 | 80.00 |
-| 29 | [NotDiamond](https://www.notdiamond.ai/) | 💼&nbsp;NotDiamond | 57.29 | 60.83 | $4.10 | 1.55 | 2.14 | 76.81 | — | 55.91 |
-| 30 | [GraphRouter](https://arxiv.org/abs/2410.03834)&nbsp;[[Code]](https://github.com/ulab-uiuc/GraphRouter) | 🎓&nbsp;UIUC | 57.22 | 57.00 | $0.34 | 4.73 | 38.33 | 74.25 | 2.70 | 94.29 |
-| 31 | [RouterBench‑KNN](https://arxiv.org/pdf/2403.12031)&nbsp;[[Code]](https://github.com/withmartian/routerbench)&nbsp;[[HF]](https://huggingface.co/datasets/withmartian/routerbench) | 🎓&nbsp;Martian | 55.48 | 58.69 | $4.27 | 13.09 | 25.49 | 78.77 | 1.33 | 83.33 |
-| 32 | [RouteLLM](https://arxiv.org/abs/2406.18665)&nbsp;[[Code]](https://github.com/lm-sys/RouteLLM)&nbsp;[[HF]](https://huggingface.co/routellm) | 🎓&nbsp;Berkeley | 48.07 | 47.04 | $0.27 | 99.72 | 99.63 | 68.76 | 0.40 | 100.00 |
-| 33 | [RouterDC](https://arxiv.org/abs/2409.19886)&nbsp;[[Code]](https://github.com/shuhao02/RouterDC) | 🎓&nbsp;SUSTech | 33.75 | 32.01 | $0.07 | 39.84 | 73.00 | 49.05 | 10.75 | 85.24 |
+| 🥇 | [DT-Router](https://github.com/antgroup/DTRouter) | 💼&nbsp;Ant Digital Technologies | 78.30 | 82.18 | $0.67 | — | — | — | — | 75.00 |
+| 🥈 | [Liner Router v2](https://platform.liner.com) | 💼&nbsp;Liner | 77.92 | 81.11 | $0.50 | — | — | — | — | 93.57 |
+| 🥉 | [Prakani Router 1.1](https://github.com/Prakani/prakani-router) | 💼&nbsp;Prakani Harness | 77.68 | 81.38 | $0.65 | 29.18 | 25.16 | 94.57 | — | 81.19 |
+| 4 | [OpenGateway og/auto](https://opengateway.ai) | 💼&nbsp;Sionic AI | 77.63 | 81.86 | $0.83 | — | — | — | — | 77.14 |
+| 5 | [AutoModelRouter]() | 💼&nbsp;KT | 77.54 | 81.59 | $0.77 | 23.90 | 45.10 | 95.01 | — | 88.33 |
+| 6 | [Divyam](https://divyam.ai) | 👤&nbsp;[@samikd](https://github.com/samikd) | 77.26 | 80.83 | $0.64 | 16.47 | 23.11 | 93.29 | — | 75.71 |
+| 7 | [AlpRouter](https://alprouter.com) | 👤&nbsp;[@leopard627](https://github.com/leopard627) | 77.23 | 81.60 | $0.91 | — | — | — | — | 96.67 |
+| 8 | [BizRouter](https://bizrouter.ai) | 💼&nbsp;BizRouter | 77.08 | 81.66 | $1.00 | — | — | — | — | 97.38 |
+| 9 | [subin0-router]() | 👤&nbsp;[@subin0-kim](https://github.com/subin0-kim) | 76.81 | 80.72 | $0.78 | — | — | — | — | 78.33 |
+| 10 | [f-router-v2]() | 👤&nbsp;[@ehanmire](https://github.com/ehanmire) | 76.68 | 81.28 | $1.05 | — | — | — | — | 98.33 |
+| 11 | [ATRouter]() | 👤&nbsp;[@Hyeon-kki](https://github.com/Hyeon-kki) | 76.41 | 79.63 | $0.58 | — | — | — | — | 85.48 |
+| 12 | [Taek-Router]() | 👤&nbsp;[@Develeste](https://github.com/Develeste) | 76.38 | 79.33 | $0.51 | — | — | — | — | 79.76 |
+| 13 | [Liner Router](https://platform.liner.com) | 💼&nbsp;Liner | 76.32 | 78.56 | $0.34 | — | — | — | — | 89.76 |
+| 14 | [Sqwish Router](https://www.sqwish.ai/) | 👤&nbsp;[@namitha-sqwish](https://github.com/namitha-sqwish) | 76.21 | 79.88 | $0.74 | 12.75 | 28.99 | 94.36 | — | 51.67 |
+| 15 | [R\*\*2: Reasonometry Router]() | 👤&nbsp;[@sashakolpakov](https://github.com/sashakolpakov) | 76.16 | 78.97 | $0.48 | — | — | — | — | 99.76 |
+| 16 | [KT-ModelRouter](https://github.com/KT-A-Autonomous-Tech-Team/ModelRouter) | 👤&nbsp;[@DusanBaek](https://github.com/DusanBaek) | 76.14 | 78.24 | $0.32 | — | — | — | — | 80.48 |
+| 17 | [LLM Router](https://github.com/ypollak2/llm-router)&nbsp;[[PyPI]](https://pypi.org/project/llm-routing/) | 👤&nbsp;[@ypollak2](https://github.com/ypollak2) | 75.77 | 78.54 | $0.49 | — | — | — | — | 100.00 |
+| 18 | [IQ Routing](https://iq-routing.com) | 👤&nbsp;[@George-Avila](https://github.com/George-Avila) | 75.73 | 79.98 | $0.99 | — | — | — | — | 96.19 |
+| 19 | [argrouter](https://github.com/Harunercul/argrouter) | 👤&nbsp;[@Harunercul](https://github.com/Harunercul) | 75.71 | 78.69 | $0.55 | 24.08 | 61.02 | 91.83 | — | 93.10 |
+| 20 | [SapientAI Auto Router]() | 💼&nbsp;Publicis Sapient | 75.56 | 78.23 | $0.47 | 5.78 | 20.17 | 92.15 | — | 73.33 |
+| 21 | [Cross-Router]() | 👤&nbsp;[@JiaHg](https://github.com/JiaHg) | 75.36 | 78.27 | $0.55 | 44.59 | 38.73 | 90.46 | — | 67.14 |
+| 22 | [nadir-caliper]() | 👤&nbsp;[@doramirdor](https://github.com/doramirdor) | 74.57 | 76.14 | $0.26 | — | — | — | — | 79.76 |
+| 23 | [vLLM‑SR](https://vllm-semantic-router.com/)&nbsp;[[Code]](https://github.com/vllm-project/semantic-router)&nbsp;[[HF]](https://huggingface.co/llm-semantic-router) | 🎓&nbsp;vLLM SR Team | 74.37 | 77.30 | $0.62 | 23.99 | 30.80 | 89.37 | — | 67.62 |
+| 24 | [BARouter]() | 👤&nbsp;[@zulk2002](https://github.com/zulk2002) | 73.74 | 76.22 | $0.51 | 65.54 | 53.38 | 93.87 | — | 68.81 |
+| 25 | [NuRoute Artemis](https://nuroute.ai) | 💼&nbsp;NuRoute | 73.50 | 76.19 | $0.59 | — | — | — | — | 80.00 |
+| 26 | [R2-Router](https://arxiv.org/abs/2602.02823/) | 🎓&nbsp;UCF | 73.41 | 73.62 | $0.10 | — | — | — | — | 92.86 |
+| 27 | [Krusch Cascade Router](https://github.com/kruschdev/krusch-cascade-router) | 👤&nbsp;[@kruschdev](https://github.com/kruschdev) | 72.53 | 74.51 | $0.43 | — | — | — | — | 91.43 |
+| 28 | [OrcaRouter‑Adaptive](https://www.orcarouter.ai/)&nbsp;[[Code]](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite)&nbsp;[[Paper]](https://arxiv.org/abs/2605.30736)&nbsp;[[X]](https://x.com/orcarouter) | 🎓&nbsp;[Continuum&nbsp;AI](https://www.continuum01.ai/) | 72.48 | 75.63 | $0.83 | — | — | — | — | 22.62 |
+| 29 | [Nadir Router](https://github.com/NadirRouter/NadirClaw) | 🎓&nbsp;NadirRouter | 72.23 | 74.96 | $0.68 | 100.00 | 100.00 | 100.00 | — | 25.48 |
+| 30 | [Hybrid Router]() | 👤&nbsp;[@mikemao27](https://github.com/mikemao27) | 71.01 | 71.46 | $0.16 | 14.87 | 54.99 | 92.81 | — | 96.67 |
+| 31 | [f-router]() | 👤&nbsp;[@ehanmire](https://github.com/ehanmire) | 70.95 | 71.62 | $0.19 | — | — | — | — | 87.14 |
+| 32 | [Weave Router](https://workweave.ai) | 🎓&nbsp;Weave | 70.55 | 76.22 | $2.61 | — | — | — | — | 100.00 |
+| 33 | [Azure-Model-Router](https://ai.azure.com/catalog/models/model-router)&nbsp;[[Web]](https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-router) | 💼&nbsp;Microsoft | 70.37 | 72.93 | $0.75 | — | — | — | — | 71.43 |
+| 34 | [chuzom-solo-v32]() | 👤&nbsp;[@ypollak2](https://github.com/ypollak2) | 70.32 | 70.62 | $0.14 | — | — | — | — | 100.00 |
+| 35 | [AsiaInfo-Router]() | 👤&nbsp;[@Uncle-LL](https://github.com/Uncle-LL) | 69.99 | 75.82 | $2.87 | — | — | — | — | 69.52 |
+| 36 | [Corealis Router](https://corealis.ch) | 💼&nbsp;Corealis | 69.88 | 75.88 | $3.04 | — | — | — | — | 95.00 |
+| 37 | [Auto Router]() | 👤&nbsp;[@cxf2015](https://github.com/cxf2015) | 69.83 | 70.42 | $0.20 | 41.13 | 70.78 | 86.09 | — | 49.52 |
+| 38 | [cruq-router]() | 👤&nbsp;[@nabaruns](https://github.com/nabaruns) | 69.62 | 71.41 | $0.51 | — | — | — | — | 81.67 |
+| 39 | [Lynkr]() | 👤&nbsp;[@vishalveerareddy123](https://github.com/vishalveerareddy123) | 67.96 | 68.83 | $0.31 | 17.08 | 21.86 | 84.95 | — | 92.38 |
+| 40 | [MIRT‑BERT](https://arxiv.org/pdf/2506.01048)&nbsp;[[Code]](https://github.com/Mercidaiha/IRT-Router) | 🎓&nbsp;USTC | 66.89 | 66.88 | $0.15 | 3.44 | 19.62 | 78.18 | 27.03 | 61.19 |
+| 41 | [NIRT‑BERT](https://arxiv.org/pdf/2506.01048)&nbsp;[[Code]](https://github.com/Mercidaiha/IRT-Router) | 🎓&nbsp;USTC | 66.12 | 66.34 | $0.21 | 3.83 | 14.04 | 77.88 | 10.42 | 49.29 |
+| 42 | [GPT‑5](https://openai.com/index/introducing-gpt-5/) | 💼&nbsp;OpenAI | 64.32 | 73.96 | $10.02 | — | — | — | — | — |
+| 43 | [CARROT](https://arxiv.org/abs/2502.03261)&nbsp;[[Code]](https://github.com/somerstep/CARROT)&nbsp;[[HF]](https://huggingface.co/CARROT-LLM-Routing) | 🎓&nbsp;UMich | 63.87 | 67.21 | $2.06 | 2.68 | 6.77 | 78.63 | 1.50 | 89.05 |
+| 44 | [Chayan](https://huggingface.co/adaptive-classifier/chayan)&nbsp;[[HF]](https://huggingface.co/adaptive-classifier/chayan) | 🎓&nbsp;Adaptive&nbsp;Classifier | 63.70 | 64.87 | $0.61 | 43.03 | 43.75 | 88.74 | — | — |
+| 45 | [RouterBench‑MLP](https://arxiv.org/pdf/2403.12031)&nbsp;[[Code]](https://github.com/withmartian/routerbench)&nbsp;[[HF]](https://huggingface.co/datasets/withmartian/routerbench) | 🎓&nbsp;Martian | 57.56 | 61.62 | $4.83 | 13.39 | 24.45 | 83.32 | 90.91 | 80.00 |
+| 46 | [NotDiamond](https://www.notdiamond.ai/) | 💼&nbsp;NotDiamond | 57.29 | 60.83 | $4.10 | 1.55 | 2.14 | 76.81 | — | 55.91 |
+| 47 | [GraphRouter](https://arxiv.org/abs/2410.03834)&nbsp;[[Code]](https://github.com/ulab-uiuc/GraphRouter) | 🎓&nbsp;UIUC | 57.22 | 57.00 | $0.34 | 4.73 | 38.33 | 74.25 | 2.70 | 94.29 |
+| 48 | [RouterBench‑KNN](https://arxiv.org/pdf/2403.12031)&nbsp;[[Code]](https://github.com/withmartian/routerbench)&nbsp;[[HF]](https://huggingface.co/datasets/withmartian/routerbench) | 🎓&nbsp;Martian | 55.48 | 58.69 | $4.27 | 13.09 | 25.49 | 78.77 | 1.33 | 83.33 |
+| 49 | [RouteLLM](https://arxiv.org/abs/2406.18665)&nbsp;[[Code]](https://github.com/lm-sys/RouteLLM)&nbsp;[[HF]](https://huggingface.co/routellm) | 🎓&nbsp;Berkeley | 48.07 | 47.04 | $0.27 | 99.72 | 99.63 | 68.76 | 0.40 | 100.00 |
+| 50 | [RouterDC](https://arxiv.org/abs/2409.19886)&nbsp;[[Code]](https://github.com/shuhao02/RouterDC) | 🎓&nbsp;SUSTech | 33.75 | 32.01 | $0.07 | 39.84 | 73.00 | 49.05 | 10.75 | 85.24 |
 
 > **Under review:** Paix2 ([#164](https://github.com/RouteWorks/RouterArena/pull/164)), R2-Router ([#68](https://github.com/RouteWorks/RouterArena/pull/68)) and AgentForge Router ([#111](https://github.com/RouteWorks/RouterArena/pull/111)) are temporarily removed from the ranking pending an integrity review. See [#211](https://github.com/RouteWorks/RouterArena/issues/211), [#258](https://github.com/RouteWorks/RouterArena/issues/258) and [#259](https://github.com/RouteWorks/RouterArena/issues/259).
 
