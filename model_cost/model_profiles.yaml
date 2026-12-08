@@ -640,3 +640,10 @@ models:
     source: "local-model rule (model_cost/local_pricing.yaml)"
     note: "ArcanaRouter v15's single-pass routing encoder (distilled microsoft/deberta-v3-large, 0.435B total parameters including embeddings, bf16), run locally. Priced from the size curve (#266). Encoder only: output_tokens is 0."
     sync: false
+  "qwen/qwen3-8b":
+    price: {input: 0.133, output: 0.419}
+    local: {active_params_b: 8.2, bits: 16}
+    as_of: "2026-12-08"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "ArcanaRouter v15's single-pass routing backbone (Qwen/Qwen3-8B Rank-16 LoRA hidden-state scorer, 8.2B parameters, bf16), run locally. Priced from the size curve (#266). Scoring pass only: output_tokens is 0."
+    sync: false

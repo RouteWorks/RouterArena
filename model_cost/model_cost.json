@@ -818,5 +818,9 @@
   "microsoft/deberta-v3-large": {
     "input_token_price_per_million": 0.051,
     "output_token_price_per_million": 0.166
+  },
+  "qwen/qwen3-8b": {
+    "input_token_price_per_million": 0.133,
+    "output_token_price_per_million": 0.419
   }
 }
