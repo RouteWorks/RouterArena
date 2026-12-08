@@ -27,6 +27,12 @@
 # name that matches no id or alias is charged the highest price in this file.
 
 models:
+  "sionic-ai/jev-omni":
+    price: {input: 0.0063, output: 0}
+    as_of: "2026-11-11"
+    source: "https://opengateway.ai/models/sionic-ai/jev-omni"
+    note: "Not listed on OpenRouter. Public OpenGateway price: list $0.126/MTok input with a standing (no end date) 95% discount, so $0.0063/MTok input, output $0; also served in https://apis.opengateway.ai/v1/models. Router-side decision model (OpenGateway og/auto judge), priced via router_usage."
+    sync: false
   "typesafe/jev-1.13":
     price: {input: 0.042, output: 0}
     as_of: "2026-11-05"
@@ -120,6 +126,7 @@ models:
     source: "https://openrouter.ai/deepseek/deepseek-v3.2"
   "deepseek/deepseek-v4-flash":
     price: {input: 0.0966, output: 0.1925}
+    aliases: ["deepseek/deepseek-v4-flash@high"]
     as_of: "2026-11-16"
     source: "https://openrouter.ai/deepseek/deepseek-v4-flash"
   "deepseek/deepseek-v4-flash-0731":
@@ -171,7 +178,7 @@ models:
     source: null
   "google/gemini-3-flash-preview":
     price: {input: 0.5, output: 3}
-    aliases: ["gemini-3-flash-preview"]
+    aliases: ["gemini-3-flash-preview", "google/gemini-3-flash-preview@minimal", "google/gemini-3-flash-preview@none"]
     as_of: "2026-09-27"
     source: null
   "google/gemini-3.1-flash-lite":
@@ -194,11 +201,12 @@ models:
     source: null
   "google/gemini-3.7-flash":
     price: {input: 0.75, output: 3.75}
+    aliases: ["google/gemini-3.7-flash@low"]
     as_of: "2026-11-16"
     source: "https://openrouter.ai/google/gemini-3.7-flash"
   "google/gemini-3.8-flash":
     price: {input: 0.75, output: 3.75}
-    aliases: ["gemini-3.8-flash"]
+    aliases: ["gemini-3.8-flash", "google/gemini-3.8-flash@low"]
     as_of: "2026-11-16"
     source: "https://openrouter.ai/google/gemini-3.8-flash"
   "google/gemma-3n-e4b-it":
@@ -209,6 +217,12 @@ models:
     price: {input: 0.145, output: 0.4}
     as_of: "2026-11-16"
     source: "https://openrouter.ai/google/gemma-4-31b-it"
+  "google/gemma-4-26b-a4b-it":
+    price: {input: 0.09, output: 0.3}
+    aliases: ["google/gemma-4-26B-A4B-it"]
+    as_of: "2026-11-17"
+    source: "https://openrouter.ai/google/gemma-4-26b-a4b-it"
+    note: "R2-Router serves the same weights locally with vLLM (bf16); priced at the OpenRouter list price."
   "gpt-5-chat":
     price: {input: 1.25, output: 10}
     as_of: "2026-09-27"
@@ -227,6 +241,13 @@ models:
     as_of: "2026-11-16"
     source: "https://openrouter.ai/inclusionai/ling-3.0-flash"
     note: "lingdt-3.0-flash: priced as its public base model, per its submitter (#241)."
+  "ibm-granite/granite-4.2-30b":
+    price: {input: 0.202, output: 0.631}
+    local: {active_params_b: 30, bits: 16}
+    as_of: "2026-11-17"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "R2-Router serves it locally with vLLM (bf16). Not listed on OpenRouter, so priced from the size curve (#266)."
+    sync: false
   "llama-4-maverick-17b-128e-instruct-fp8":
     price: {input: 0.25, output: 1}
     as_of: "2026-09-27"
@@ -289,6 +310,12 @@ models:
     as_of: null
     source: null
     note: "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B: same model, Hugging Face spelling."
+  "nvidia/nemotron-3.5-lightning":
+    price: {input: 0.07, output: 0.2}
+    aliases: ["nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"]
+    as_of: "2026-11-17"
+    source: "https://openrouter.ai/nvidia/nemotron-3.5-lightning"
+    note: "R2-Router serves the same weights locally with vLLM (bf16); priced at the OpenRouter list price."
   "o4-mini":
     price: {input: 1.1, output: 4.4}
     aliases: ["o4-mini-2025-04-16"]
@@ -440,12 +467,26 @@ models:
     aliases: ["qwen_qwen3-vl-235b-a22b-instruct"]
     as_of: "2026-10-31"
     source: "https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct"
+  "kt/mmbert-joint3in1":
+    price: {input: 0.0452, output: 0.147}
+    local: {active_params_b: 0.3, bits: 16}
+    as_of: "2026-11-17"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "KT-ModelRouter's TLD labeler (mmBERT-based encoder, 0.3B), run by the router itself. Not listed on OpenRouter, so priced from the size curve. Encoder only: output_tokens is 0."
+    sync: false
   "qwen/qwen3-4b-instruct-2507":
     price: {input: 0.084, output: 0.267}
     local: {active_params_b: 4, bits: 4}
     as_of: "2026-11-10"
     source: "local-model rule (model_cost/local_pricing.yaml)"
     note: "f-router's routing classifier, run locally (4-bit MLX). Not listed on OpenRouter, so priced from the size curve (#266)."
+    sync: false
+  "qwen/qwen3-1.7b":
+    price: {input: 0.0795, output: 0.255}
+    local: {active_params_b: 1.7, bits: 16}
+    as_of: "2026-11-22"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "f-router-v2 routing classifier (Qwen3-1.7B hidden-state probe, bf16, run locally). Priced from the size curve."
     sync: false
   "qwen/qwen3.5-9b":
     price: {input: 0.1, output: 0.15}
@@ -463,6 +504,11 @@ models:
     price: {input: 0.5, output: 1.5}
     as_of: "2026-09-27"
     source: null
+  "tencent/hy4-flash":
+    price: {input: 0.035, output: 0.1405}
+    as_of: "2026-11-22"
+    source: "https://openrouter.ai/tencent/hy4-flash"
+    note: "Tencent's own endpoint on OpenRouter (the only host); price as charged, with Tencent's current 50% discount (list $0.07/$0.281)."
   "test":
     price: {input: 1, output: 2}
     as_of: "2026-09-27"
@@ -479,6 +525,12 @@ models:
     as_of: "2026-11-02"
     source: "https://openrouter.ai/typesafe/jev-1.14"
     note: "TypeSafe's decision model, served by TypeSafe through OpenRouter's Decisions API (https://openrouter.ai/api/v1/models/typesafe/jev-1.14/endpoints); output is free. Missing from OpenRouter's /api/v1/models list, so the sync can't read it."
+    sync: false
+  "liquid/d1.3-ultra":
+    price: {input: 0.042, output: 0}
+    as_of: "2026-12-03"
+    source: "https://openrouter.ai/liquid/d1.3-ultra"
+    note: "Liquid AI's decision model, served through OpenRouter's Decisions API (https://openrouter.ai/api/v1/models/liquid/d1.3-ultra/endpoints); output is free. Listed only with output_modalities=decisions, so the sync can't read it."
     sync: false
   "upstage/solar-mini":
     price: {input: 0.15, output: 0.15}
@@ -550,8 +602,23 @@ models:
     as_of: "2026-10-31"
     source: "https://openrouter.ai/z-ai/glm-5.3-flash"
     note: "Unified spellings; previous prices: glm-5.3-flash 0.15/0.5; z-ai/glm-5.3-flash 0.15/0.5."
+  "vllm-sr/d3-mini":
+    price: {input: 0.109, output: 0.347}
+    local: {active_params_b: 4.54, bits: 16}
+    as_of: "2026-12-02"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "Prakani Router's routing model (LoRA fine-tune of vllm-sr/d3-mini, merged, bf16), run locally. Listed parameter count, vision encoder included."
+    sync: false
+  "google/embeddinggemma-2":
+    price: {input: 0.0607, output: 0.196}
+    local: {active_params_b: 0.74, bits: 16}
+    as_of: "2026-12-02"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "Prakani Router's query embedding model (bf16), run locally. Listed parameter count, all modality encoders included."
+    sync: false
   "perplexity/pplx-decider-v1.3":
     price: {input: 0.02, output: 0}
     as_of: "2026-11-25"
     source: "https://docs.perplexity.ai/docs/getting-started/pricing#decisions-api-pricing"
     note: "Proposed reference price for router-side Decider calls, using Perplexity's published paid rate."
+    sync: false
