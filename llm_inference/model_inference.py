@@ -10,11 +10,31 @@ import os
 import json
 import time
 import logging
-from typing import Dict, Any
+import re
+from typing import Dict, Any, Optional, Tuple
 from openai import OpenAI
 import tiktoken
 
 logger = logging.getLogger(__name__)
+
+# A reasoning-effort suffix on an OpenRouter model name selects the same model with an
+# explicit reasoning effort: "<openrouter id>@<effort>" (the spelling used by the
+# effort aliases in model_cost/model_profiles.yaml, e.g. "z-ai/glm-5.3@high"), or the
+# older "<openrouter id>-reasoning-<effort>". "@default" keeps the provider's default.
+_EFFORTS = "none|minimal|low|medium|high|xhigh"
+_EFFORT_SUFFIX = re.compile(
+    rf"(?P<base>.+?)(?:@(?P<at>default|{_EFFORTS})|-reasoning-(?P<dash>{_EFFORTS}))"
+)
+
+
+def split_reasoning_effort(model_name: str) -> Tuple[str, Optional[str]]:
+    """Split "<model>@<effort>" into (model, effort). effort is None when the name has
+    no suffix or the suffix is "@default"."""
+    match = _EFFORT_SUFFIX.fullmatch(model_name)
+    if not match:
+        return model_name, None
+    effort = match.group("at") or match.group("dash")
+    return match.group("base"), None if effort == "default" else effort
 
 
 class ModelInference:
@@ -194,6 +214,10 @@ class ModelInference:
             "qwen/qwen3-next-80b-a3b-instruct": "openrouter",
             "Qwen/Qwen3-Coder-Next": "openrouter",
             "deepseek/deepseek-v4-flash": "openrouter",
+            # argrouter pool (OpenRouter ids; an @<effort> suffix is also accepted)
+            "anthropic/claude-haiku-5.5": "openrouter",
+            "deepseek/deepseek-v4.1-flash-1017": "openrouter",
+            "google/gemini-3.7-flash": "openrouter",
             "tencent/hy4-flash": "openrouter",
             "x-ai/grok-4.1-fast": "openrouter",
             "mistralai/devstral-2512:free": "openrouter",
@@ -223,8 +247,11 @@ class ModelInference:
         # Check if exact model name is in mapping
         if model_name in model_to_provider:
             return model_to_provider[model_name]
-        else:
-            raise ValueError(f"Model {model_name} not found in model_to_provider")
+        # "<openrouter id>@<effort>": same model, explicit reasoning effort (OpenRouter)
+        base_name, _ = split_reasoning_effort(model_name)
+        if base_name != model_name and model_to_provider.get(base_name) == "openrouter":
+            return "openrouter"
+        raise ValueError(f"Model {model_name} not found in model_to_provider")
 
     def _call_xai(self, model_name: str, prompt: str) -> Dict[str, Any]:
         """Call XAI API."""
@@ -322,8 +349,13 @@ class ModelInference:
             api_key=openrouter_api_key,
         )
 
+        api_model, effort = split_reasoning_effort(model_name)
+        extra_body = {"reasoning": {"effort": effort}} if effort else None
+
         response = client.chat.completions.create(
-            model=model_name, messages=[{"role": "user", "content": prompt}]
+            model=api_model,
+            messages=[{"role": "user", "content": prompt}],
+            extra_body=extra_body,
         )
 
         usage = getattr(response, "usage", None)
