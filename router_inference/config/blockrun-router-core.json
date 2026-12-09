@@ -1,0 +1,11 @@
+{
+  "pipeline_params": {
+    "router_name": "blockrun-router-core",
+    "router_cls_name": "external_prediction_file",
+    "models": [
+      "google/gemini-3-flash-preview",
+      "google/gemini-3.5-flash-lite",
+      "google/gemini-3.6-flash"
+    ]
+  }
+}
