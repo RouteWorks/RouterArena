@@ -1,0 +1,14 @@
+{
+  "pipeline_params": {
+    "router_name": "argrouter",
+    "router_cls_name": "external_prediction_file",
+    "models": [
+      "tencent/hy4-flash",
+      "google/gemini-3.7-flash@low",
+      "deepseek/deepseek-v4.1-flash-1017",
+      "anthropic/claude-haiku-5.5",
+      "google/gemini-3.7-flash@minimal"
+    ],
+    "description": "argrouter: cluster router. The query text (as received, last 4,000 characters) is embedded with google/gemini-embedding-2 (one call per query, billed in router_usage) and assigned to the nearest of 30 k-means centroids; each cluster holds a smoothed per-model estimate of correctness and cost, learned only on our own calibration set (4,464 items rebuilt from the public source benchmarks, labelled under two prompt styles of our own), and the query goes to argmax P - 0.08 * K. Code, weights (sha256-pinned) and the full development record: https://github.com/Harunercul/argrouter"
+  }
+}

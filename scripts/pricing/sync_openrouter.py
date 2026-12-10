@@ -71,6 +71,7 @@ FIRST_PARTY = {
     "nvidia": {"NVIDIA"},
     "openai": {"OpenAI"},
     "qwen": {"Alibaba"},
+    "tencent": {"Tencent"},
     "upstage": {"Upstage"},
     "x-ai": {"xAI"},
     "xiaomi": {"Xiaomi"},
