@@ -64,6 +64,7 @@ class ModelInference:
         self.minimax_api_key = os.getenv("MINIMAX_API_KEY")
         self.agnes_api_key = os.getenv("AGNES_API_KEY")
         self.siliconflow_api_key = os.getenv("SILICONFLOW_API_KEY")
+        self.aliyun_api_key = os.getenv("ALIYUN_API_KEY")
 
     def infer(
         self, model_name: str, prompt: str, max_retries: int = 3
@@ -117,6 +118,8 @@ class ModelInference:
                     return self._call_agnes(model_name, prompt)
                 elif provider == "siliconflow":
                     return self._call_siliconflow(model_name, prompt)
+                elif provider == "aliyun":
+                    return self._call_aliyun(model_name, prompt)
 
                 else:
                     # Default to Together API for most open-source models
@@ -242,6 +245,8 @@ class ModelInference:
             # Siliconflow
             "THUDM/GLM-4-9B-0414": "siliconflow",
             "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B": "siliconflow",
+            "deepseek-v4-flash-0731": "aliyun",
+            "agnes-3.0-flash": "agnes",
         }
 
         # Check if exact model name is in mapping
@@ -864,6 +869,43 @@ class ModelInference:
             },
             "model_used": model_name,
             "provider": "siliconflow",
+        }
+
+    def _call_aliyun(self, model_name: str, prompt: str) -> Dict[str, Any]:
+        """Call Aliyun API."""
+        import openai
+
+        client = openai.OpenAI(
+            base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
+            api_key=self.aliyun_api_key,
+        )
+
+        response = client.chat.completions.create(
+            model=model_name.replace("openai/", ""),
+            messages=[{"role": "user", "content": prompt}],
+        )
+
+        usage = getattr(response, "usage", None)
+        input_tokens = getattr(usage, "prompt_tokens", 0) if usage is not None else 0
+        completion_tokens = (
+            getattr(usage, "completion_tokens", 0) if usage is not None else 0
+        )
+        total_tokens = (
+            getattr(usage, "total_tokens", 0)
+            if usage is not None
+            else input_tokens + completion_tokens
+        )
+
+        return {
+            "response": response.choices[0].message.content,
+            "success": True,
+            "token_usage": {
+                "input_tokens": input_tokens,
+                "output_tokens": completion_tokens,
+                "total_tokens": total_tokens,
+            },
+            "model_used": model_name,
+            "provider": "aliyun",
         }
 
     def _call_aws(self, model_name: str, prompt: str) -> Dict[str, Any]:
