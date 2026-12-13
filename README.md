@@ -91,7 +91,7 @@ For more details, please see our [website](https://routeworks.github.io/leaderbo
 | 49 | [RouteLLM](https://arxiv.org/abs/2406.18665)&nbsp;[[Code]](https://github.com/lm-sys/RouteLLM)&nbsp;[[HF]](https://huggingface.co/routellm) | 🎓&nbsp;Berkeley | 48.07 | 47.04 | $0.27 | 99.72 | 99.63 | 68.76 | 0.40 | 100.00 |
 | 50 | [RouterDC](https://arxiv.org/abs/2409.19886)&nbsp;[[Code]](https://github.com/shuhao02/RouterDC) | 🎓&nbsp;SUSTech | 33.75 | 32.01 | $0.07 | 39.84 | 73.00 | 49.05 | 10.75 | 85.24 |
 
-> **Under review:** Paix2 ([#164](https://github.com/RouteWorks/RouterArena/pull/164)), R2-Router ([#68](https://github.com/RouteWorks/RouterArena/pull/68)) and AgentForge Router ([#111](https://github.com/RouteWorks/RouterArena/pull/111)) are temporarily removed from the ranking pending an integrity review. See [#211](https://github.com/RouteWorks/RouterArena/issues/211), [#258](https://github.com/RouteWorks/RouterArena/issues/258) and [#259](https://github.com/RouteWorks/RouterArena/issues/259).
+> **Under review:** Paix2 ([#164](https://github.com/RouteWorks/RouterArena/pull/164)) and AgentForge Router ([#111](https://github.com/RouteWorks/RouterArena/pull/111)) are temporarily removed from the ranking pending an integrity review. See [#211](https://github.com/RouteWorks/RouterArena/issues/211) and [#259](https://github.com/RouteWorks/RouterArena/issues/259). R2-Router's earlier entry ([#68](https://github.com/RouteWorks/RouterArena/pull/68), see [#258](https://github.com/RouteWorks/RouterArena/issues/258)) was replaced by its resubmission ([#284](https://github.com/RouteWorks/RouterArena/pull/284)), which is ranked above.
 
 🎓 Open-source  💼 Closed-source 
 
