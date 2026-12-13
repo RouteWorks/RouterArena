@@ -71327,7 +71327,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000714924,
     "router_cost": 7.4424e-05
   },
@@ -71398,7 +71398,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00061092,
     "router_cost": 7.392000000000001e-05
   },
@@ -71469,7 +71469,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00062217,
     "router_cost": 7.392000000000001e-05
   },
@@ -71540,7 +71540,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000610548,
     "router_cost": 7.4298e-05
   },
@@ -71577,7 +71577,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000147958,
     "router_cost": 7.4298e-05
   },
@@ -71614,7 +71614,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00012051500000000002,
     "router_cost": 7.413000000000001e-05
   },
@@ -71685,7 +71685,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.0006817980000000001,
     "router_cost": 7.4298e-05
   },
@@ -71722,7 +71722,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00012221,
     "router_cost": 7.350000000000001e-05
   },
@@ -71759,7 +71759,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00012169200000000001,
     "router_cost": 7.354200000000001e-05
   },
@@ -71796,7 +71796,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00012724900000000001,
     "router_cost": 7.3584e-05
   },
@@ -71867,7 +71867,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000721086,
     "router_cost": 7.3836e-05
   },
@@ -71938,7 +71938,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000327174,
     "router_cost": 7.4424e-05
   },
@@ -72009,7 +72009,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000615876,
     "router_cost": 7.3626e-05
   },
@@ -72080,7 +72080,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00029892,
     "router_cost": 7.392000000000001e-05
   },
@@ -72117,7 +72117,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000163028,
     "router_cost": 7.4088e-05
   },
@@ -72188,7 +72188,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.00079584,
     "router_cost": 7.434000000000001e-05
   },
@@ -72225,7 +72225,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000138965,
     "router_cost": 7.434000000000001e-05
   },
@@ -72296,7 +72296,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000312918,
     "router_cost": 7.3668e-05
   },
@@ -72367,7 +72367,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00056634,
     "router_cost": 7.434000000000001e-05
   },
@@ -72438,7 +72438,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000671502,
     "router_cost": 7.375200000000001e-05
   },
@@ -72475,7 +72475,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00012261299999999999,
     "router_cost": 7.4088e-05
   },
@@ -72512,7 +72512,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.00014751500000000003,
     "router_cost": 7.413000000000001e-05
   },
@@ -72583,7 +72583,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0008292120000000001,
     "router_cost": 7.396200000000001e-05
   },
@@ -72654,7 +72654,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.001321836,
     "router_cost": 7.3836e-05
   },
@@ -72725,7 +72725,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00062121,
     "router_cost": 7.371000000000001e-05
   },
@@ -72762,7 +72762,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000131524,
     "router_cost": 7.3794e-05
   },
@@ -72799,7 +72799,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000129651,
     "router_cost": 7.4046e-05
   },
@@ -72836,7 +72836,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00014257400000000002,
     "router_cost": 7.4214e-05
   },
@@ -72873,7 +72873,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.000135679,
     "router_cost": 7.4214e-05
   },
@@ -72910,7 +72910,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00012222600000000002,
     "router_cost": 7.4046e-05
   },
@@ -72947,7 +72947,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00013547500000000003,
     "router_cost": 7.434000000000001e-05
   },
@@ -72984,7 +72984,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000148393,
     "router_cost": 7.4088e-05
   },
@@ -73021,7 +73021,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00012502000000000002,
     "router_cost": 7.371000000000001e-05
   },
@@ -73058,7 +73058,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000127166,
     "router_cost": 7.4046e-05
   },
@@ -73095,7 +73095,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000134824,
     "router_cost": 7.4004e-05
   },
@@ -73132,7 +73132,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00013572600000000002,
     "router_cost": 7.4046e-05
   },
@@ -73169,7 +73169,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000126187,
     "router_cost": 7.417200000000001e-05
   },
@@ -73206,7 +73206,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.00015291300000000002,
     "router_cost": 7.3668e-05
   },
@@ -73243,7 +73243,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000157853,
     "router_cost": 7.4928e-05
   },
@@ -73280,7 +73280,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000134334,
     "router_cost": 7.4004e-05
   },
@@ -73351,7 +73351,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000364338,
     "router_cost": 7.4088e-05
   },
@@ -73388,7 +73388,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00014800000000000002,
     "router_cost": 7.371000000000001e-05
   },
@@ -73425,7 +73425,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00013023,
     "router_cost": 7.392000000000001e-05
   },
@@ -73462,7 +73462,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000124549,
     "router_cost": 7.3584e-05
   },
@@ -73499,7 +73499,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000127406,
     "router_cost": 7.3626e-05
   },
@@ -73570,7 +73570,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00062871,
     "router_cost": 7.371000000000001e-05
   },
@@ -73607,7 +73607,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000142276,
     "router_cost": 7.4046e-05
   },
@@ -73678,7 +73678,7 @@
       "truncated": false,
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0007546320000000001,
     "router_cost": 7.438200000000001e-05
   },
@@ -73715,7 +73715,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000131676,
     "router_cost": 7.4046e-05
   },
@@ -73752,7 +73752,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000144594,
     "router_cost": 7.3794e-05
   },
@@ -73789,7 +73789,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000129311,
     "router_cost": 7.4466e-05
   },
@@ -73826,7 +73826,7 @@
       "attempt_count": 1,
       "finish_reason": "stop"
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00011235200000000001,
     "router_cost": 7.375200000000001e-05
   },

@@ -29712,7 +29712,7 @@
       "error": null
     },
     "cost": 0.0002795,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29731,7 +29731,7 @@
       "error": null
     },
     "cost": 0.000222,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29750,7 +29750,7 @@
       "error": null
     },
     "cost": 0.00018899999999999999,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29769,7 +29769,7 @@
       "error": null
     },
     "cost": 0.0001785,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29788,7 +29788,7 @@
       "error": null
     },
     "cost": 0.00019700000000000002,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29807,7 +29807,7 @@
       "error": null
     },
     "cost": 0.00024900000000000004,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29826,7 +29826,7 @@
       "error": null
     },
     "cost": 0.00034350000000000006,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -29845,7 +29845,7 @@
       "error": null
     },
     "cost": 0.0002105,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29864,7 +29864,7 @@
       "error": null
     },
     "cost": 0.000286,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29883,7 +29883,7 @@
       "error": null
     },
     "cost": 0.0001875,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29902,7 +29902,7 @@
       "error": null
     },
     "cost": 0.0003045,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29921,7 +29921,7 @@
       "error": null
     },
     "cost": 0.0001885,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29940,7 +29940,7 @@
       "error": null
     },
     "cost": 0.000227,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29959,7 +29959,7 @@
       "error": null
     },
     "cost": 0.0002545,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29978,7 +29978,7 @@
       "error": null
     },
     "cost": 0.0002035,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -29997,7 +29997,7 @@
       "error": null
     },
     "cost": 0.0002185,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30016,7 +30016,7 @@
       "error": null
     },
     "cost": 0.000308,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30035,7 +30035,7 @@
       "error": null
     },
     "cost": 0.0002455,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30054,7 +30054,7 @@
       "error": null
     },
     "cost": 0.000317,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30073,7 +30073,7 @@
       "error": null
     },
     "cost": 0.000181,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30092,7 +30092,7 @@
       "error": null
     },
     "cost": 0.000248,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30111,7 +30111,7 @@
       "error": null
     },
     "cost": 0.0002275,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30130,7 +30130,7 @@
       "error": null
     },
     "cost": 0.00021349999999999999,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30149,7 +30149,7 @@
       "error": null
     },
     "cost": 0.000221,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30168,7 +30168,7 @@
       "error": null
     },
     "cost": 0.00021,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30187,7 +30187,7 @@
       "error": null
     },
     "cost": 0.000292,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30206,7 +30206,7 @@
       "error": null
     },
     "cost": 0.0002535,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30225,7 +30225,7 @@
       "error": null
     },
     "cost": 0.00026149999999999996,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30244,7 +30244,7 @@
       "error": null
     },
     "cost": 0.00022250000000000001,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30263,7 +30263,7 @@
       "error": null
     },
     "cost": 0.0002475,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30282,7 +30282,7 @@
       "error": null
     },
     "cost": 0.000263,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30301,7 +30301,7 @@
       "error": null
     },
     "cost": 0.0002805,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30320,7 +30320,7 @@
       "error": null
     },
     "cost": 0.00025499999999999996,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30339,7 +30339,7 @@
       "error": null
     },
     "cost": 0.0002385,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30358,7 +30358,7 @@
       "error": null
     },
     "cost": 0.0002645,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30377,7 +30377,7 @@
       "error": null
     },
     "cost": 0.0002565,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30396,7 +30396,7 @@
       "error": null
     },
     "cost": 0.00023150000000000002,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30415,7 +30415,7 @@
       "error": null
     },
     "cost": 0.000236,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30434,7 +30434,7 @@
       "error": null
     },
     "cost": 0.00027350000000000003,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30453,7 +30453,7 @@
       "error": null
     },
     "cost": 0.0002775,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30472,7 +30472,7 @@
       "error": null
     },
     "cost": 0.0002795,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30491,7 +30491,7 @@
       "error": null
     },
     "cost": 0.000321,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30510,7 +30510,7 @@
       "error": null
     },
     "cost": 0.0002405,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30529,7 +30529,7 @@
       "error": null
     },
     "cost": 0.00023249999999999999,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30548,7 +30548,7 @@
       "error": null
     },
     "cost": 0.00026599999999999996,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30567,7 +30567,7 @@
       "error": null
     },
     "cost": 0.000252,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30586,7 +30586,7 @@
       "error": null
     },
     "cost": 0.000287,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30605,7 +30605,7 @@
       "error": null
     },
     "cost": 0.0002755,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30624,7 +30624,7 @@
       "error": null
     },
     "cost": 0.0003585,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30643,7 +30643,7 @@
       "error": null
     },
     "cost": 0.00024149999999999996,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30662,7 +30662,7 @@
       "error": null
     },
     "cost": 0.0002265,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30681,7 +30681,7 @@
       "error": null
     },
     "cost": 0.0002705,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -171547,7 +171547,7 @@
       "error": null
     },
     "cost": 3.035e-05,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": true
   },
   {
@@ -171566,7 +171566,7 @@
       "error": null
     },
     "cost": 0.00011425000000000001,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -171585,7 +171585,7 @@
       "error": null
     },
     "cost": 3.6950000000000004e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -171604,7 +171604,7 @@
       "error": null
     },
     "cost": 0.00010988000000000001,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -171623,7 +171623,7 @@
       "error": null
     },
     "cost": 2.525e-05,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": true
   },
   {
@@ -171642,7 +171642,7 @@
       "error": null
     },
     "cost": 8.925e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -171661,7 +171661,7 @@
       "error": null
     },
     "cost": 3.073e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -171680,7 +171680,7 @@
       "error": null
     },
     "cost": 9.812e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -171699,7 +171699,7 @@
       "error": null
     },
     "cost": 1.075e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -171718,7 +171718,7 @@
       "error": null
     },
     "cost": 0.00010975,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": true
   },
   {
@@ -171737,7 +171737,7 @@
       "error": null
     },
     "cost": 3.675e-05,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": true
   },
   {
@@ -171756,7 +171756,7 @@
       "error": null
     },
     "cost": 8.472e-05,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": true
   },
   {
@@ -171775,7 +171775,7 @@
       "error": null
     },
     "cost": 2.9800000000000003e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -171794,7 +171794,7 @@
       "error": null
     },
     "cost": 9.925e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -171813,7 +171813,7 @@
       "error": null
     },
     "cost": 2.803e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -171832,7 +171832,7 @@
       "error": null
     },
     "cost": 7.464e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {

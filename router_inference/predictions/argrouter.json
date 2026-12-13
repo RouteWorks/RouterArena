@@ -43779,7 +43779,7 @@
       "error": null
     },
     "cost": 0.00013430900000000002,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -43807,7 +43807,7 @@
       "error": null
     },
     "cost": 0.00020828500000000003,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -43835,7 +43835,7 @@
       "error": null
     },
     "cost": 0.000124768,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -43863,7 +43863,7 @@
       "error": null
     },
     "cost": 8.9042e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -43891,7 +43891,7 @@
       "error": null
     },
     "cost": 8.594000000000001e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -43919,7 +43919,7 @@
       "error": null
     },
     "cost": 0.00010811300000000001,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -43947,7 +43947,7 @@
       "error": null
     },
     "cost": 0.000190764,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -43975,7 +43975,7 @@
       "error": null
     },
     "cost": 0.000300082,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44003,7 +44003,7 @@
       "error": null
     },
     "cost": 0.00015395100000000002,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44031,7 +44031,7 @@
       "error": null
     },
     "cost": 0.00028862,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44059,7 +44059,7 @@
       "error": null
     },
     "cost": 9.781500000000002e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44087,7 +44087,7 @@
       "error": null
     },
     "cost": 0.000491412,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44115,7 +44115,7 @@
       "error": null
     },
     "cost": 6.4571e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44143,7 +44143,7 @@
       "error": null
     },
     "cost": 7.278400000000001e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44171,7 +44171,7 @@
       "error": null
     },
     "cost": 0.00019565500000000004,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44199,7 +44199,7 @@
       "error": null
     },
     "cost": 0.00021034200000000003,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44227,7 +44227,7 @@
       "error": null
     },
     "cost": 0.0010301700000000002,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44255,7 +44255,7 @@
       "error": null
     },
     "cost": 0.00011233000000000002,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44283,7 +44283,7 @@
       "error": null
     },
     "cost": 0.00012190800000000001,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44311,7 +44311,7 @@
       "error": null
     },
     "cost": 0.00012431,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44339,7 +44339,7 @@
       "error": null
     },
     "cost": 9.626200000000001e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44367,7 +44367,7 @@
       "error": null
     },
     "cost": 0.000408864,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44395,7 +44395,7 @@
       "error": null
     },
     "cost": 0.00013409,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44423,7 +44423,7 @@
       "error": null
     },
     "cost": 0.0007206400000000001,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44451,7 +44451,7 @@
       "error": null
     },
     "cost": 8.815300000000001e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44479,7 +44479,7 @@
       "error": null
     },
     "cost": 0.0007127340000000001,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44507,7 +44507,7 @@
       "error": null
     },
     "cost": 0.00024674900000000005,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44535,7 +44535,7 @@
       "error": null
     },
     "cost": 0.000772175,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44563,7 +44563,7 @@
       "error": null
     },
     "cost": 0.00034870800000000004,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44591,7 +44591,7 @@
       "error": null
     },
     "cost": 0.000229678,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44619,7 +44619,7 @@
       "error": null
     },
     "cost": 0.0003360300000000001,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44647,7 +44647,7 @@
       "error": null
     },
     "cost": 0.000249418,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44675,7 +44675,7 @@
       "error": null
     },
     "cost": 0.000101079,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44703,7 +44703,7 @@
       "error": null
     },
     "cost": 0.000101397,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44731,7 +44731,7 @@
       "error": null
     },
     "cost": 8.168300000000001e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44759,7 +44759,7 @@
       "error": null
     },
     "cost": 0.000124795,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44787,7 +44787,7 @@
       "error": null
     },
     "cost": 0.000187414,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44815,7 +44815,7 @@
       "error": null
     },
     "cost": 0.00020457900000000003,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44843,7 +44843,7 @@
       "error": null
     },
     "cost": 0.000221779,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44871,7 +44871,7 @@
       "error": null
     },
     "cost": 0.00014053100000000003,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44899,7 +44899,7 @@
       "error": null
     },
     "cost": 0.000190279,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44927,7 +44927,7 @@
       "error": null
     },
     "cost": 0.000138733,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44955,7 +44955,7 @@
       "error": null
     },
     "cost": 9.896500000000001e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -44983,7 +44983,7 @@
       "error": null
     },
     "cost": 7.3574e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -45011,7 +45011,7 @@
       "error": null
     },
     "cost": 0.0001049,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -45039,7 +45039,7 @@
       "error": null
     },
     "cost": 8.035500000000001e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -45067,7 +45067,7 @@
       "error": null
     },
     "cost": 0.000147475,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -45095,7 +45095,7 @@
       "error": null
     },
     "cost": 0.00031986100000000006,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -45123,7 +45123,7 @@
       "error": null
     },
     "cost": 0.0005693370000000001,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -45151,7 +45151,7 @@
       "error": null
     },
     "cost": 8.580200000000002e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -45179,7 +45179,7 @@
       "error": null
     },
     "cost": 0.000178615,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -45207,7 +45207,7 @@
       "error": null
     },
     "cost": 8.6737e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false,
     "router_usage": [
       {
@@ -247147,7 +247147,7 @@
       "error": null
     },
     "cost": 0.0005625000000000001,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247166,7 +247166,7 @@
       "error": null
     },
     "cost": 0.00024165,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247185,7 +247185,7 @@
       "error": null
     },
     "cost": 0.0002294,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247204,7 +247204,7 @@
       "error": null
     },
     "cost": 0.00053625,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247223,7 +247223,7 @@
       "error": null
     },
     "cost": 0.001689,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247242,7 +247242,7 @@
       "error": null
     },
     "cost": 9.104999999999999e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247261,7 +247261,7 @@
       "error": null
     },
     "cost": 8.47e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247280,7 +247280,7 @@
       "error": null
     },
     "cost": 0.00033525,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247299,7 +247299,7 @@
       "error": null
     },
     "cost": 0.0009509999999999999,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": true
   },
   {
@@ -247318,7 +247318,7 @@
       "error": null
     },
     "cost": 0.0001272,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": true
   },
   {
@@ -247337,7 +247337,7 @@
       "error": null
     },
     "cost": 0.0003337,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247356,7 +247356,7 @@
       "error": null
     },
     "cost": 0.00117975,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": true
   },
   {
@@ -247375,7 +247375,7 @@
       "error": null
     },
     "cost": 0.0010327499999999998,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247394,7 +247394,7 @@
       "error": null
     },
     "cost": 6.749999999999999e-05,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247413,7 +247413,7 @@
       "error": null
     },
     "cost": 0.0001026,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
@@ -247432,7 +247432,7 @@
       "error": null
     },
     "cost": 0.00084525,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": true
   },
   {
