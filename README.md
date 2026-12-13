@@ -226,6 +226,7 @@ To get your router on the leaderboard, you can open a Pull Request with your rou
 
 2. **Open a Pull Request to `main` branch and call `/evaluate` in the PR comment**
    - When the PR is ready for evaluation, call `/evaluate` in the PR comment to trigger the evaluation workflow. See an example [here](https://github.com/RouteWorks/RouterArena/pull/71#issuecomment-3904936480).
+   - Each PR can be evaluated up to 3 times; runs that fail don't count. Please run the evaluation locally first (section 4 above).
    - The automated workflow will:
      - Validate your submission
      - Run evaluation on the full dataset with the evaluation code on `main`. Only the three files above are taken from your branch, plus any new models you add to the price table (`model_cost/model_profiles.yaml` and the generated `model_cost/model_cost.json`) and `universal_model_names.py` (models already listed keep their price on `main`)
