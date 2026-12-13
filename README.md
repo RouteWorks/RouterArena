@@ -47,7 +47,7 @@ For more details, please see our [website](https://routeworks.github.io/leaderbo
 | 5 | [AutoModelRouter]() | 💼&nbsp;KT | 77.54 | 81.59 | $0.77 | 23.90 | 45.10 | 95.01 | — | 88.33 |
 | 6 | [Divyam](https://divyam.ai) | 👤&nbsp;[@samikd](https://github.com/samikd) | 77.26 | 80.83 | $0.64 | 16.47 | 23.11 | 93.29 | — | 75.71 |
 | 7 | [AlpRouter](https://alprouter.com) | 👤&nbsp;[@leopard627](https://github.com/leopard627) | 77.23 | 81.60 | $0.91 | — | — | — | — | 96.67 |
-| 8 | [BizRouter](https://bizrouter.ai) | 💼&nbsp;BizRouter | 77.08 | 81.66 | $1.00 | — | — | — | — | 97.38 |
+| 8 | [BizRouter](https://bizrouter.ai)&nbsp;★ | 💼&nbsp;BizRouter | 77.08 | 81.66 | $1.00 | — | — | — | — | 97.38 |
 | 9 | [subin0-router]() | 👤&nbsp;[@subin0-kim](https://github.com/subin0-kim) | 76.81 | 80.72 | $0.78 | — | — | — | — | 78.33 |
 | 10 | [f-router-v2]() | 👤&nbsp;[@ehanmire](https://github.com/ehanmire) | 76.68 | 81.28 | $1.05 | — | — | — | — | 98.33 |
 | 11 | [ATRouter]() | 👤&nbsp;[@Hyeon-kki](https://github.com/Hyeon-kki) | 76.41 | 79.63 | $0.58 | — | — | — | — | 85.48 |
@@ -61,14 +61,14 @@ For more details, please see our [website](https://routeworks.github.io/leaderbo
 | 19 | [argrouter](https://github.com/Harunercul/argrouter) | 👤&nbsp;[@Harunercul](https://github.com/Harunercul) | 75.71 | 78.69 | $0.55 | 24.08 | 61.02 | 91.83 | — | 93.10 |
 | 20 | [SapientAI Auto Router]() | 💼&nbsp;Publicis Sapient | 75.56 | 78.23 | $0.47 | 5.78 | 20.17 | 92.15 | — | 73.33 |
 | 21 | [Cross-Router]() | 👤&nbsp;[@JiaHg](https://github.com/JiaHg) | 75.36 | 78.27 | $0.55 | 44.59 | 38.73 | 90.46 | — | 67.14 |
-| 22 | [nadir-caliper]() | 👤&nbsp;[@doramirdor](https://github.com/doramirdor) | 74.57 | 76.14 | $0.26 | — | — | — | — | 79.76 |
+| 22 | [nadir-caliper]()&nbsp;★ | 👤&nbsp;[@doramirdor](https://github.com/doramirdor) | 74.57 | 76.14 | $0.26 | — | — | — | — | 79.76 |
 | 23 | [vLLM‑SR](https://vllm-semantic-router.com/)&nbsp;[[Code]](https://github.com/vllm-project/semantic-router)&nbsp;[[HF]](https://huggingface.co/llm-semantic-router) | 🎓&nbsp;vLLM SR Team | 74.37 | 77.30 | $0.62 | 23.99 | 30.80 | 89.37 | — | 67.62 |
 | 24 | [BARouter]() | 👤&nbsp;[@zulk2002](https://github.com/zulk2002) | 73.74 | 76.22 | $0.51 | 65.54 | 53.38 | 93.87 | — | 68.81 |
 | 25 | [NuRoute Artemis](https://nuroute.ai) | 💼&nbsp;NuRoute | 73.50 | 76.19 | $0.59 | — | — | — | — | 80.00 |
 | 26 | [R2-Router](https://arxiv.org/abs/2602.02823/) | 🎓&nbsp;UCF | 73.41 | 73.62 | $0.10 | — | — | — | — | 92.86 |
 | 27 | [Krusch Cascade Router](https://github.com/kruschdev/krusch-cascade-router) | 👤&nbsp;[@kruschdev](https://github.com/kruschdev) | 72.53 | 74.51 | $0.43 | — | — | — | — | 91.43 |
 | 28 | [OrcaRouter‑Adaptive](https://www.orcarouter.ai/)&nbsp;[[Code]](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite)&nbsp;[[Paper]](https://arxiv.org/abs/2605.30736)&nbsp;[[X]](https://x.com/orcarouter) | 🎓&nbsp;[Continuum&nbsp;AI](https://www.continuum01.ai/) | 72.48 | 75.63 | $0.83 | — | — | — | — | 22.62 |
-| 29 | [Nadir Router](https://github.com/NadirRouter/NadirClaw) | 🎓&nbsp;NadirRouter | 72.23 | 74.96 | $0.68 | 100.00 | 100.00 | 100.00 | — | 25.48 |
+| 29 | [Nadir Router](https://github.com/NadirRouter/NadirClaw)&nbsp;★ | 🎓&nbsp;NadirRouter | 72.23 | 74.96 | $0.68 | 100.00 | 100.00 | 100.00 | — | 25.48 |
 | 30 | [Hybrid Router]() | 👤&nbsp;[@mikemao27](https://github.com/mikemao27) | 71.01 | 71.46 | $0.16 | 14.87 | 54.99 | 92.81 | — | 96.67 |
 | 31 | [f-router]() | 👤&nbsp;[@ehanmire](https://github.com/ehanmire) | 70.95 | 71.62 | $0.19 | — | — | — | — | 87.14 |
 | 32 | [Weave Router](https://workweave.ai) | 🎓&nbsp;Weave | 70.55 | 76.22 | $2.61 | — | — | — | — | 100.00 |
@@ -94,6 +94,8 @@ For more details, please see our [website](https://routeworks.github.io/leaderbo
 > **Under review:** Paix2 ([#164](https://github.com/RouteWorks/RouterArena/pull/164)), R2-Router ([#68](https://github.com/RouteWorks/RouterArena/pull/68)) and AgentForge Router ([#111](https://github.com/RouteWorks/RouterArena/pull/111)) are temporarily removed from the ranking pending an integrity review. See [#211](https://github.com/RouteWorks/RouterArena/issues/211), [#258](https://github.com/RouteWorks/RouterArena/issues/258) and [#259](https://github.com/RouteWorks/RouterArena/issues/259).
 
 🎓 Open-source  💼 Closed-source 
+
+★ Cost does not yet include the LLM calls the router makes to choose a model. We have asked the authors to add them (see "Routers that call LLMs themselves" under [Submitting to the leaderboard](#submitting-to-the-leaderboard)), and the mark goes once they do.
 
 <!-- <p align="center">
   <img src="images/leaderboard.png" alt="Make GPU Sharing Flexible and Easy" width="500" />
