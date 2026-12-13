@@ -7,8 +7,9 @@ __pycache__/
 outputs/
 results/
 
-# datasets
+# datasets (the second line also covers a local symlink, which `dataset/` does not match)
 dataset/
+/dataset
 
 # Logs
 *.log
