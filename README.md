@@ -42,7 +42,7 @@ For more details, please see our [website](https://routeworks.github.io/leaderbo
 |------|--------------------|-----------------------------|--------|----------|---------|-----------------|--------------|----------------|---------|------------|
 | 🥇 | [DT-Router](https://github.com/antgroup/DTRouter) | 💼&nbsp;Ant Digital Technologies | 78.30 | 82.18 | $0.67 | — | — | — | — | 75.00 |
 | 🥈 | [Liner Router v2](https://platform.liner.com) | 💼&nbsp;Liner | 77.92 | 81.11 | $0.50 | — | — | — | — | 93.57 |
-| 🥉 | [Prakani Router 1.1](https://github.com/Prakani/prakani-router) | 💼&nbsp;Prakani Harness | 77.68 | 81.38 | $0.65 | 29.18 | 25.16 | 94.57 | — | 81.19 |
+| 🥉 | [Prakani Router 1.1](https://github.com/Prakani/prakani-router) | 🎓&nbsp;Prakani Harness | 77.68 | 81.38 | $0.65 | 29.18 | 25.16 | 94.57 | — | 81.19 |
 | 4 | [OpenGateway og/auto](https://opengateway.ai) | 💼&nbsp;Sionic AI | 77.63 | 81.86 | $0.83 | — | — | — | — | 77.14 |
 | 5 | [AutoModelRouter]() | 💼&nbsp;KT | 77.54 | 81.59 | $0.77 | 23.90 | 45.10 | 95.01 | — | 88.33 |
 | 6 | [Divyam](https://divyam.ai) | 👤&nbsp;[@samikd](https://github.com/samikd) | 77.26 | 80.83 | $0.64 | 16.47 | 23.11 | 93.29 | — | 75.71 |
