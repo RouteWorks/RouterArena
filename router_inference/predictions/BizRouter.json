@@ -8751,7 +8751,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.00263925
  },
  {
@@ -26584,7 +26584,7 @@
    },
    "provider": "OpenAI"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 6.36e-05
  },
  {
@@ -26601,7 +26601,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0007065
  },
  {
@@ -26618,7 +26618,7 @@
    },
    "provider": "OpenAI"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 5.9e-05
  },
  {
@@ -26635,7 +26635,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00063075
  },
  {
@@ -26652,7 +26652,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.000249
  },
  {
@@ -26669,7 +26669,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.000516
  },
  {
@@ -26686,7 +26686,7 @@
    },
    "provider": "OpenAI"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 6.539999999999999e-05
  },
  {
@@ -26703,7 +26703,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00125325
  },
  {
@@ -26720,7 +26720,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00086775
  },
  {
@@ -26737,7 +26737,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.000486
  },
  {
@@ -26754,7 +26754,7 @@
    },
    "provider": "OpenAI"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 5.099999999999999e-05
  },
  {
@@ -26771,7 +26771,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00021224999999999998
  },
  {
@@ -26788,7 +26788,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00025425000000000003
  },
  {
@@ -26805,7 +26805,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.000687
  },
  {
@@ -26822,7 +26822,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00092025
  },
  {
@@ -26839,7 +26839,7 @@
    },
    "provider": "OpenAI"
   },
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 5.22e-05
  },
  {
@@ -26856,7 +26856,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0003465
  },
  {
@@ -26873,7 +26873,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0006
  },
  {
@@ -26890,7 +26890,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00023774999999999998
  },
  {
@@ -26907,7 +26907,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.000546
  },
  {
@@ -26924,7 +26924,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00064575
  },
  {
@@ -26941,7 +26941,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0011265
  },
  {
@@ -26958,7 +26958,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00071475
  },
  {
@@ -26975,7 +26975,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0021525000000000003
  },
  {
@@ -26992,7 +26992,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0005445000000000001
  },
  {
@@ -27009,7 +27009,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0008160000000000001
  },
  {
@@ -27026,7 +27026,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.000825
  },
  {
@@ -27043,7 +27043,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.00122175
  },
  {
@@ -27060,7 +27060,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00099675
  },
  {
@@ -27077,7 +27077,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0006187499999999999
  },
  {
@@ -27094,7 +27094,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00062025
  },
  {
@@ -27111,7 +27111,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0009599999999999999
  },
  {
@@ -27128,7 +27128,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00056325
  },
  {
@@ -27145,7 +27145,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00058425
  },
  {
@@ -27162,7 +27162,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00025350000000000004
  },
  {
@@ -27179,7 +27179,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00062625
  },
  {
@@ -27196,7 +27196,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00063675
  },
  {
@@ -27213,7 +27213,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00085425
  },
  {
@@ -27230,7 +27230,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00155025
  },
  {
@@ -27247,7 +27247,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0006225
  },
  {
@@ -27264,7 +27264,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0005985
  },
  {
@@ -27281,7 +27281,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.00065325
  },
  {
@@ -27298,7 +27298,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0007635
  },
  {
@@ -27315,7 +27315,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0006847499999999999
  },
  {
@@ -27332,7 +27332,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.000243
  },
  {
@@ -27349,7 +27349,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.000252
  },
  {
@@ -27366,7 +27366,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00069825
  },
  {
@@ -27383,7 +27383,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00069975
  },
  {
@@ -27400,7 +27400,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.00025125
  },
  {
@@ -27417,7 +27417,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00067425
  },
  {
@@ -27434,7 +27434,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00077025
  },
  {
@@ -27451,7 +27451,7 @@
    },
    "provider": "Gemini"
   },
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0005265000000000001
  },
  {

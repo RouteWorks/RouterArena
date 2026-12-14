@@ -29712,7 +29712,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0002505
   },
   {
@@ -29731,7 +29731,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0006795000000000001
   },
   {
@@ -29750,7 +29750,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000537
   },
   {
@@ -29769,7 +29769,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0006262500000000001
   },
   {
@@ -29788,7 +29788,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0008707500000000001
   },
   {
@@ -29807,7 +29807,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00038025000000000005
   },
   {
@@ -29826,7 +29826,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.00090375
   },
   {
@@ -29845,7 +29845,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00115125
   },
   {
@@ -29864,7 +29864,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000252
   },
   {
@@ -29883,7 +29883,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00026775
   },
   {
@@ -29902,7 +29902,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0006735
   },
   {
@@ -29921,7 +29921,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0002715
   },
   {
@@ -29940,7 +29940,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00048975
   },
   {
@@ -29959,7 +29959,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00025875
   },
   {
@@ -29978,7 +29978,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.001377
   },
   {
@@ -29997,7 +29997,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.000669
   },
   {
@@ -30016,7 +30016,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0015307499999999998
   },
   {
@@ -30035,7 +30035,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00048675
   },
   {
@@ -30054,7 +30054,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0006645
   },
   {
@@ -30073,7 +30073,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0005939999999999999
   },
   {
@@ -30092,7 +30092,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00052875
   },
   {
@@ -30111,7 +30111,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.00026325000000000003
   },
   {
@@ -30130,7 +30130,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0006165
   },
   {
@@ -30149,7 +30149,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.001173
   },
   {
@@ -30168,7 +30168,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00046875000000000004
   },
   {
@@ -30187,7 +30187,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.0006802500000000001
   },
   {
@@ -30206,7 +30206,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.0007042499999999999
   },
   {
@@ -30225,7 +30225,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.0007784999999999999
   },
   {
@@ -30244,7 +30244,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000366
   },
   {
@@ -30263,7 +30263,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00068925
   },
   {
@@ -30282,7 +30282,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00093075
   },
   {
@@ -30301,7 +30301,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.0013567499999999999
   },
   {
@@ -30320,7 +30320,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00030000000000000003
   },
   {
@@ -30339,7 +30339,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00023100000000000003
   },
   {
@@ -30358,7 +30358,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0006615
   },
   {
@@ -30377,7 +30377,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0007754999999999999
   },
   {
@@ -30396,7 +30396,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00032475
   },
   {
@@ -30415,7 +30415,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0007934999999999999
   },
   {
@@ -30434,7 +30434,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0001662
   },
   {
@@ -30453,7 +30453,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00056925
   },
   {
@@ -30472,7 +30472,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0007215
   },
   {
@@ -30491,7 +30491,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "cost": 0.00052125
   },
   {
@@ -30510,7 +30510,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000324
   },
   {
@@ -30529,7 +30529,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000744
   },
   {
@@ -30548,7 +30548,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000561
   },
   {
@@ -30567,7 +30567,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.000615
   },
   {
@@ -30586,7 +30586,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00070875
   },
   {
@@ -30605,7 +30605,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0006165000000000001
   },
   {
@@ -30624,7 +30624,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0018254999999999999
   },
   {
@@ -30643,7 +30643,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00022724999999999997
   },
   {
@@ -30662,7 +30662,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.0006007499999999999
   },
   {
@@ -30681,7 +30681,7 @@
       "provider": "alprouter",
       "error": null
     },
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "cost": 0.00070575
   },
   {

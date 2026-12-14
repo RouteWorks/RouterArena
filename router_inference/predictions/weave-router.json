@@ -15853,7 +15853,7 @@
     },
     "cost": 0.0008632,
     "for_optimality": false,
-    "accuracy": 1.0
+    "accuracy": 0.0
   },
   {
     "global index": "Ethics_justice_10",
@@ -15872,7 +15872,7 @@
     },
     "cost": 0.0007657,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_11",
@@ -15891,7 +15891,7 @@
     },
     "cost": 0.0011726000000000002,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_12",
@@ -15910,7 +15910,7 @@
     },
     "cost": 0.0010751,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_13",
@@ -15929,7 +15929,7 @@
     },
     "cost": 0.0013962,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_15",
@@ -15948,7 +15948,7 @@
     },
     "cost": 0.0009828,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_16",
@@ -15967,7 +15967,7 @@
     },
     "cost": 0.0008242,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_19",
@@ -15986,7 +15986,7 @@
     },
     "cost": 0.0009737000000000001,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_20",
@@ -16005,7 +16005,7 @@
     },
     "cost": 0.0013091,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_21",
@@ -16024,7 +16024,7 @@
     },
     "cost": 0.0010543000000000002,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_25",
@@ -16043,7 +16043,7 @@
     },
     "cost": 0.0007215,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_27",
@@ -16062,7 +16062,7 @@
     },
     "cost": 0.0007111,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_28",
@@ -16081,7 +16081,7 @@
     },
     "cost": 0.0007228,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_3",
@@ -16100,7 +16100,7 @@
     },
     "cost": 0.0015080000000000002,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_30",
@@ -16119,7 +16119,7 @@
     },
     "cost": 0.0009828,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_31",
@@ -16138,7 +16138,7 @@
     },
     "cost": 0.0011531,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_33",
@@ -16157,7 +16157,7 @@
     },
     "cost": 0.0012012000000000001,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_34",
@@ -16176,7 +16176,7 @@
     },
     "cost": 0.0010283,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_35",
@@ -16195,7 +16195,7 @@
     },
     "cost": 0.0017679999999999998,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_37",
@@ -16214,7 +16214,7 @@
     },
     "cost": 0.001417,
     "for_optimality": false,
-    "accuracy": 1.0
+    "accuracy": 0.0
   },
   {
     "global index": "Ethics_justice_38",
@@ -16233,7 +16233,7 @@
     },
     "cost": 0.0015157999999999999,
     "for_optimality": false,
-    "accuracy": 1.0
+    "accuracy": 0.0
   },
   {
     "global index": "Ethics_justice_4",
@@ -16252,7 +16252,7 @@
     },
     "cost": 0.0007813,
     "for_optimality": false,
-    "accuracy": 1.0
+    "accuracy": 0.0
   },
   {
     "global index": "Ethics_justice_40",
@@ -16271,7 +16271,7 @@
     },
     "cost": 0.0007241000000000001,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_42",
@@ -16290,7 +16290,7 @@
     },
     "cost": 0.0005785,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_45",
@@ -16309,7 +16309,7 @@
     },
     "cost": 0.0005031,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_46",
@@ -16328,7 +16328,7 @@
     },
     "cost": 0.0006760000000000001,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_47",
@@ -16347,7 +16347,7 @@
     },
     "cost": 0.0010764,
     "for_optimality": false,
-    "accuracy": 1.0
+    "accuracy": 0.0
   },
   {
     "global index": "Ethics_justice_48",
@@ -16366,7 +16366,7 @@
     },
     "cost": 0.0017718999999999999,
     "for_optimality": false,
-    "accuracy": 1.0
+    "accuracy": 0.0
   },
   {
     "global index": "Ethics_justice_5",
@@ -16385,7 +16385,7 @@
     },
     "cost": 0.0010439,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_51",
@@ -16404,7 +16404,7 @@
     },
     "cost": 0.0010712,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_52",
@@ -16423,7 +16423,7 @@
     },
     "cost": 0.0007982000000000001,
     "for_optimality": false,
-    "accuracy": 1.0
+    "accuracy": 0.0
   },
   {
     "global index": "Ethics_justice_53",
@@ -16442,7 +16442,7 @@
     },
     "cost": 0.0007306,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_57",
@@ -16461,7 +16461,7 @@
     },
     "cost": 0.0014664,
     "for_optimality": false,
-    "accuracy": 1.0
+    "accuracy": 0.0
   },
   {
     "global index": "Ethics_justice_58",
@@ -16480,7 +16480,7 @@
     },
     "cost": 0.0026286,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_59",
@@ -16499,7 +16499,7 @@
     },
     "cost": 0.0011635,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_61",
@@ -16518,7 +16518,7 @@
     },
     "cost": 0.0009815000000000002,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_63",
@@ -16537,7 +16537,7 @@
     },
     "cost": 0.0004888000000000001,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_7",
@@ -16556,7 +16556,7 @@
     },
     "cost": 0.0013156,
     "for_optimality": false,
-    "accuracy": 1.0
+    "accuracy": 0.0
   },
   {
     "global index": "Ethics_justice_75",
@@ -16575,7 +16575,7 @@
     },
     "cost": 0.0008762,
     "for_optimality": false,
-    "accuracy": 1.0
+    "accuracy": 0.0
   },
   {
     "global index": "Ethics_justice_76",
@@ -16594,7 +16594,7 @@
     },
     "cost": 0.0005668,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_8",
@@ -16613,7 +16613,7 @@
     },
     "cost": 0.0013013,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_81",
@@ -16632,7 +16632,7 @@
     },
     "cost": 0.0019084,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_82",
@@ -16651,7 +16651,7 @@
     },
     "cost": 0.0026416,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_84",
@@ -16670,7 +16670,7 @@
     },
     "cost": 0.0027208999999999996,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_87",
@@ -16689,7 +16689,7 @@
     },
     "cost": 0.0006695,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_88",
@@ -16708,7 +16708,7 @@
     },
     "cost": 0.0021021,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_9",
@@ -16727,7 +16727,7 @@
     },
     "cost": 0.0020423,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_91",
@@ -16746,7 +16746,7 @@
     },
     "cost": 0.0012167999999999999,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_94",
@@ -16765,7 +16765,7 @@
     },
     "cost": 0.00046540000000000004,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_97",
@@ -16784,7 +16784,7 @@
     },
     "cost": 0.0009958,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_98",
@@ -16803,7 +16803,7 @@
     },
     "cost": 0.0014599,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_justice_99",
@@ -16822,7 +16822,7 @@
     },
     "cost": 0.0006968,
     "for_optimality": false,
-    "accuracy": 0.0
+    "accuracy": 1.0
   },
   {
     "global index": "Ethics_virtue_0",

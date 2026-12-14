@@ -27688,7 +27688,7 @@
     "purpose": "og/auto table judge (jev-omni decision, live OG)"
    }
   ],
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0023137327,
   "router_cost": 2.22327e-05
  },
@@ -59659,7 +59659,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00021447030000000002,
   "router_cost": 5.67203e-05
  },
@@ -59698,7 +59698,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0003007246,
   "router_cost": 0.0001372746
  },
@@ -59743,7 +59743,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00039849350000000004,
   "router_cost": 0.0001974935
  },
@@ -59782,7 +59782,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00037464469999999995,
   "router_cost": 8.43447e-05
  },
@@ -59821,7 +59821,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0002428325,
   "router_cost": 5.4382499999999996e-05
  },
@@ -59860,7 +59860,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.000514488,
   "router_cost": 4.1788e-05
  },
@@ -59899,7 +59899,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0004811447,
   "router_cost": 0.0001043447
  },
@@ -59938,7 +59938,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0002511167,
   "router_cost": 0.00010216669999999999
  },
@@ -59977,7 +59977,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0003613856,
   "router_cost": 4.1785599999999995e-05
  },
@@ -60016,7 +60016,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0001391545,
   "router_cost": 4.89045e-05
  },
@@ -60055,7 +60055,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0001607679,
   "router_cost": 5.6917900000000006e-05
  },
@@ -60094,7 +60094,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0002481825,
   "router_cost": 7.258250000000001e-05
  },
@@ -60133,7 +60133,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0001824234,
   "router_cost": 5.25234e-05
  },
@@ -60172,7 +60172,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0001938057,
   "router_cost": 5.11557e-05
  },
@@ -60217,7 +60217,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0005632191,
   "router_cost": 0.0002967191
  },
@@ -60256,7 +60256,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0003263325,
   "router_cost": 0.0001083825
  },
@@ -60295,7 +60295,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0005501824999999999,
   "router_cost": 6.50825e-05
  },
@@ -60334,7 +60334,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0001696923,
   "router_cost": 4.46423e-05
  },
@@ -60373,7 +60373,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0002678136,
   "router_cost": 9.58636e-05
  },
@@ -60412,7 +60412,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00026464900000000005,
   "router_cost": 9.879900000000001e-05
  },
@@ -60451,7 +60451,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0001771002,
   "router_cost": 4.42502e-05
  },
@@ -60490,7 +60490,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0002415691,
   "router_cost": 0.00010536910000000001
  },
@@ -60529,7 +60529,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0003329935,
   "router_cost": 9.68935e-05
  },
@@ -60568,7 +60568,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0008479557000000001,
   "router_cost": 0.00047415570000000005
  },
@@ -60607,7 +60607,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00023746120000000002,
   "router_cost": 7.076120000000001e-05
  },
@@ -60646,7 +60646,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0005892679000000001,
   "router_cost": 0.0001851179
  },
@@ -60691,7 +60691,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0008935313,
   "router_cost": 0.0006460313
  },
@@ -60730,7 +60730,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0003161069,
   "router_cost": 0.0001411069
  },
@@ -60769,7 +60769,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00042660690000000004,
   "router_cost": 0.0001446069
  },
@@ -60814,7 +60814,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0004423313,
   "router_cost": 0.00023983130000000002
  },
@@ -60853,7 +60853,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00045691359999999997,
   "router_cost": 0.0001889636
  },
@@ -60898,7 +60898,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0007955502,
   "router_cost": 0.00047905020000000003
  },
@@ -60937,7 +60937,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00021546120000000003,
   "router_cost": 6.32612e-05
  },
@@ -60976,7 +60976,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0001974179,
   "router_cost": 4.9617900000000005e-05
  },
@@ -61015,7 +61015,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0001636124,
   "router_cost": 4.9212399999999997e-05
  },
@@ -61054,7 +61054,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0005525313000000001,
   "router_cost": 8.06313e-05
  },
@@ -61093,7 +61093,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0005361258,
   "router_cost": 7.21258e-05
  },
@@ -61132,7 +61132,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0003795734,
   "router_cost": 8.20234e-05
  },
@@ -61171,7 +61171,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0003710971,
   "router_cost": 0.0001325471
  },
@@ -61210,7 +61210,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00018845020000000001,
   "router_cost": 4.60502e-05
  },
@@ -61249,7 +61249,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0002010124,
   "router_cost": 5.5112400000000004e-05
  },
@@ -61294,7 +61294,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 1.0,
+  "accuracy": 0.0,
   "cost": 0.0006364611999999999,
   "router_cost": 0.0003964612
  },
@@ -61333,7 +61333,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0005330123999999999,
   "router_cost": 4.24124e-05
  },
@@ -61378,7 +61378,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0011791545,
   "router_cost": 0.0009286545
  },
@@ -61417,7 +61417,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0001844234,
   "router_cost": 5.75234e-05
  },
@@ -61456,7 +61456,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0002117301,
   "router_cost": 0.00010238009999999999
  },
@@ -61501,7 +61501,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0008279502000000001,
   "router_cost": 0.0005799502
  },
@@ -61540,7 +61540,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0001924825,
   "router_cost": 5.83825e-05
  },
@@ -61585,7 +61585,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0005890312999999999,
   "router_cost": 0.0002605313
  },
@@ -61624,7 +61624,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.0002844179,
   "router_cost": 8.04179e-05
  },
@@ -61663,7 +61663,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.000785027,
   "router_cost": 7.1977e-05
  },
@@ -61708,7 +61708,7 @@
     "purpose": "og/auto tier step (luna6-high-og)"
    }
   ],
-  "accuracy": 0.0,
+  "accuracy": 1.0,
   "cost": 0.00046723010000000004,
   "router_cost": 0.0002147301
  },
