@@ -69,7 +69,7 @@ For more details, please see our [website](https://routeworks.github.io/leaderbo
 | 27 | [R2-Router](https://arxiv.org/abs/2602.02823/) | 🎓&nbsp;UCF | 73.71 | 73.95 | $0.10 | — | — | — | — | 92.86 |
 | 28 | [OrcaRouter‑Adaptive](https://www.orcarouter.ai/)&nbsp;[[Code]](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite)&nbsp;[[Paper]](https://arxiv.org/abs/2605.30736)&nbsp;[[X]](https://x.com/orcarouter) | 🎓&nbsp;[Continuum&nbsp;AI](https://www.continuum01.ai/) | 72.86 | 76.09 | $0.83 | — | — | — | — | 22.62 |
 | 29 | [Krusch Cascade Router](https://github.com/kruschdev/krusch-cascade-router) | 👤&nbsp;[@kruschdev](https://github.com/kruschdev) | 72.81 | 74.83 | $0.43 | — | — | — | — | 91.43 |
-| 30 | [Nadir Router](https://github.com/NadirRouter/NadirClaw)&nbsp;★ | 🎓&nbsp;NadirRouter | 71.93 | 74.60 | $0.68 | 100.00 | 100.00 | 100.00 | — | 25.48 |
+| 30 | [Nadir Router](https://github.com/NadirRouter/NadirClaw)&nbsp;★ | 🎓&nbsp;NadirRouter | 71.93 | 74.60 | $0.68 | — | — | — | — | 25.48 |
 | 31 | [Hybrid Router]() | 👤&nbsp;[@mikemao27](https://github.com/mikemao27) | 71.30 | 71.79 | $0.16 | 14.66 | 54.93 | 92.83 | — | 96.67 |
 | 32 | [f-router]() | 👤&nbsp;[@ehanmire](https://github.com/ehanmire) | 71.29 | 72.00 | $0.19 | — | — | — | — | 87.14 |
 | 33 | [Weave Router](https://workweave.ai) | 🎓&nbsp;Weave | 70.85 | 76.60 | $2.61 | — | — | — | — | 100.00 |
