@@ -396,6 +396,16 @@ routers:
       affiliation: "@Harunercul"
       github_url: "https://github.com/Harunercul/argrouter"
       type: "open-source"
+
+  - readme_name: "SapientAI Auto Router v2"
+    website_name: "SapientAI Auto Router v2"
+    prediction: "PSAI-Auto-Router-v2"
+    category_key: "psai-auto-router-v2"
+    flip_key: "psai-auto-router-v2"
+    website:
+      affiliation: "Publicis Sapient"
+      github_url: "https://github.com/lalitkumarps"
+      type: "closed-source"
   # --- Externally-evaluated baselines (headline from README; derived data on
   #     the website is preserved as-is) ---
   - readme_name: "MIRT-BERT"

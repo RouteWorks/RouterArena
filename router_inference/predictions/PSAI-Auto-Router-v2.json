@@ -19623,7 +19623,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013514999999999998,
+    "cost": 0.0006757499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -22792,7 +22792,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018495,
+    "cost": 0.00092475,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -30556,7 +30556,7 @@
       "error": null
     },
     "cost": 0.0002795,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30575,7 +30575,7 @@
       "error": null
     },
     "cost": 0.000222,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30594,7 +30594,7 @@
       "error": null
     },
     "cost": 0.00018899999999999999,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30613,7 +30613,7 @@
       "error": null
     },
     "cost": 0.0001785,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30632,7 +30632,7 @@
       "error": null
     },
     "cost": 0.00019700000000000002,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30651,7 +30651,7 @@
       "error": null
     },
     "cost": 0.00024900000000000004,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30670,7 +30670,7 @@
       "error": null
     },
     "cost": 0.00034350000000000006,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30689,7 +30689,7 @@
       "error": null
     },
     "cost": 0.0002105,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30708,7 +30708,7 @@
       "error": null
     },
     "cost": 0.000286,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30727,7 +30727,7 @@
       "error": null
     },
     "cost": 0.0001875,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30746,7 +30746,7 @@
       "error": null
     },
     "cost": 0.0003045,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30765,7 +30765,7 @@
       "error": null
     },
     "cost": 0.0001885,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30784,7 +30784,7 @@
       "error": null
     },
     "cost": 0.000227,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30803,7 +30803,7 @@
       "error": null
     },
     "cost": 0.0002545,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30822,7 +30822,7 @@
       "error": null
     },
     "cost": 0.0002035,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30841,7 +30841,7 @@
       "error": null
     },
     "cost": 0.0002185,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30860,7 +30860,7 @@
       "error": null
     },
     "cost": 0.000308,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30879,7 +30879,7 @@
       "error": null
     },
     "cost": 0.0002455,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30898,7 +30898,7 @@
       "error": null
     },
     "cost": 0.000317,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30917,7 +30917,7 @@
       "error": null
     },
     "cost": 0.000181,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30936,7 +30936,7 @@
       "error": null
     },
     "cost": 0.000248,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30955,7 +30955,7 @@
       "error": null
     },
     "cost": 0.0002275,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -30975,7 +30975,7 @@
       "model_used": "gemini-3-flash-preview"
     },
     "cost": 0.0002675,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -30994,7 +30994,7 @@
       "error": null
     },
     "cost": 0.000221,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -31013,7 +31013,7 @@
       "error": null
     },
     "cost": 0.00021,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31032,7 +31032,7 @@
       "error": null
     },
     "cost": 0.000292,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -31051,7 +31051,7 @@
       "error": null
     },
     "cost": 0.0002535,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -31070,7 +31070,7 @@
       "error": null
     },
     "cost": 0.00026149999999999996,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -31089,7 +31089,7 @@
       "error": null
     },
     "cost": 0.00022250000000000001,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31108,7 +31108,7 @@
       "error": null
     },
     "cost": 0.0002475,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31127,7 +31127,7 @@
       "error": null
     },
     "cost": 0.000263,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31146,7 +31146,7 @@
       "error": null
     },
     "cost": 0.0002805,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31165,7 +31165,7 @@
       "error": null
     },
     "cost": 0.00025499999999999996,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31184,7 +31184,7 @@
       "error": null
     },
     "cost": 0.0002385,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31203,7 +31203,7 @@
       "error": null
     },
     "cost": 0.0002645,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31222,7 +31222,7 @@
       "error": null
     },
     "cost": 0.0002565,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31241,7 +31241,7 @@
       "error": null
     },
     "cost": 0.00023150000000000002,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31260,7 +31260,7 @@
       "error": null
     },
     "cost": 0.000236,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31279,7 +31279,7 @@
       "error": null
     },
     "cost": 0.00027350000000000003,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31298,7 +31298,7 @@
       "error": null
     },
     "cost": 0.0002775,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31317,7 +31317,7 @@
       "error": null
     },
     "cost": 0.0002795,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31336,7 +31336,7 @@
       "error": null
     },
     "cost": 0.000321,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -31355,7 +31355,7 @@
       "error": null
     },
     "cost": 0.0002405,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31374,7 +31374,7 @@
       "error": null
     },
     "cost": 0.00023249999999999999,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31393,7 +31393,7 @@
       "error": null
     },
     "cost": 0.00026599999999999996,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31412,7 +31412,7 @@
       "error": null
     },
     "cost": 0.000252,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31431,7 +31431,7 @@
       "error": null
     },
     "cost": 0.000287,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31450,7 +31450,7 @@
       "error": null
     },
     "cost": 0.0002755,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31469,7 +31469,7 @@
       "error": null
     },
     "cost": 0.0003585,
-    "accuracy": 1.0,
+    "accuracy": 0.0,
     "for_optimality": false
   },
   {
@@ -31488,7 +31488,7 @@
       "error": null
     },
     "cost": 0.00024149999999999996,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31507,7 +31507,7 @@
       "error": null
     },
     "cost": 0.0002265,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -31526,7 +31526,7 @@
       "error": null
     },
     "cost": 0.0002705,
-    "accuracy": 0.0,
+    "accuracy": 1.0,
     "for_optimality": false
   },
   {
@@ -40134,7 +40134,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015735000000000002,
+    "cost": 0.0007867500000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40174,7 +40174,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0019905,
+    "cost": 0.00099525,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40194,7 +40194,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.008166000000000001,
+    "cost": 0.004083000000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40234,7 +40234,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0061995,
+    "cost": 0.00309975,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40294,7 +40294,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011145,
+    "cost": 0.00055725,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -40314,7 +40314,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001089,
+    "cost": 0.0005445,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40354,7 +40354,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00219,
+    "cost": 0.001095,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40374,7 +40374,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006869999999999999,
+    "cost": 0.00034349999999999995,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -40474,7 +40474,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0036345,
+    "cost": 0.00181725,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40554,7 +40554,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001614,
+    "cost": 0.000807,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -40694,7 +40694,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001755,
+    "cost": 0.0008775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -40814,7 +40814,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001884,
+    "cost": 0.000942,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40854,7 +40854,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007095000000000001,
+    "cost": 0.00035475000000000003,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -40914,7 +40914,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000612,
+    "cost": 0.000306,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40934,7 +40934,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001422,
+    "cost": 0.000711,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40954,7 +40954,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001569,
+    "cost": 0.0007845,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40974,7 +40974,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007245,
+    "cost": 0.00036225,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -40994,7 +40994,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018375,
+    "cost": 0.00091875,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -41014,7 +41014,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011370000000000002,
+    "cost": 0.0005685000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -43208,7 +43208,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018974999999999999,
+    "cost": 0.0009487499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -52316,7 +52316,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001524,
+    "cost": 0.000762,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52336,7 +52336,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001404,
+    "cost": 0.000702,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -52356,7 +52356,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001947,
+    "cost": 0.0009735,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -52396,7 +52396,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012150000000000002,
+    "cost": 0.0006075000000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52416,7 +52416,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015509999999999999,
+    "cost": 0.0007754999999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52456,7 +52456,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00258,
+    "cost": 0.00129,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -52476,7 +52476,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0022005,
+    "cost": 0.00110025,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -52516,7 +52516,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0017790000000000002,
+    "cost": 0.0008895000000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52536,7 +52536,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001893,
+    "cost": 0.0009465,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52576,7 +52576,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012540000000000001,
+    "cost": 0.0006270000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -52596,7 +52596,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0030930000000000003,
+    "cost": 0.0015465000000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52636,7 +52636,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001281,
+    "cost": 0.0006405,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52656,7 +52656,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001122,
+    "cost": 0.000561,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -52696,7 +52696,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0049395,
+    "cost": 0.00246975,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52716,7 +52716,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000585,
+    "cost": 0.0002925,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52736,7 +52736,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000996,
+    "cost": 0.000498,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52756,7 +52756,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0033675000000000003,
+    "cost": 0.0016837500000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52776,7 +52776,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015450000000000001,
+    "cost": 0.0007725000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -52816,7 +52816,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001227,
+    "cost": 0.0006135,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -52856,7 +52856,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0042435,
+    "cost": 0.00212175,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52876,7 +52876,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00117,
+    "cost": 0.000585,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52976,7 +52976,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011325,
+    "cost": 0.00056625,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -52996,7 +52996,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000624,
+    "cost": 0.000312,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -53036,7 +53036,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009915,
+    "cost": 0.00049575,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -53076,7 +53076,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014594999999999999,
+    "cost": 0.0007297499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -53116,7 +53116,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014190000000000001,
+    "cost": 0.0007095000000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -53136,7 +53136,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001398,
+    "cost": 0.000699,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -53156,7 +53156,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012599999999999998,
+    "cost": 0.0006299999999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -53176,7 +53176,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0008700000000000001,
+    "cost": 0.00043500000000000006,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -53196,7 +53196,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0017895,
+    "cost": 0.00089475,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -53216,7 +53216,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002016,
+    "cost": 0.001008,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -53236,7 +53236,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.003669,
+    "cost": 0.0018345,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -53256,7 +53256,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0017339999999999999,
+    "cost": 0.0008669999999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -53296,7 +53296,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001719,
+    "cost": 0.0008595,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -53316,7 +53316,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011865,
+    "cost": 0.00059325,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -53336,7 +53336,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010665,
+    "cost": 0.00053325,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -53356,7 +53356,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0029249999999999996,
+    "cost": 0.0014624999999999998,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -53376,7 +53376,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001335,
+    "cost": 0.0006675,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -93987,7 +93987,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014715,
+    "cost": 0.00073575,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -94067,7 +94067,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001083,
+    "cost": 0.0005415,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -94107,7 +94107,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0035025,
+    "cost": 0.00175125,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -94147,7 +94147,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0008475,
+    "cost": 0.00042375,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -94307,7 +94307,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0020175,
+    "cost": 0.00100875,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -94447,7 +94447,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011355,
+    "cost": 0.00056775,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -94566,7 +94566,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001239,
+    "cost": 0.0006195,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -94726,7 +94726,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001191,
+    "cost": 0.0005955,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -94766,7 +94766,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0005715,
+    "cost": 0.00028575,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -94846,7 +94846,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010455,
+    "cost": 0.00052275,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -95086,7 +95086,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0027375,
+    "cost": 0.00136875,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -95506,7 +95506,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018390000000000001,
+    "cost": 0.0009195000000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -124957,7 +124957,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.004836,
+    "cost": 0.002418,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -124977,7 +124977,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002127,
+    "cost": 0.0010635,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -124997,7 +124997,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002112,
+    "cost": 0.001056,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -125017,7 +125017,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0028455,
+    "cost": 0.00142275,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125037,7 +125037,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0029325,
+    "cost": 0.00146625,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -125057,7 +125057,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0035625000000000006,
+    "cost": 0.0017812500000000003,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125077,7 +125077,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0025545,
+    "cost": 0.00127725,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125097,7 +125097,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0027825,
+    "cost": 0.00139125,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125117,7 +125117,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002304,
+    "cost": 0.001152,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125137,7 +125137,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0029310000000000004,
+    "cost": 0.0014655000000000002,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125157,7 +125157,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.005712,
+    "cost": 0.002856,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125197,7 +125197,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0034065,
+    "cost": 0.00170325,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125236,7 +125236,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0033734999999999998,
+    "cost": 0.0016867499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125256,7 +125256,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001374,
+    "cost": 0.000687,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -125276,7 +125276,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002811,
+    "cost": 0.0014055,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125296,7 +125296,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0022770000000000004,
+    "cost": 0.0011385000000000002,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -125316,7 +125316,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0024419999999999997,
+    "cost": 0.0012209999999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125336,7 +125336,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.005893499999999999,
+    "cost": 0.0029467499999999997,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125356,7 +125356,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0045315,
+    "cost": 0.00226575,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125376,7 +125376,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002868,
+    "cost": 0.001434,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125396,7 +125396,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001944,
+    "cost": 0.000972,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125435,7 +125435,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0026685,
+    "cost": 0.00133425,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125455,7 +125455,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018195,
+    "cost": 0.00090975,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -125475,7 +125475,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.004149,
+    "cost": 0.0020745,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -125495,7 +125495,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0024660000000000003,
+    "cost": 0.0012330000000000002,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125515,7 +125515,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0052245,
+    "cost": 0.00261225,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -125535,7 +125535,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0023355,
+    "cost": 0.00116775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125555,7 +125555,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0038910000000000004,
+    "cost": 0.0019455000000000002,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125575,7 +125575,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001299,
+    "cost": 0.0006495,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -125595,7 +125595,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0039885,
+    "cost": 0.00199425,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125615,7 +125615,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0035505,
+    "cost": 0.00177525,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125635,7 +125635,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.003171,
+    "cost": 0.0015855,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125655,7 +125655,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018030000000000001,
+    "cost": 0.0009015000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125675,7 +125675,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0049455,
+    "cost": 0.00247275,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -125695,7 +125695,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.013737000000000001,
+    "cost": 0.0068685000000000005,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -125715,7 +125715,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.004609499999999999,
+    "cost": 0.0023047499999999995,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -125735,7 +125735,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00264,
+    "cost": 0.00132,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -131209,7 +131209,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0016275,
+    "cost": 0.00081375,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -134145,7 +134145,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0020865000000000002,
+    "cost": 0.0010432500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -134165,7 +134165,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0024209999999999995,
+    "cost": 0.0012104999999999998,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -134224,7 +134224,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0021525,
+    "cost": 0.00107625,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -134821,7 +134821,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014475,
+    "cost": 0.00072375,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -134841,7 +134841,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0008565000000000001,
+    "cost": 0.00042825000000000003,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -134901,7 +134901,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0005895,
+    "cost": 0.00029475,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -135000,7 +135000,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001122,
+    "cost": 0.000561,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -135079,7 +135079,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007379999999999999,
+    "cost": 0.00036899999999999997,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -135158,7 +135158,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006435,
+    "cost": 0.00032175,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -135713,7 +135713,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0021075000000000004,
+    "cost": 0.0010537500000000002,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -135733,7 +135733,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.005436000000000001,
+    "cost": 0.0027180000000000004,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -135753,7 +135753,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00042599999999999995,
+    "cost": 0.00021299999999999997,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -135793,7 +135793,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015435,
+    "cost": 0.00077175,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -135813,7 +135813,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001638,
+    "cost": 0.000819,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -135833,7 +135833,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010605,
+    "cost": 0.00053025,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -135853,7 +135853,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015149999999999999,
+    "cost": 0.0007574999999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -135873,7 +135873,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0016395,
+    "cost": 0.00081975,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -135913,7 +135913,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012749999999999999,
+    "cost": 0.0006374999999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -135933,7 +135933,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001302,
+    "cost": 0.000651,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -135953,7 +135953,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0016005,
+    "cost": 0.00080025,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -135973,7 +135973,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0016965,
+    "cost": 0.00084825,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136013,7 +136013,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001224,
+    "cost": 0.000612,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136033,7 +136033,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001518,
+    "cost": 0.000759,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136053,7 +136053,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0017205,
+    "cost": 0.00086025,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136073,7 +136073,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.010709999999999999,
+    "cost": 0.0053549999999999995,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136093,7 +136093,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001083,
+    "cost": 0.0005415,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136113,7 +136113,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0040155,
+    "cost": 0.00200775,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136133,7 +136133,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000981,
+    "cost": 0.0004905,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136173,7 +136173,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007095,
+    "cost": 0.00035475,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136193,7 +136193,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011295,
+    "cost": 0.00056475,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136213,7 +136213,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0039345,
+    "cost": 0.00196725,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136233,7 +136233,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0049815,
+    "cost": 0.00249075,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136253,7 +136253,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001512,
+    "cost": 0.000756,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136273,7 +136273,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000627,
+    "cost": 0.0003135,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136293,7 +136293,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014115000000000002,
+    "cost": 0.0007057500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136313,7 +136313,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011415000000000002,
+    "cost": 0.0005707500000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136353,7 +136353,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0021674999999999997,
+    "cost": 0.0010837499999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136393,7 +136393,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001059,
+    "cost": 0.0005295,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136413,7 +136413,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012435,
+    "cost": 0.00062175,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136433,7 +136433,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009375000000000001,
+    "cost": 0.00046875000000000004,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136453,7 +136453,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0005729999999999999,
+    "cost": 0.00028649999999999997,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136473,7 +136473,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.013935,
+    "cost": 0.0069675,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136493,7 +136493,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013755,
+    "cost": 0.00068775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136513,7 +136513,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0023265,
+    "cost": 0.00116325,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136533,7 +136533,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000666,
+    "cost": 0.000333,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136553,7 +136553,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011400000000000002,
+    "cost": 0.0005700000000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136573,7 +136573,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011535,
+    "cost": 0.00057675,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136593,7 +136593,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00132,
+    "cost": 0.00066,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136613,7 +136613,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015645,
+    "cost": 0.00078225,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136673,7 +136673,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000921,
+    "cost": 0.0004605,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136693,7 +136693,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0043275,
+    "cost": 0.00216375,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136713,7 +136713,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012285,
+    "cost": 0.00061425,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136733,7 +136733,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001551,
+    "cost": 0.0007755,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136753,7 +136753,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0020505,
+    "cost": 0.00102525,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136773,7 +136773,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.006914999999999999,
+    "cost": 0.0034574999999999996,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136793,7 +136793,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001869,
+    "cost": 0.0009345,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136813,7 +136813,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0036825000000000004,
+    "cost": 0.0018412500000000002,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136833,7 +136833,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000732,
+    "cost": 0.000366,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136853,7 +136853,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012375,
+    "cost": 0.00061875,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136873,7 +136873,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0026925,
+    "cost": 0.00134625,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136893,7 +136893,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.015804000000000002,
+    "cost": 0.007902000000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136913,7 +136913,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0008685,
+    "cost": 0.00043425,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136933,7 +136933,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0057435,
+    "cost": 0.00287175,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -136953,7 +136953,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0037665,
+    "cost": 0.00188325,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -136993,7 +136993,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0088005,
+    "cost": 0.00440025,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -137013,7 +137013,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018495000000000002,
+    "cost": 0.0009247500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -137033,7 +137033,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000618,
+    "cost": 0.000309,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -137053,7 +137053,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001389,
+    "cost": 0.0006945,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -137073,7 +137073,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0050175,
+    "cost": 0.00250875,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -137093,7 +137093,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012584999999999999,
+    "cost": 0.0006292499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -137113,7 +137113,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001971,
+    "cost": 0.0009855,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -137133,7 +137133,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000552,
+    "cost": 0.000276,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -137153,7 +137153,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001455,
+    "cost": 0.0007275,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -137173,7 +137173,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00102,
+    "cost": 0.00051,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -137193,7 +137193,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0039645,
+    "cost": 0.00198225,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -146792,7 +146792,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0017534999999999999,
+    "cost": 0.0008767499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -146812,7 +146812,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001251,
+    "cost": 0.0006255,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -146832,7 +146832,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0017355,
+    "cost": 0.00086775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -146852,7 +146852,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006915,
+    "cost": 0.00034575,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -146872,7 +146872,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010919999999999999,
+    "cost": 0.0005459999999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -146892,7 +146892,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0005955,
+    "cost": 0.00029775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -146932,7 +146932,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011565,
+    "cost": 0.00057825,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -146952,7 +146952,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001536,
+    "cost": 0.000768,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -146972,7 +146972,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000705,
+    "cost": 0.0003525,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147012,7 +147012,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0021750000000000003,
+    "cost": 0.0010875000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147032,7 +147032,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0004935,
+    "cost": 0.00024675,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147072,7 +147072,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002019,
+    "cost": 0.0010095,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147092,7 +147092,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.009174,
+    "cost": 0.004587,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147112,7 +147112,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0016665,
+    "cost": 0.00083325,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147132,7 +147132,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012540000000000001,
+    "cost": 0.0006270000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147152,7 +147152,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.003153,
+    "cost": 0.0015765,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147172,7 +147172,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001176,
+    "cost": 0.000588,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147192,7 +147192,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0281655,
+    "cost": 0.01408275,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147212,7 +147212,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011025,
+    "cost": 0.00055125,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147232,7 +147232,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012525000000000001,
+    "cost": 0.0006262500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147252,7 +147252,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015674999999999999,
+    "cost": 0.0007837499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147272,7 +147272,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0045945,
+    "cost": 0.00229725,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147292,7 +147292,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009495,
+    "cost": 0.00047475,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147312,7 +147312,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.003726,
+    "cost": 0.001863,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147332,7 +147332,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0016875,
+    "cost": 0.00084375,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147352,7 +147352,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.003369,
+    "cost": 0.0016845,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147372,7 +147372,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001683,
+    "cost": 0.0008415,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147392,7 +147392,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015765000000000002,
+    "cost": 0.0007882500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147412,7 +147412,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00606,
+    "cost": 0.00303,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147432,7 +147432,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012165,
+    "cost": 0.00060825,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147452,7 +147452,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0044610000000000006,
+    "cost": 0.0022305000000000003,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147472,7 +147472,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011985,
+    "cost": 0.00059925,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147492,7 +147492,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006,
+    "cost": 0.0003,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147512,7 +147512,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012315,
+    "cost": 0.00061575,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147532,7 +147532,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000564,
+    "cost": 0.000282,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147552,7 +147552,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00156,
+    "cost": 0.00078,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147572,7 +147572,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012974999999999998,
+    "cost": 0.0006487499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147592,7 +147592,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0021765,
+    "cost": 0.00108825,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147612,7 +147612,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014700000000000002,
+    "cost": 0.0007350000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147632,7 +147632,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0005235,
+    "cost": 0.00026175,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147652,7 +147652,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015630000000000002,
+    "cost": 0.0007815000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147672,7 +147672,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013875,
+    "cost": 0.00069375,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147692,7 +147692,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001704,
+    "cost": 0.000852,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147712,7 +147712,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001263,
+    "cost": 0.0006315,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147732,7 +147732,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015975,
+    "cost": 0.00079875,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147752,7 +147752,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011235,
+    "cost": 0.00056175,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147772,7 +147772,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0017295,
+    "cost": 0.00086475,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147792,7 +147792,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002334,
+    "cost": 0.001167,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147812,7 +147812,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0016215,
+    "cost": 0.00081075,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147832,7 +147832,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010739999999999999,
+    "cost": 0.0005369999999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147852,7 +147852,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0294795,
+    "cost": 0.01473975,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -147872,7 +147872,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015090000000000001,
+    "cost": 0.0007545000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147892,7 +147892,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006134999999999999,
+    "cost": 0.00030674999999999995,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147912,7 +147912,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011235000000000001,
+    "cost": 0.0005617500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147932,7 +147932,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018135,
+    "cost": 0.00090675,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147952,7 +147952,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012645,
+    "cost": 0.00063225,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147972,7 +147972,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009330000000000001,
+    "cost": 0.00046650000000000006,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -147992,7 +147992,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012645,
+    "cost": 0.00063225,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148012,7 +148012,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006315,
+    "cost": 0.00031575,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148032,7 +148032,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009674999999999999,
+    "cost": 0.00048374999999999997,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148052,7 +148052,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.009105,
+    "cost": 0.0045525,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148092,7 +148092,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010455,
+    "cost": 0.00052275,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148112,7 +148112,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.008757000000000001,
+    "cost": 0.0043785000000000004,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148132,7 +148132,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001797,
+    "cost": 0.0008985,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148152,7 +148152,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001725,
+    "cost": 0.0008625,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148172,7 +148172,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006585,
+    "cost": 0.00032925,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148192,7 +148192,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012735,
+    "cost": 0.00063675,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148212,7 +148212,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.009238499999999998,
+    "cost": 0.004619249999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148232,7 +148232,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.003012,
+    "cost": 0.001506,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148252,7 +148252,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002202,
+    "cost": 0.001101,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148272,7 +148272,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.013005,
+    "cost": 0.0065025,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148292,7 +148292,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0016755,
+    "cost": 0.00083775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148312,7 +148312,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013679999999999999,
+    "cost": 0.0006839999999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148332,7 +148332,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012749999999999999,
+    "cost": 0.0006374999999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148352,7 +148352,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015480000000000001,
+    "cost": 0.0007740000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148372,7 +148372,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010904999999999999,
+    "cost": 0.0005452499999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148392,7 +148392,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001353,
+    "cost": 0.0006765,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148412,7 +148412,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011669999999999999,
+    "cost": 0.0005834999999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148432,7 +148432,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013785000000000002,
+    "cost": 0.0006892500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148452,7 +148452,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013214999999999998,
+    "cost": 0.0006607499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148472,7 +148472,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0008939999999999999,
+    "cost": 0.00044699999999999997,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148492,7 +148492,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0234705,
+    "cost": 0.01173525,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148512,7 +148512,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009674999999999999,
+    "cost": 0.00048374999999999997,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148552,7 +148552,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.005433,
+    "cost": 0.0027165,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148572,7 +148572,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009885,
+    "cost": 0.00049425,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148592,7 +148592,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001275,
+    "cost": 0.0006375,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148612,7 +148612,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0020459999999999996,
+    "cost": 0.0010229999999999998,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148652,7 +148652,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011205000000000002,
+    "cost": 0.0005602500000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148672,7 +148672,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007905,
+    "cost": 0.00039525,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148692,7 +148692,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002937,
+    "cost": 0.0014685,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148712,7 +148712,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000966,
+    "cost": 0.000483,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148732,7 +148732,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015915,
+    "cost": 0.00079575,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148752,7 +148752,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.004518,
+    "cost": 0.002259,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148772,7 +148772,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000996,
+    "cost": 0.000498,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148792,7 +148792,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010739999999999999,
+    "cost": 0.0005369999999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148812,7 +148812,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001857,
+    "cost": 0.0009285,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148832,7 +148832,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018255,
+    "cost": 0.00091275,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148852,7 +148852,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0129945,
+    "cost": 0.00649725,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148892,7 +148892,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0033659999999999996,
+    "cost": 0.0016829999999999998,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148912,7 +148912,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.005734499999999999,
+    "cost": 0.0028672499999999996,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148952,7 +148952,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011505,
+    "cost": 0.00057525,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -148972,7 +148972,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015375,
+    "cost": 0.00076875,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -148992,7 +148992,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0033044999999999997,
+    "cost": 0.0016522499999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149012,7 +149012,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007199999999999999,
+    "cost": 0.00035999999999999997,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149032,7 +149032,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006659999999999999,
+    "cost": 0.00033299999999999996,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149052,7 +149052,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000975,
+    "cost": 0.0004875,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149072,7 +149072,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018599999999999999,
+    "cost": 0.0009299999999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149092,7 +149092,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0043230000000000005,
+    "cost": 0.0021615000000000002,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149112,7 +149112,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000861,
+    "cost": 0.0004305,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149132,7 +149132,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011610000000000001,
+    "cost": 0.0005805000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149152,7 +149152,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000558,
+    "cost": 0.000279,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149172,7 +149172,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.004092,
+    "cost": 0.002046,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149212,7 +149212,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002628,
+    "cost": 0.001314,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149232,7 +149232,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007065,
+    "cost": 0.00035325,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149252,7 +149252,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0037335,
+    "cost": 0.00186675,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149272,7 +149272,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018254999999999999,
+    "cost": 0.0009127499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149292,7 +149292,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0004575,
+    "cost": 0.00022875,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149312,7 +149312,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0027465,
+    "cost": 0.00137325,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149332,7 +149332,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002142,
+    "cost": 0.001071,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149352,7 +149352,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0005805000000000001,
+    "cost": 0.00029025000000000003,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149372,7 +149372,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0070605,
+    "cost": 0.00353025,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149392,7 +149392,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002328,
+    "cost": 0.001164,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149412,7 +149412,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0016425,
+    "cost": 0.00082125,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149432,7 +149432,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001089,
+    "cost": 0.0005445,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149452,7 +149452,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007845,
+    "cost": 0.00039225,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149472,7 +149472,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0025845000000000004,
+    "cost": 0.0012922500000000002,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149492,7 +149492,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.005274,
+    "cost": 0.002637,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149512,7 +149512,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00333,
+    "cost": 0.001665,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149532,7 +149532,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.006675,
+    "cost": 0.0033375,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149552,7 +149552,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.022854000000000003,
+    "cost": 0.011427000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149572,7 +149572,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009195,
+    "cost": 0.00045975,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149592,7 +149592,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015465000000000001,
+    "cost": 0.0007732500000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149612,7 +149612,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000924,
+    "cost": 0.000462,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149632,7 +149632,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014625,
+    "cost": 0.00073125,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149652,7 +149652,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0016125000000000002,
+    "cost": 0.0008062500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149672,7 +149672,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006765,
+    "cost": 0.00033825,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149712,7 +149712,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011595,
+    "cost": 0.00057975,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149732,7 +149732,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001578,
+    "cost": 0.000789,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149772,7 +149772,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0028725,
+    "cost": 0.00143625,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149792,7 +149792,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001653,
+    "cost": 0.0008265,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149812,7 +149812,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0008865,
+    "cost": 0.00044325,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149832,7 +149832,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018165,
+    "cost": 0.00090825,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149852,7 +149852,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002253,
+    "cost": 0.0011265,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149872,7 +149872,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007665,
+    "cost": 0.00038325,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149892,7 +149892,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007095,
+    "cost": 0.00035475,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149912,7 +149912,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0030269999999999997,
+    "cost": 0.0015134999999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149932,7 +149932,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015585,
+    "cost": 0.00077925,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149952,7 +149952,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000642,
+    "cost": 0.000321,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -149972,7 +149972,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0016245,
+    "cost": 0.00081225,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -149992,7 +149992,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0008100000000000001,
+    "cost": 0.00040500000000000003,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150012,7 +150012,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0022575,
+    "cost": 0.00112875,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150032,7 +150032,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007350000000000001,
+    "cost": 0.00036750000000000004,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150052,7 +150052,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007275,
+    "cost": 0.00036375,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150072,7 +150072,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007305,
+    "cost": 0.00036525,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150092,7 +150092,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001173,
+    "cost": 0.0005865,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150112,7 +150112,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001245,
+    "cost": 0.0006225,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150132,7 +150132,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0026355,
+    "cost": 0.00131775,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150152,7 +150152,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009029999999999999,
+    "cost": 0.00045149999999999997,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150172,7 +150172,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001701,
+    "cost": 0.0008505,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150192,7 +150192,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000543,
+    "cost": 0.0002715,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150212,7 +150212,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001137,
+    "cost": 0.0005685,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150232,7 +150232,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011655,
+    "cost": 0.00058275,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150252,7 +150252,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014204999999999999,
+    "cost": 0.0007102499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150272,7 +150272,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001023,
+    "cost": 0.0005115,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150292,7 +150292,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001206,
+    "cost": 0.000603,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150312,7 +150312,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0017505,
+    "cost": 0.00087525,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150332,7 +150332,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0020895,
+    "cost": 0.00104475,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150352,7 +150352,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0047265,
+    "cost": 0.00236325,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150372,7 +150372,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010784999999999998,
+    "cost": 0.0005392499999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150412,7 +150412,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0025935,
+    "cost": 0.00129675,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150432,7 +150432,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00897,
+    "cost": 0.004485,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150452,7 +150452,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.003759,
+    "cost": 0.0018795,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150472,7 +150472,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0036899999999999997,
+    "cost": 0.0018449999999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150492,7 +150492,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.009618000000000002,
+    "cost": 0.004809000000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150512,7 +150512,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001068,
+    "cost": 0.000534,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150532,7 +150532,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0020715,
+    "cost": 0.00103575,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150552,7 +150552,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013499999999999999,
+    "cost": 0.0006749999999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150572,7 +150572,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0017805000000000002,
+    "cost": 0.0008902500000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150592,7 +150592,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001482,
+    "cost": 0.000741,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150612,7 +150612,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000867,
+    "cost": 0.0004335,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150632,7 +150632,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012525,
+    "cost": 0.00062625,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150652,7 +150652,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000645,
+    "cost": 0.0003225,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150672,7 +150672,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015270000000000001,
+    "cost": 0.0007635000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150692,7 +150692,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010125,
+    "cost": 0.00050625,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150712,7 +150712,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002334,
+    "cost": 0.001167,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150732,7 +150732,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015660000000000001,
+    "cost": 0.0007830000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150752,7 +150752,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000576,
+    "cost": 0.000288,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150772,7 +150772,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000696,
+    "cost": 0.000348,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150792,7 +150792,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001149,
+    "cost": 0.0005745,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150812,7 +150812,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001065,
+    "cost": 0.0005325,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150832,7 +150832,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013875,
+    "cost": 0.00069375,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150852,7 +150852,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.004482,
+    "cost": 0.002241,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150872,7 +150872,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0039345000000000005,
+    "cost": 0.0019672500000000002,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150892,7 +150892,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012735,
+    "cost": 0.00063675,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150912,7 +150912,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0005909999999999999,
+    "cost": 0.00029549999999999997,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150932,7 +150932,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014475,
+    "cost": 0.00072375,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150952,7 +150952,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0031155,
+    "cost": 0.00155775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -150972,7 +150972,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001689,
+    "cost": 0.0008445,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -150992,7 +150992,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013335,
+    "cost": 0.00066675,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -151012,7 +151012,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000681,
+    "cost": 0.0003405,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -151032,7 +151032,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.018777000000000002,
+    "cost": 0.009388500000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -151052,7 +151052,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0086085,
+    "cost": 0.00430425,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -151072,7 +151072,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001788,
+    "cost": 0.000894,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -151092,7 +151092,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001917,
+    "cost": 0.0009585,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -151112,7 +151112,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.003288,
+    "cost": 0.001644,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -151132,7 +151132,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0022004999999999998,
+    "cost": 0.0011002499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -151152,7 +151152,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015405,
+    "cost": 0.00077025,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -151172,7 +151172,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0036645,
+    "cost": 0.00183225,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -151192,7 +151192,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.010256999999999999,
+    "cost": 0.005128499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -161932,7 +161932,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00129,
+    "cost": 0.000645,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -161952,7 +161952,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001026,
+    "cost": 0.000513,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -161972,7 +161972,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001185,
+    "cost": 0.0005925,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162252,7 +162252,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009599999999999999,
+    "cost": 0.00047999999999999996,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162272,7 +162272,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0005729999999999999,
+    "cost": 0.00028649999999999997,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162292,7 +162292,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002232,
+    "cost": 0.001116,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -162312,7 +162312,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001191,
+    "cost": 0.0005955,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162352,7 +162352,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001266,
+    "cost": 0.000633,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162392,7 +162392,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000918,
+    "cost": 0.000459,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162432,7 +162432,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015015,
+    "cost": 0.00075075,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162492,7 +162492,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012705000000000001,
+    "cost": 0.0006352500000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -162532,7 +162532,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012675,
+    "cost": 0.00063375,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -162552,7 +162552,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006435,
+    "cost": 0.00032175,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162572,7 +162572,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010875,
+    "cost": 0.00054375,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162592,7 +162592,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006945,
+    "cost": 0.00034725,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162612,7 +162612,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011970000000000001,
+    "cost": 0.0005985000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162632,7 +162632,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010095,
+    "cost": 0.00050475,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162652,7 +162652,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001227,
+    "cost": 0.0006135,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -162692,7 +162692,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006495,
+    "cost": 0.00032475,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162732,7 +162732,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011625000000000001,
+    "cost": 0.0005812500000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -162792,7 +162792,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015555,
+    "cost": 0.00077775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162812,7 +162812,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000792,
+    "cost": 0.000396,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162872,7 +162872,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0005549999999999999,
+    "cost": 0.00027749999999999997,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -162912,7 +162912,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011669999999999999,
+    "cost": 0.0005834999999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162932,7 +162932,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0021780000000000002,
+    "cost": 0.0010890000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162952,7 +162952,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009270000000000001,
+    "cost": 0.00046350000000000004,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -162992,7 +162992,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007065,
+    "cost": 0.00035325,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163032,7 +163032,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0008385,
+    "cost": 0.00041925,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163072,7 +163072,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010904999999999999,
+    "cost": 0.0005452499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163112,7 +163112,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007245000000000001,
+    "cost": 0.00036225000000000005,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163132,7 +163132,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013245000000000002,
+    "cost": 0.0006622500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163192,7 +163192,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009465000000000001,
+    "cost": 0.00047325000000000004,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163212,7 +163212,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.003969,
+    "cost": 0.0019845,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163232,7 +163232,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.004392,
+    "cost": 0.002196,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163252,7 +163252,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0017685,
+    "cost": 0.00088425,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163292,7 +163292,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014444999999999998,
+    "cost": 0.0007222499999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163312,7 +163312,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001161,
+    "cost": 0.0005805,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163332,7 +163332,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0005415,
+    "cost": 0.00027075,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163372,7 +163372,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0021765,
+    "cost": 0.00108825,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163392,7 +163392,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010170000000000001,
+    "cost": 0.0005085000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163432,7 +163432,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018765,
+    "cost": 0.00093825,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163452,7 +163452,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001236,
+    "cost": 0.000618,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163472,7 +163472,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013215000000000002,
+    "cost": 0.0006607500000000001,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163492,7 +163492,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010455,
+    "cost": 0.00052275,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163512,7 +163512,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006959999999999999,
+    "cost": 0.00034799999999999995,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163532,7 +163532,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001707,
+    "cost": 0.0008535,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163552,7 +163552,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014850000000000002,
+    "cost": 0.0007425000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163572,7 +163572,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014474999999999998,
+    "cost": 0.0007237499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163592,7 +163592,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009330000000000001,
+    "cost": 0.00046650000000000006,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163612,7 +163612,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013754999999999998,
+    "cost": 0.0006877499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163632,7 +163632,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0080055,
+    "cost": 0.00400275,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163692,7 +163692,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007875,
+    "cost": 0.00039375,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163712,7 +163712,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0004545,
+    "cost": 0.00022725,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163732,7 +163732,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001062,
+    "cost": 0.000531,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163752,7 +163752,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001281,
+    "cost": 0.0006405,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163772,7 +163772,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0048075,
+    "cost": 0.00240375,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163832,7 +163832,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001203,
+    "cost": 0.0006015,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -163872,7 +163872,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001656,
+    "cost": 0.000828,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163892,7 +163892,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0060765,
+    "cost": 0.00303825,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163912,7 +163912,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013739999999999998,
+    "cost": 0.0006869999999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163972,7 +163972,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015375,
+    "cost": 0.00076875,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -163992,7 +163992,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0020085,
+    "cost": 0.00100425,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164012,7 +164012,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014175000000000001,
+    "cost": 0.0007087500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164032,7 +164032,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012194999999999999,
+    "cost": 0.0006097499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164052,7 +164052,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014939999999999999,
+    "cost": 0.0007469999999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164072,7 +164072,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00105,
+    "cost": 0.000525,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164092,7 +164092,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0009525,
+    "cost": 0.00047625,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164112,7 +164112,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013664999999999999,
+    "cost": 0.0006832499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164152,7 +164152,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013154999999999998,
+    "cost": 0.0006577499999999999,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164192,7 +164192,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0023190000000000003,
+    "cost": 0.0011595000000000002,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164212,7 +164212,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010125,
+    "cost": 0.00050625,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164232,7 +164232,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0019979999999999998,
+    "cost": 0.0009989999999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164252,7 +164252,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0005924999999999999,
+    "cost": 0.00029624999999999996,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164292,7 +164292,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001341,
+    "cost": 0.0006705,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164332,7 +164332,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000996,
+    "cost": 0.000498,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164352,7 +164352,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014085,
+    "cost": 0.00070425,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164372,7 +164372,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011085,
+    "cost": 0.00055425,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164392,7 +164392,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007499999999999999,
+    "cost": 0.00037499999999999995,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164452,7 +164452,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007335000000000001,
+    "cost": 0.00036675000000000005,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164472,7 +164472,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0039555,
+    "cost": 0.00197775,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164492,7 +164492,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0087555,
+    "cost": 0.00437775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164512,7 +164512,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001134,
+    "cost": 0.000567,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164552,7 +164552,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.002232,
+    "cost": 0.001116,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164572,7 +164572,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.004874999999999999,
+    "cost": 0.0024374999999999996,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164612,7 +164612,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0013844999999999999,
+    "cost": 0.0006922499999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164632,7 +164632,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.000669,
+    "cost": 0.0003345,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164652,7 +164652,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015045,
+    "cost": 0.00075225,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164672,7 +164672,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.00123,
+    "cost": 0.000615,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164692,7 +164692,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014489999999999998,
+    "cost": 0.0007244999999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164732,7 +164732,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012000000000000001,
+    "cost": 0.0006000000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164752,7 +164752,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011265,
+    "cost": 0.00056325,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164772,7 +164772,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011955,
+    "cost": 0.00059775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164792,7 +164792,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010875,
+    "cost": 0.00054375,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164812,7 +164812,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001539,
+    "cost": 0.0007695,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164832,7 +164832,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0021825000000000004,
+    "cost": 0.0010912500000000002,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164852,7 +164852,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001392,
+    "cost": 0.000696,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164872,7 +164872,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0031575,
+    "cost": 0.00157875,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164892,7 +164892,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0012405,
+    "cost": 0.00062025,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -164912,7 +164912,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015045,
+    "cost": 0.00075225,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164932,7 +164932,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0007800000000000001,
+    "cost": 0.00039000000000000005,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164952,7 +164952,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0018555,
+    "cost": 0.00092775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164972,7 +164972,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0017445000000000002,
+    "cost": 0.0008722500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -164992,7 +164992,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0011805000000000001,
+    "cost": 0.0005902500000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -165012,7 +165012,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0010755,
+    "cost": 0.00053775,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -165032,7 +165032,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0014819999999999998,
+    "cost": 0.0007409999999999999,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -165052,7 +165052,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001095,
+    "cost": 0.0005475,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -165072,7 +165072,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001272,
+    "cost": 0.000636,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -165092,7 +165092,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0006615,
+    "cost": 0.00033075,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -165112,7 +165112,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.001848,
+    "cost": 0.000924,
     "accuracy": 0.0,
     "for_optimality": false
   },
@@ -165132,7 +165132,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.0015540000000000003,
+    "cost": 0.0007770000000000001,
     "accuracy": 1.0,
     "for_optimality": false
   },
@@ -165152,7 +165152,7 @@
       "error": null,
       "model_used": "gemini-3.8-flash"
     },
-    "cost": 0.004263,
+    "cost": 0.0021315,
     "accuracy": 0.0,
     "for_optimality": false
   },
