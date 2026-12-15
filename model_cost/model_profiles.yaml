@@ -492,6 +492,13 @@ models:
     source: "local-model rule (model_cost/local_pricing.yaml)"
     note: "f-router's routing classifier, run locally (4-bit MLX). Not listed on OpenRouter, so priced from the size curve (#266)."
     sync: false
+  "qwen/qwen3-0.6b":
+    price: {input: 0.0567, output: 0.183}
+    local: {active_params_b: 0.6, bits: 16}
+    as_of: "2026-12-14"
+    source: "local-model rule (model_cost/local_pricing.yaml)"
+    note: "Fugal Router's query encoder (Qwen3-0.6B + merged LoRA, fp16, run locally). Priced from the size curve. Encoder only: output_tokens is 0."
+    sync: false
   "qwen/qwen3-1.7b":
     price: {input: 0.0795, output: 0.255}
     local: {active_params_b: 1.7, bits: 16}

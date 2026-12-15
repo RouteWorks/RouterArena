@@ -659,6 +659,10 @@
     "input_token_price_per_million": 0.084,
     "output_token_price_per_million": 0.267
   },
+  "qwen/qwen3-0.6b": {
+    "input_token_price_per_million": 0.0567,
+    "output_token_price_per_million": 0.183
+  },
   "qwen/qwen3-1.7b": {
     "input_token_price_per_million": 0.0795,
     "output_token_price_per_million": 0.255

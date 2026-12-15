@@ -1,0 +1,12 @@
+{
+  "pipeline_params": {
+    "router_name": "fugal-router",
+    "router_cls_name": "external_prediction_file",
+    "models": [
+      "google/gemini-3.8-flash",
+      "openai/gpt-6-luna",
+      "z-ai/glm-5.3-flash"
+    ],
+    "description": "Fugal Router: one forward pass of Qwen3-0.6B (merged LoRA, run locally) reads the query; a linear head estimates each model's chance of answering correctly, discounts it by price, and calls one model once. Trained on Fugal's own labelled questions; not trained, fitted, or tuned on RouterArena data."
+  }
+}
