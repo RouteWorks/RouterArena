@@ -204,6 +204,10 @@ models:
     price: {input: 0.3, output: 2.5}
     as_of: null
     source: null
+  "google/gemini-3.6-flash":
+    price: {input: 0.75, output: 3.75}
+    as_of: "2026-12-07"
+    source: "https://openrouter.ai/google/gemini-3.6-flash"
   "google/gemini-3.7-flash":
     price: {input: 0.75, output: 3.75}
     aliases: ["google/gemini-3.7-flash@low", "google/gemini-3.7-flash@minimal"]
