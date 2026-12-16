@@ -13,6 +13,7 @@
       "google/gemini-3.5-flash-lite",
       "google/gemini-3.7-flash",
       "google/gemini-3.8-flash",
+      "google/gemini-decision-1",
       "google/gemma-4-31b-it",
       "gpt-5.4",
       "gpt-5.4-mini",
@@ -24,12 +25,13 @@
       "openai/gpt-6-luna",
       "openai/gpt-6-sol",
       "openai/gpt-6.1-sol",
+      "openai/gpt-6.1-terra",
       "upstage/solar-mini",
       "upstage/solar-pro-2",
       "upstage/solar-pro3",
       "upstage/solar-pro4",
       "z-ai/glm-5.3-flash"
     ],
-    "description": "BizRouter Smart Routing (balanced strategy): a 26-model pool ranked per request from measured capability evidence (taxonomy cells) and list prices; one production API call per prompt, 2026-10-13. Not trained, fitted or tuned on RouterArena data."
+    "description": "BizRouter Smart Routing (balanced strategy, 2026-12-16): a 28-model pool with multi-stage routing and verification; all router-side LLM calls are recorded in router_usage. One live production API call per prompt. Not trained, fitted, or tuned on RouterArena data."
   }
 }

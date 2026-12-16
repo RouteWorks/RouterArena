@@ -205,6 +205,9 @@ universal_names = [
     # DT-Router
     "inclusionai/ling-3.0-flash",
     "perplexity/pplx-decider-v1.3",
+    # BizRouter submission additions (2026-12-16)
+    "google/gemini-decision-1",
+    "openai/gpt-6.1-terra",
 ]
 
 
