@@ -814,5 +814,13 @@
   "perplexity/pplx-decider-v1.3": {
     "input_token_price_per_million": 0.02,
     "output_token_price_per_million": 0
+  },
+  "openai/gpt-6.1-terra": {
+    "input_token_price_per_million": 1.0,
+    "output_token_price_per_million": 5.0
+  },
+  "google/gemini-decision-1": {
+    "input_token_price_per_million": 0.1,
+    "output_token_price_per_million": 0
   }
 }
