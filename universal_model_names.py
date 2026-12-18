@@ -205,6 +205,10 @@ universal_names = [
     # DT-Router
     "inclusionai/ling-3.0-flash",
     "perplexity/pplx-decider-v1.3",
+    # mapped_pool
+    "openai/gpt-6.1-terra",
+    "openai/gpt-6.2-sol",
+    "z-ai/glm-4.7-flash",
 ]
 
 

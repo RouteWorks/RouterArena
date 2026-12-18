@@ -433,6 +433,14 @@ models:
     price: {input: 2, output: 10}
     as_of: null
     source: null
+  "openai/gpt-6.1-terra":
+    price: {input: 1, output: 5}
+    as_of: "2026-12-17"
+    source: "https://openrouter.ai/openai/gpt-6.1-terra"
+  "openai/gpt-6.2-sol":
+    price: {input: 2, output: 10}
+    as_of: "2026-12-17"
+    source: "https://openrouter.ai/openai/gpt-6.2-sol"
   "openai/gpt-oss-120b":
     price: {input: 0.15, output: 0.6}
     aliases: ["gpt-oss-120b", "openai_gpt-oss-120b"]
@@ -598,6 +606,10 @@ models:
     aliases: ["z-ai_glm-4.7"]
     as_of: "2026-10-31"
     source: "https://openrouter.ai/z-ai/glm-4.7"
+  "z-ai/glm-4.7-flash":
+    price: {input: 0.0605, output: 0.4}
+    as_of: "2026-12-15"
+    source: "https://openrouter.ai/z-ai/glm-4.7-flash"
   "z-ai/glm-5":
     price: {input: 1, output: 3.2}
     as_of: "2026-09-27"

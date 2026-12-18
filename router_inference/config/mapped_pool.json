@@ -1,0 +1,17 @@
+{
+  "pipeline_params": {
+    "router_name": "mapped_pool",
+    "router_cls_name": "mapped_pool",
+    "models": [
+      "gemini-2.0-flash-001",
+      "z-ai/glm-4.7-flash",
+      "gpt-4o-mini",
+      "google/gemma-4-31b-it",
+      "gpt-5-nano",
+      "anthropic/claude-haiku-5.5",
+      "gpt-5.6-luna",
+      "openai/gpt-6.1-terra",
+      "openai/gpt-6.2-sol"
+    ]
+  }
+}
