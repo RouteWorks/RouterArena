@@ -12,15 +12,15 @@ import re
 
 from router_inference.router.base_router import BaseRouter
 
-FLASH = "gemini-2.0-flash-001"        # mapped from qwen3.5-35b-a3b (0.4 / 3.2)
-GLM_FLASH = "z-ai/glm-4.7-flash"      # mapped from qwen3.8-flash-next (0.8 / 2.7)
-MINI = "gpt-4o-mini"                  # mapped from deepseek-v4-flash (1.0 / 2.0)
-GEMMA = "google/gemma-4-31b-it"       # mapped from glm-5.3-flash (0.8 / 2.8)
-NANO = "gpt-5-nano"                   # mapped from deepSeek-v4.1-flash (1.0 / 4.0)
+FLASH = "gemini-2.0-flash-001"  # mapped from qwen3.5-35b-a3b (0.4 / 3.2)
+GLM_FLASH = "z-ai/glm-4.7-flash"  # mapped from qwen3.8-flash-next (0.8 / 2.7)
+MINI = "gpt-4o-mini"  # mapped from deepseek-v4-flash (1.0 / 2.0)
+GEMMA = "google/gemma-4-31b-it"  # mapped from glm-5.3-flash (0.8 / 2.8)
+NANO = "gpt-5-nano"  # mapped from deepSeek-v4.1-flash (1.0 / 4.0)
 HAIKU = "anthropic/claude-haiku-5.5"  # mapped from qwen3.5-27b (0.6 / 4.8)
-LUNA = "gpt-5.6-luna"                 # mapped from qwen3-32b (2.0 / 8.0)
-TERRA = "openai/gpt-6.1-terra"        # mapped from qwen3.8_27b (2.0 / 12.0)
-SOL = "openai/gpt-6.2-sol"            # mapped from qwen3.6-27b (3.0 / 18.0)
+LUNA = "gpt-5.6-luna"  # mapped from qwen3-32b (2.0 / 8.0)
+TERRA = "openai/gpt-6.1-terra"  # mapped from qwen3.8_27b (2.0 / 12.0)
+SOL = "openai/gpt-6.2-sol"  # mapped from qwen3.6-27b (3.0 / 18.0)
 
 _OPTION = re.compile(r"(?m)^\s*([A-J])[\.\)]\s+\S")
 _UCI = re.compile(r"\b[a-h][1-8][a-h][1-8]\b")
@@ -38,7 +38,9 @@ _BINARY = re.compile(
     r"(?i)(?:output|emit|return|judgment|judgement|label|answer).{0,48}\b[01](?:\.0)?\b"
 )
 _TRANSLATE = re.compile(r"(?i)translat|trnsl")
-_TRUE_FALSE_OPTS = re.compile(r"(?is)^\s*A[\.\)]\s*False\b.*\n\s*B[\.\)]\s*True\b", re.M)
+_TRUE_FALSE_OPTS = re.compile(
+    r"(?is)^\s*A[\.\)]\s*False\b.*\n\s*B[\.\)]\s*True\b", re.M
+)
 _TWO_SENTENCES = re.compile(r"(?i)(sentence|statement)\s*1")
 _NON_ASCII_SCRIPT = re.compile(r"[\u0400-\u04ff\u0900-\u0fff\u4e00-\u9fff]")
 
@@ -47,7 +49,11 @@ def _digit_only_lines(text: str) -> int:
     count = 0
     for line in text.splitlines():
         stripped = line.strip()
-        if stripped and re.fullmatch(r"[\d\s\-]+", stripped) and any(ch.isdigit() for ch in stripped):
+        if (
+            stripped
+            and re.fullmatch(r"[\d\s\-]+", stripped)
+            and any(ch.isdigit() for ch in stripped)
+        ):
             count += 1
     return count
 
@@ -102,7 +108,9 @@ class mapped_pool(BaseRouter):
             return NANO
         if n_opts == 0 and _BINARY.search(text):
             return FLASH
-        if n_opts == 0 and ("span1" in low or "span2" in low or ("premise" in low and "hypo" in low)):
+        if n_opts == 0 and (
+            "span1" in low or "span2" in low or ("premise" in low and "hypo" in low)
+        ):
             return FLASH
         if n_opts == 0 and _TWO_SENTENCES.search(text) and length < 900:
             return MINI
