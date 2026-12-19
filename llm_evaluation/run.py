@@ -24,6 +24,7 @@ import os
 import sys
 import logging
 import math
+import threading
 from typing import Dict, Any, List, Optional, Tuple, Set
 from universal_model_names import ModelNameManager
 from global_utils.robustness import compute_robustness_score
@@ -277,8 +278,10 @@ def load_ground_truth_dataset(split: str) -> Dict[str, Dict[str, Any]]:
     return ground_truth_map
 
 
-# Module-level cache for LiveCodeBench dataset
-_livecodebench_cache: Optional[List[Dict[str, Any]]] = None
+# Module-level cache for LiveCodeBench dataset (memory-mapped Arrow table + row index)
+_livecodebench_load_lock = threading.Lock()
+_livecodebench_dataset: Optional[Any] = None
+_livecodebench_index: Optional[Dict[str, int]] = None
 
 
 def get_livecodebench_ground_truth(global_index: str) -> Optional[Dict[str, Any]]:
@@ -291,26 +294,35 @@ def get_livecodebench_ground_truth(global_index: str) -> Optional[Dict[str, Any]
     Returns:
         LiveCodeBench entry if found, None otherwise
     """
-    global _livecodebench_cache
+    global _livecodebench_dataset, _livecodebench_index
     try:
         from datasets import load_from_disk
 
-        # Load LiveCodeBench dataset (cache it if needed)
-        if _livecodebench_cache is None:
-            dataset_path = "./dataset/livecodebench"
-            if not os.path.exists(dataset_path):
-                logger.warning(f"LiveCodeBench dataset not found at {dataset_path}")
-                return None
-            _livecodebench_cache = load_from_disk(dataset_path).to_list()
+        # Guard initial load with a lock and keep the Arrow dataset memory-mapped
+        # rather than calling .to_list(). On sub_10 all 16 worker threads reach
+        # LiveCodeBench simultaneously; unlocked .to_list() calls otherwise race
+        # inside tqdm and each materialize ~3.1 GB of Python objects (~50 GB peak),
+        # exhausting the GitHub Actions runner's memory.
+        if _livecodebench_dataset is None or _livecodebench_index is None:
+            with _livecodebench_load_lock:
+                if _livecodebench_dataset is None or _livecodebench_index is None:
+                    dataset_path = "./dataset/livecodebench"
+                    if not os.path.exists(dataset_path):
+                        logger.warning(
+                            f"LiveCodeBench dataset not found at {dataset_path}"
+                        )
+                        return None
+                    dataset = load_from_disk(dataset_path)
+                    _livecodebench_index = {
+                        gidx: idx for idx, gidx in enumerate(dataset["global_idx"])
+                    }
+                    _livecodebench_dataset = dataset
 
-        # Find the entry with matching global_idx
-        if _livecodebench_cache is None:
+        row_idx = _livecodebench_index.get(global_index)
+        if row_idx is None:
             return None
-        for entry in _livecodebench_cache:
-            if entry.get("global_idx") == global_index:
-                return entry
-
-        return None
+        row: Dict[str, Any] = _livecodebench_dataset[row_idx]
+        return row
     except Exception as e:
         logger.error(f"Error loading LiveCodeBench dataset: {e}")
         return None
