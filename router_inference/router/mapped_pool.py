@@ -100,28 +100,28 @@ class mapped_pool(BaseRouter):
             return NANO
         if n_opts >= 6 or "J" in letters or "I" in letters:
             if _PLACEHOLDER.search(text) or _short_choices(text, letters):
-                return FLASH
+                return GEMMA
             if _LATEX.search(text) or length > 750:
                 return GEMMA
             return SOL
         if n_opts == 2 and _TRUE_FALSE_OPTS.search(text):
             return NANO
         if n_opts == 0 and _BINARY.search(text):
-            return FLASH
+            return GEMMA
         if n_opts == 0 and (
             "span1" in low or "span2" in low or ("premise" in low and "hypo" in low)
         ):
-            return FLASH
+            return GEMMA
         if n_opts == 0 and _TWO_SENTENCES.search(text) and length < 900:
             return MINI
         if n_opts == 0 and len(_FINANCE.findall(text)) >= 2:
             return GEMMA
         if n_opts == 0 and length > 1500:
-            return FLASH
+            return GEMMA
         if n_opts == 0 and _LATEX.search(text):
             return NANO
         if n_opts == 0 and (_TRANSLATE.search(text) or _NON_ASCII_SCRIPT.search(text)):
-            return FLASH
+            return GEMMA
         if n_opts == 0 and len(re.findall(r"\b\d+\b", text)) >= 4 and length < 1200:
             return GEMMA
         if n_opts == 0:
