@@ -440,9 +440,11 @@ def math_metric(predictions, ground_truths, **kwargs):
 
             if len(extracted_pred.split("=")) > 1:
                 extracted_pred = extracted_pred.split("=")[-1].strip()
+            else:
+                extracted_pred = strip_answer_wrapper(extracted_pred)
 
             # Use math_equal for comparison
-            is_correct = math_equal(extracted_pred, gt)
+            is_correct = math_equal(extracted_pred, strip_answer_wrapper(gt))
             correct += int(is_correct)
 
             # Create base result dict
@@ -504,6 +506,44 @@ def extract_math_answer(text):
 
     # If no boxed format found, return the original text stripped
     return text.strip()
+
+
+def strip_answer_wrapper(answer):
+    """
+    Remove braces or \\text{} around a whole answer: {40\\%} -> 40\\%, \\text{yes} -> yes.
+    Groups inside an answer, as in \\frac{1}{2}, are part of it and stay.
+    """
+    answer = answer.strip()
+    wrapper = re.match(r"(?:\\text)?\{", answer)
+    if wrapper is None:
+        return answer
+
+    # Find the brace that closes the wrapper; \{ and \} are printed characters
+    depth = 0
+    end = 0
+    for token in re.finditer(r"\\.|[{}]", answer):
+        if token.group() == "{":
+            depth += 1
+        elif token.group() == "}":
+            depth -= 1
+            if depth == 0:
+                end = token.end()
+                break
+    if end != len(answer):
+        return answer
+
+    content = answer[wrapper.end() : -1].strip()
+    if not content:
+        return answer
+    # {2,3} holds two answers, but without braces math_equal would read it as 23
+    if (
+        "," in content
+        and is_digit(content)
+        and not re.fullmatch(r"[-+]?[1-9]\d{0,2}(,\d{3})+(\.\d+)?(\\?%)?", content)
+    ):
+        return answer
+
+    return strip_answer_wrapper(content)
 
 
 def math_equal(
