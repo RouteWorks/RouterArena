@@ -1,0 +1,1 @@
+{"pipeline_params":{"router_name":"candor-dual","router_cls_name":"CandorDual","models":["deepseek/deepseek-v4-flash","google/gemma-4-31b-it"]}}
