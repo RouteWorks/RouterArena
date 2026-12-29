@@ -1,0 +1,30 @@
+{
+  "pipeline_params": {
+    "router_name": "opengateway-og-auto-tuned-v4",
+    "router_cls_name": "external_prediction_file",
+    "models": [
+      "anthropic/claude-haiku-5.5",
+      "deepseek/deepseek-v4-flash",
+      "google/gemini-3-flash-preview",
+      "google/gemini-3.1-flash-lite",
+      "google/gemini-3.7-flash",
+      "google/gemini-3.8-flash",
+      "openai/gpt-6-luna",
+      "openai/gpt-6.1-sol"
+    ],
+    "router_models": [
+      "anthropic/claude-haiku-5.5",
+      "deepseek/deepseek-v4-flash",
+      "google/gemini-3-flash-preview",
+      "google/gemini-3.1-flash-lite",
+      "google/gemini-3.7-flash",
+      "google/gemini-3.8-flash",
+      "openai/gpt-6-luna",
+      "openai/gpt-6.1-sol",
+      "sionic-ai/jev-omni"
+    ],
+    "affiliation": "Sionic AI",
+    "router_homepage": "https://opengateway.ai",
+    "description": "One sionic-ai/jev-omni call answers 10 general questions about the prompt (task type, subject, answer form, difficulty and so on). A small linear model on 49 generic prompt features then picks one model configuration, which answers alone. The linear model, the candidate configurations, the questions and the system prompts were tuned on RouterArena full data including labels. The judge call is counted in router_usage."
+  }
+}
