@@ -1,0 +1,10 @@
+{
+  "pipeline_params": {
+    "router_name": "mesh-auto",
+    "models": [
+      "anthropic/claude-haiku-5.5",
+      "deepseek/deepseek-v3.2",
+      "google/gemini-3.8-flash"
+    ]
+  }
+}
