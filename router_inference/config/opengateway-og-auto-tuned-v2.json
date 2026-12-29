@@ -1,0 +1,24 @@
+{
+  "pipeline_params": {
+    "router_name": "opengateway-og-auto-tuned-v2",
+    "router_cls_name": "external_prediction_file",
+    "models": [
+      "anthropic/claude-haiku-5.5",
+      "google/gemini-3-flash-preview",
+      "google/gemini-3.1-flash-lite",
+      "google/gemini-3.8-flash",
+      "openai/gpt-6-luna"
+    ],
+    "router_models": [
+      "anthropic/claude-haiku-5.5",
+      "google/gemini-3-flash-preview",
+      "google/gemini-3.1-flash-lite",
+      "google/gemini-3.8-flash",
+      "openai/gpt-6-luna",
+      "sionic-ai/jev-omni"
+    ],
+    "affiliation": "Sionic AI",
+    "router_homepage": "https://opengateway.ai",
+    "description": "One sionic-ai/jev-omni call returns task-type, reasoning and difficulty scores. A small linear model on 16 generic prompt features then picks one model or an agreement cascade. The model, the candidate configurations and the system prompts were tuned on RouterArena full data including labels. The judge call and every intermediate call are counted in router_usage."
+  }
+}
