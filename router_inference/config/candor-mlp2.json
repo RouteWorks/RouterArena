@@ -1,0 +1,1 @@
+{"pipeline_params":{"router_name":"candor-mlp2","router_cls_name":"CandorMLP2","models":["google/gemma-4-31b-it","google/gemini-3.8-flash@low"]}}
