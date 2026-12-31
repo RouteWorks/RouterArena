@@ -136,6 +136,8 @@ ANTHROPIC_API_KEY=<Your-Key>
 
 See the [`ModelInference`](./llm_inference/model_inference.py) class for the complete list of supported providers and required environment variables. You can extend that class to support more models, or submit a GitHub issue to request support for new providers.
 
+[Atlas Cloud](https://www.atlascloud.ai/docs?utm_source=github&utm_medium=link&utm_campaign=RouterArena) (an OpenAI-compatible gateway) is available for any of its models: set `ATLASCLOUD_API_KEY` and name the model `atlascloud/<vendor>/<model>`, e.g. `atlascloud/deepseek-ai/deepseek-v4.1-flash`. Get a key from the [Atlas Cloud console](https://console.atlascloud.ai/api-keys?utm_source=github&utm_medium=link&utm_campaign=RouterArena).
+
 ## 2. Get Routing Decisions
 
 Follow the steps below to obtain your router's model choices for each query. Start with the `sub_10` split (a 10% subset) for local testing. Once your setup works, you can evaluate:
