@@ -571,6 +571,14 @@
     "input_token_price_per_million": 2,
     "output_token_price_per_million": 10
   },
+  "openai/gpt-6.1-terra": {
+    "input_token_price_per_million": 1,
+    "output_token_price_per_million": 5
+  },
+  "openai/gpt-6.2-sol": {
+    "input_token_price_per_million": 2,
+    "output_token_price_per_million": 10
+  },
   "openai/gpt-oss-120b": {
     "input_token_price_per_million": 0.15,
     "output_token_price_per_million": 0.6

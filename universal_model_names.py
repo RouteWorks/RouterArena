@@ -193,6 +193,8 @@ universal_names = [
     "openai/gpt-6-luna",
     "openai/gpt-6-sol",
     "openai/gpt-6.1-sol",
+    "openai/gpt-6.1-terra",
+    "openai/gpt-6.2-sol",
     "upstage/solar-mini",
     "upstage/solar-pro-2",
     "upstage/solar-pro3",
