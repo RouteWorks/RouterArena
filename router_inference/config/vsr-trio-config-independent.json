@@ -1,0 +1,11 @@
+{
+  "pipeline_params": {
+    "router_name": "vsr-trio-config-independent",
+    "router_cls_name": "VSRConfigCandidate",
+    "models": [
+      "openai/gpt-6-luna",
+      "openai/gpt-6.1-terra",
+      "openai/gpt-6.2-sol"
+    ]
+  }
+}
